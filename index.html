@@ -6785,25 +6785,21 @@ body.pwgate-on{overflow:hidden}
         c = offs[0];
         for (var q = 1; q < offs.length; q++){ if (Math.abs(offs[q] - 229.5) <= Math.abs(c - 229.5)) c = offs[q]; }
       } else {
+        /* Mobile: ignore the texture grid and sit each plus hex in the gap between
+           the Reserve hex's inner edge and the logo. Clearing the Reserve hex is the
+           hard constraint (never clash with the big outside hexes), so hold a fixed
+           margin off it and let the hex slide toward the logo on tighter widths. */
         var logo = document.querySelector('.brand-mobile img');
         var logoHalf = logo ? logo.offsetWidth / 2 : 110;
         var hnL = mid - (hexLeft.offsetLeft + hexLeft.offsetWidth);
         var hnR = hexRight.offsetLeft - mid;
-        var hn = Math.min(hnL, hnR), gaps = [6, 3, 0, -3, -6];
-        for (var g = 0; g < gaps.length && c === null; g++){
-          for (var m = 0; m < offs.length; m++){
-            if (offs[m] - 17 >= logoHalf + gaps[g] && offs[m] + 17 <= hn - gaps[g]){ c = offs[m]; break; }
-          }
-        }
-        if (c === null){
-          /* no clean slot (tablet widths, where the Reserve hexes and the logo nearly touch):
-             take the cell with the least overlap against the logo's drawn width and the hex */
-          var ink = logoHalf * 0.94, best = 1e9;
-          for (var n = 0; n < offs.length; n++){
-            var ov = Math.max(0, ink - (offs[n] - 17)) + Math.max(0, (offs[n] + 17) - hn);
-            if (ov < best){ best = ov; c = offs[n]; }
-          }
-        }
+        var hn = Math.min(hnL, hnR);
+        var HALF = 17, HEXGAP = 9;
+        c = hn - HALF - HEXGAP;                 // outer edge sits HEXGAP clear of the hex
+        var lmin = logoHalf * 0.94 + HALF + 2;  // don't bury it in the logo glyphs if there is room
+        if (c < lmin) c = lmin;
+        if (c > hn - HALF - 2) c = hn - HALF - 2; // but hex clearance wins when the width is tight
+        if (c < HALF + 2) c = HALF + 2;
       }
       var edge = (c - 17) + 'px';
       burgerLeft.style.left = 'auto';
