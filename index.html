@@ -2630,8 +2630,8 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:70px 0 4
    the hover rule's own transform further down, which needs the full transform
    value free for its own translate/scale. */
 .burger{display:block;position:absolute;right:60px;top:0;bottom:0;margin:auto 0}
-.hexbtn-m.nav-hex-mobile-left{display:block;position:absolute;left:0;top:0;bottom:0;margin:auto 0}
-.hexbtn-m.nav-hex-mobile-right{display:block;position:absolute;right:0;top:0;bottom:0;margin:auto 0}
+.hexbtn-m.nav-hex-mobile-left{display:block;position:absolute;left:14px;top:0;bottom:0;margin:auto 0}
+.hexbtn-m.nav-hex-mobile-right{display:block;position:absolute;right:14px;top:0;bottom:0;margin:auto 0}
 /* second burger, mirrored, sitting between the left hex and the logo. The 60px
    left/right fallback above and here is only what shows for an instant before
    the JS below measures the actual hex width and corrects it -- close enough to
@@ -9775,6 +9775,24 @@ document.querySelectorAll('#merch .ftile-inner').forEach(function(b){
   window.addEventListener('load', align);
   if(document.fonts && document.fonts.ready){ document.fonts.ready.then(align); }
   setTimeout(align,400); setTimeout(align,1200);
+})();
+</script>
+<script>
+/* Autoplay kick: muted-autoplay can stall on iOS Low Power Mode and some mobile
+   browsers, leaving a play affordance over the hero. Retry on load, on tab
+   re-focus, and once on the first user gesture (a tap counts as consent, so it
+   plays even in Low Power Mode). */
+(function(){
+  function kick(){
+    document.querySelectorAll('video[autoplay]').forEach(function(v){
+      if(v.paused){ var p=v.play(); if(p&&p.catch){ p.catch(function(){}); } }
+    });
+  }
+  window.addEventListener('load',kick);
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) kick(); });
+  ['touchend','click'].forEach(function(e){
+    document.addEventListener(e,function h(){ kick(); document.removeEventListener(e,h); }, {passive:true});
+  });
 })();
 </script>
 </body>
