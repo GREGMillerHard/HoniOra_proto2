@@ -9442,7 +9442,7 @@ s();['loadedmetadata','loadeddata','play','playing','ratechange'].forEach(functi
           if(vis(el)&&c.getClientRects().length&&getComputedStyle(c).visibility==='visible')live.push(c);
           else c.classList.add('on');
         });
-        if(live.length){live.solution=el.matches('.hsr-lead,.hero-solution-desktop,.precede-solution-wrap');live.relEnd=el.classList.contains('hero-tag');live.gap=(el.classList.contains('hero-tag')||el.classList.contains('hsr-body'))?LONG:GAP;q.push(live);}
+        if(live.length){live.solution=el.matches('.hsr-lead,.hero-solution-desktop,.precede-solution-wrap');live.relEnd=el.classList.contains('hero-tag');live.lead=(el.id==='precedeLead'||el.id==='precedeLeadMobile');live.gap=(el.classList.contains('hero-tag')||el.classList.contains('hsr-body'))?LONG:GAP;q.push(live);}
       });
       var b=0,i=0,cur=null;
       function step(){
@@ -9451,7 +9451,7 @@ s();['loadedmetadata','loadeddata','play','playing','ratechange'].forEach(functi
         var cs=q[b];
         if(i===0&&cs.solution)release();
         if(i>=cs.length){var g=cs.gap||GAP;b++;i=0;cur=null;setTimeout(step,g);return;}
-        cur=cs[i++];cur.classList.add('on','cur');if(cs.relEnd&&i>=cs.length)release(); /* v27: video starts as the word PROTOCOL completes */
+        cur=cs[i++];cur.classList.add('on','cur');if((cs.relEnd||cs.lead)&&i>=cs.length)release(); /* v326: background video starts the instant "Introducing" types its final letter (cs.lead); the earlier PROTOCOL/solution triggers now fall through as no-ops since release() is idempotent */
         setTimeout(step,CH);
       }
       step();
