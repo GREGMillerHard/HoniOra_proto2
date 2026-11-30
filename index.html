@@ -691,6 +691,32 @@ footer .brand{font-size:15px;letter-spacing:.42em}
    video) are removed from the hero-keylines script below for the same reason --
    see the comment there. */
 
+/* ---------- manuka botanical / taxonomy : full-bleed rotated flower, bleeds off right ---------- */
+#manukabot{position:relative;overflow:hidden;background:#17281E;color:#F6EEDC;isolation:isolate;min-height:clamp(560px,58vw,760px);display:flex;align-items:center}
+#manukabot .mbot-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:66% 42%;z-index:0;pointer-events:none}
+#manukabot .mbot-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#17281E 0%,#17281E 20%,rgba(23,40,30,.9) 33%,rgba(23,40,30,.45) 50%,rgba(23,40,30,0) 66%)}
+#manukabot .mbot-wrap{position:relative;z-index:2;width:100%;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(40px,5vw,72px)}
+#manukabot .mbot-copy{max-width:480px}
+#manukabot .eyebrow{color:#D9A93A}
+#manukabot h2.serif{color:#F6EEDC;margin:0 0 clamp(14px,1.8vw,22px)}
+#manukabot .mbot-lede{font-size:clamp(15.5px,1.2vw,18px);line-height:1.7;color:rgba(246,238,220,.9);margin:0 0 clamp(22px,2.6vw,32px);text-shadow:0 1px 10px rgba(10,16,12,.5)}
+#manukabot .mbot-copy a{color:#E2B24A;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+#manukabot .mbot-copy a:hover{color:#F3D27A}
+#manukabot .mbot-ref{font-size:.72em;vertical-align:super;text-decoration:none;margin-left:1px}
+#manukabot .mbot-h3{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:11.5px;font-weight:700;color:#D9A93A;margin:0 0 6px}
+#manukabot .mbot-tax{list-style:none;margin:0;padding:0;border-top:1px solid rgba(217,169,58,.32);max-width:420px}
+#manukabot .mbot-tax li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid rgba(246,238,220,.14);font-size:14.5px;line-height:1.45;color:#F6EEDC}
+#manukabot .mbot-tax b{flex:0 0 112px;color:#D9A93A;font-weight:600}
+#manukabot .mbot-tax i{font-style:italic}
+@media(max-width:820px){
+  #manukabot{min-height:0;display:block}
+  #manukabot .mbot-bg{position:relative;height:auto;aspect-ratio:1700/1618;object-position:60% 50%}
+  #manukabot .mbot-scrim{display:none}
+  #manukabot .mbot-wrap{padding-top:clamp(26px,6vw,40px);padding-bottom:clamp(30px,7vw,48px)}
+  #manukabot .mbot-copy{max-width:none}
+  #manukabot .mbot-tax{max-width:none}
+}
+
 /* ---------- manuka vista banner : full-bleed ---------- */
 .manukapan{position:relative;width:100%;line-height:0}
 .manukapan picture{display:contents}
@@ -4403,6 +4429,28 @@ body.pwgate-on{overflow:hidden}
   </div>
 </section>
 
+<!-- ================= MANUKA BOTANICAL / TAXONOMY ================= -->
+<section id="manukabot">
+  <img class="mbot-bg" src="manuka-flower-rot.jpg" srcset="manuka-flower-rot-lite.jpg 960w, manuka-flower-rot.jpg 1700w" sizes="100vw" width="1700" height="1618" alt="M&#257;nuka flowers, Leptospermum scoparium, white five-petalled blooms on a flowering branch" aria-hidden="true">
+  <div class="mbot-scrim" aria-hidden="true"></div>
+  <div class="wrap mbot-wrap">
+    <div class="mbot-copy rv">
+      <p class="eyebrow">The plant &middot; Our source</p>
+      <h2 class="serif">M&#257;nuka.</h2>
+      <p class="mbot-lede"><a href="https://www.google.com/search?kgmid=%2Fm%2F01731q&amp;q=manuka+botanical+listing+m%C4%81nuka" target="_blank" rel="noopener noreferrer">M&#257;nuka</a> (<a href="https://www.google.com/search?kgmid=%2Fm%2F01731q&amp;q=manuka+botanical+listing+leptospermum+scoparium" target="_blank" rel="noopener noreferrer"><i>Leptospermum scoparium</i></a>) is an evergreen shrub or small tree in the myrtle family (Myrtaceae), indigenous to New Zealand and southeastern Australia.<a class="mbot-ref" href="https://en.wikipedia.org/wiki/M%C4%81nuka" target="_blank" rel="noopener noreferrer">[1]</a></p>
+      <p class="mbot-h3">Taxonomic Classification</p>
+      <ul class="mbot-tax">
+        <li><b>Binomial name.</b> <span><a href="https://www.google.com/search?kgmid=%2Fm%2F01731q&amp;q=manuka+botanical+listing+leptospermum+scoparium" target="_blank" rel="noopener noreferrer"><i>Leptospermum scoparium</i></a> J.R.Forst. &amp; G.Forst.</span></li>
+        <li><b>Kingdom.</b> <span>Plantae</span></li>
+        <li><b>Order.</b> <span>Myrtales</span></li>
+        <li><b>Family.</b> <span>Myrtaceae</span></li>
+        <li><b>Genus.</b> <span><i>Leptospermum</i></span></li>
+        <li><b>Species.</b> <span><i>L. scoparium</i></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- ================= THE VIB (VERY IMPORTANT BEE) ================= -->
 <section class="sec" id="vib">
   <div class="wrap">
@@ -4571,7 +4619,7 @@ body.pwgate-on{overflow:hidden}
         </div>
         <ul class="plan-list">
           <li>7 stack packs &middot; 7 daily servings</li>
-          <li>The whole 24-active matrix, full dose</li>
+          <li>The whole 26-active matrix, full dose</li>
           <li>$66.57 credited to subscription</li>
           <li>Free USA shipping, always</li>
         </ul>
@@ -4590,7 +4638,7 @@ body.pwgate-on{overflow:hidden}
           <div class="plan-media"><img class="plan-img plan-img-stack" src="plan-stack5.png" alt="HONIORA Monthly Protocol subscription, five gold HoniOra boxes" width="816" height="929"></div>
         </div>
         <ul class="plan-list">
-          <li>The whole 24-active matrix, full dose</li>
+          <li>The whole 26-active matrix, full dose</li>
 <li>Unlock the long term health benefits of subscription.</li>
           <li>Founding price locked for life</li>
           <li>Skip, pause or cancel any time</li>
@@ -4618,7 +4666,7 @@ body.pwgate-on{overflow:hidden}
         </div>
         <ul class="plan-list">
           <li>1 box &middot; 28 stack packs &middot; 28 daily servings</li>
-          <li>The whole 24-active matrix, full dose</li>
+          <li>The whole 26-active matrix, full dose</li>
           <li>No subscription, buy when you need it</li>
           <li>Free USA shipping, always</li>
         </ul>
@@ -4631,7 +4679,7 @@ body.pwgate-on{overflow:hidden}
     <div class="plancompare rv" id="plan-compare">
       <div class="pc-wrap"><table class="pc-table">
         <thead><tr><td></td><th scope="col">7 Day Pack</th><th scope="col" class="pc-feat"><span class="pc-pop">Best option &amp; value</span>Monthly Protocol</th><th scope="col">Monthly Pack</th></tr></thead>
-        <tbody><tr><th scope="row">Stack packs</th><td>7</td><td class="pc-feat">35 a month</td><td>28</td></tr><tr><th scope="row">Price</th><td>$66.57 one-off</td><td class="pc-feat">$266.28 a month</td><td>$266.28 one-off</td></tr><tr><th scope="row">Per day</th><td>$9.51</td><td class="pc-feat">$9.51 + 7 bonus stacks</td><td>$9.51</td></tr><tr><th scope="row">Full 23-active matrix</th><td><span class="pc-y" aria-label="Included">&#10003;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-y" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row">Free USA shipping</th><td><span class="pc-y" aria-label="Included">&#10003;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-y" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row">7 bonus stacks free every month</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Founding price locked for life</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Free Founders gift pack*</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Subscriber bonus gifts (HoniMerch)</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Priority access to new drops</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Skip, pause or cancel any time</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">$66.57 credited if you subscribe</th><td><span class="pc-y" aria-label="Included">&#10003;</span></td><td class="pc-feat"><span class="pc-n" aria-label="Not included">&ndash;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr></tbody>
+        <tbody><tr><th scope="row">HONI<i>ORA</i> Hexcells</th><td>7</td><td class="pc-feat">35 a month</td><td>28</td></tr><tr><th scope="row">Price</th><td>$66.57 one-off</td><td class="pc-feat">$266.28 per month</td><td>$266.28 one-off</td></tr><tr><th scope="row">Per day</th><td>$9.51</td><td class="pc-feat">$7.61</td><td>$9.51</td></tr><tr><th scope="row">Full 26-active matrix</th><td><span class="pc-y" aria-label="Included">&#10003;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-y" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row">Free USA shipping</th><td><span class="pc-y" aria-label="Included">&#10003;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-y" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row">35 HONI<i>ORA</i> Hexcells for the price of 28 every month</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Founding price locked for life</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Free Founders gift pack*</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Subscriber bonus gifts (HoniMerch)</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Priority access to new drops</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">Skip, pause or cancel any time</th><td><span class="pc-n" aria-label="Not included">&ndash;</span></td><td class="pc-feat"><span class="pc-y" aria-label="Included">&#10003;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr><tr><th scope="row">$66.57 credited if you subscribe</th><td><span class="pc-y" aria-label="Included">&#10003;</span></td><td class="pc-feat"><span class="pc-n" aria-label="Not included">&ndash;</span></td><td><span class="pc-n" aria-label="Not included">&ndash;</span></td></tr></tbody>
       </table></div>
       <div class="pc-ctas"><span class="pc-cta-sp" aria-hidden="true"></span><a href="#singlepack" class="pc-cta-box pc-cta-white">7 Day Pack</a><a href="#monthlyprotocol" class="pc-cta-box pc-cta-gold">Reserve the protocol</a><a href="#monthlypack" class="pc-cta-box pc-cta-white">Monthly Pack</a></div>
     </div>
@@ -4661,8 +4709,9 @@ body.pwgate-on{overflow:hidden}
       <div class="rewards-copy">
         <p class="eyebrow">3rd Month subscriber bonus gift</p>
         <h3 class="serif">Stay with us. <em>Feel the Love.</em></h3>
-        <p class="rw-lede">Same sub per month plus a great HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> gift in your box every third month.<br>Share the love: get intro bonuses when your mate signs up.</p>
+        <p class="rw-lede">Same sub per month plus a great HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> gift in your box every third month.<br>Share the love and get intro bonuses when your mates sign up.</p>
         <ul class="rw-ladder">
+          <li><b>Month 0</b><span>FOUNDERS GIFT PACK</span></li>
           <li><b>Month 3</b><span>The HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> cap<i>Embroidered HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> logo. Forest green, bone or burgundy.</i></span></li>
           <li><b>Month 6</b><span>The classic tee<i>Heavyweight cotton. Small HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> on the chest, big on the back.</i></span></li>
           <li><b>Month 9</b><span>The Founders tee plus 500 g MGO500+ HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> M&#257;nuka Honi<i>Limited edition and numbered, with the HoniOra NZ map printed in green and gold on the back.</i></span></li>
