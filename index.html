@@ -126,7 +126,21 @@ section[id],div[id="about"],#honiblog-rachael{scroll-margin-top:160px}
 #lemon{scroll-margin-top:calc(88px - clamp(80px,11vw,152px))}
 #science{scroll-margin-top:calc(88px - clamp(80px,11vw,152px))} /* 06 / Dissolve: eyebrow right under the nav bar */
 #rita{scroll-margin-top:67px}
-#ritual{scroll-margin-top:67px}
+#ritual{scroll-margin-top:67px;isolation:isolate}
+/* 02 / The Ritual: animated fluid gold-and-cream background, pure CSS, slow organic swirl */
+#ritual>.wrap{position:relative;z-index:1}
+.ritual-fluid{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#F8F2E2}
+.ritual-fluid i{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform;opacity:.85}
+.ritual-fluid .f1{width:72%;height:72%;left:-14%;top:-18%;background:radial-gradient(circle at 50% 50%,rgba(226,178,74,.85),rgba(226,178,74,0) 70%);animation:rf1 34s ease-in-out infinite alternate}
+.ritual-fluid .f2{width:64%;height:64%;right:-12%;top:8%;background:radial-gradient(circle at 50% 50%,rgba(249,242,224,.95),rgba(249,242,224,0) 70%);animation:rf2 40s ease-in-out infinite alternate}
+.ritual-fluid .f3{width:80%;height:80%;left:6%;bottom:-26%;background:radial-gradient(circle at 50% 50%,rgba(201,150,43,.7),rgba(201,150,43,0) 70%);animation:rf3 46s ease-in-out infinite alternate}
+.ritual-fluid .f4{width:56%;height:56%;right:4%;bottom:-6%;background:radial-gradient(circle at 50% 50%,rgba(246,238,220,.9),rgba(246,238,220,0) 70%);animation:rf4 38s ease-in-out infinite alternate}
+.ritual-fluid .rf-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(248,242,226,.55),rgba(248,242,226,.3) 50%,rgba(248,242,226,.6))}
+@keyframes rf1{0%{transform:translate(0,0) rotate(0deg) scale(1)}100%{transform:translate(14%,10%) rotate(40deg) scale(1.18)}}
+@keyframes rf2{0%{transform:translate(0,0) rotate(0deg) scale(1.05)}100%{transform:translate(-12%,14%) rotate(-34deg) scale(1.2)}}
+@keyframes rf3{0%{transform:translate(0,0) rotate(0deg) scale(1.1)}100%{transform:translate(10%,-12%) rotate(30deg) scale(1)}}
+@keyframes rf4{0%{transform:translate(0,0) rotate(0deg) scale(1)}100%{transform:translate(-14%,-10%) rotate(-28deg) scale(1.16)}}
+@media(prefers-reduced-motion:reduce){.ritual-fluid i{animation:none}}
 #triad{scroll-margin-top:calc(88px - clamp(80px,11vw,152px))}
 #nitric-oxide{scroll-margin-top:calc(80px - clamp(80px,11vw,152px))} /* eyebrow lands right under the nav bar */
 #glp1{scroll-margin-top:calc(88px - clamp(80px,11vw,152px))}
@@ -761,10 +775,10 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 .hbot:hover .hbot-track{animation-play-state:paused}
 .hbot.scrub .hbot-track{animation:none;padding-left:0}
 .hbot.scrub .hbot-dup{display:none}
-.hbot.scrub .hbot-txt{padding-left:50vw;padding-right:8vw}
+.hbot.scrub .hbot-txt{padding-left:0;padding-right:0}
 .hbot-txt{flex:none;white-space:nowrap;padding-right:clamp(60px,8vw,140px);
-  font-family:Arial,'Helvetica Neue',Helvetica,'Liberation Sans',sans-serif;font-weight:300;
-  font-size:clamp(15px,1.6vw,24px);letter-spacing:-.01em;color:#fff;line-height:1.2;
+  font-family:Arial,'Helvetica Neue',Helvetica,'Liberation Sans',sans-serif;font-weight:700;
+  font-size:clamp(22px,2.6vw,40px);letter-spacing:-.01em;color:#fff;line-height:1.2;
   text-shadow:0 1px 8px rgba(0,0,0,.5)}
 .hbot-txt i{font-style:italic}
 /* the track opens with 50vw of padding so the first word starts mid-screen; -50% of the box is 25vw + one copy, so add 25vw back to travel exactly one copy */
@@ -4213,8 +4227,8 @@ body.pwgate-on{overflow:hidden}
     <img width="2752" height="1536" src="MANUKA_PAN.jpg" alt="Two beekeepers smoking and checking hives among flowering m&#257;nuka at sunrise, on a hillside above the New Zealand coast">
   </picture>
   <p class="manukapan-caption" id="manukapanCaption">FROM AOTEAROA : THE LAND OF THE LONG WHITE CLOUD</p>
-  <div class="hbot" id="hbot" aria-label="From New Zealand&rsquo;s M&#257;nuka bush via the bee hive to your glass. MGO 850+ M&#257;nuka honey is unique and rare, an ultra-high-potency honey containing a minimum of 850 milligrams of methylglyoxal (MGO) per kg, crystallised and then dissolved into your morning matrix for targeted wellness and gut health maintenance.">
-    <div class="hbot-track" id="hbotTrack"><span class="hbot-txt">From New Zealand&rsquo;s M&#257;nuka bush via the bee hive to your glass. MGO 850+ M&#257;nuka honey is unique and rare, an ultra-high-potency honey containing a minimum of 850 milligrams of methylglyoxal (MGO) per kg, crystallised and then dissolved into your morning matrix for targeted wellness and gut health maintenance.</span><span class="hbot-txt hbot-dup" aria-hidden="true">From New Zealand&rsquo;s M&#257;nuka bush via the bee hive to your glass. MGO 850+ M&#257;nuka honey is unique and rare, an ultra-high-potency honey containing a minimum of 850 milligrams of methylglyoxal (MGO) per kg, crystallised and then dissolved into your morning matrix for targeted wellness and gut health maintenance.</span></div>
+  <div class="hbot" id="hbot" aria-label="New Zealand MGO 850+ M&#257;nuka honey is an ultra-high-potency honey for wellness and gut health.">
+    <div class="hbot-track" id="hbotTrack"><span class="hbot-txt">New Zealand MGO 850+ M&#257;nuka honey is an ultra-high-potency honey for wellness and gut health.</span><span class="hbot-txt hbot-dup" aria-hidden="true">New Zealand MGO 850+ M&#257;nuka honey is an ultra-high-potency honey for wellness and gut health.</span></div>
   </div>
 </section>
 
@@ -4443,7 +4457,7 @@ body.pwgate-on{overflow:hidden}
     <div class="mbot-copy rv">
       <p class="eyebrow">The plant &middot; Our source</p>
       <h2 class="serif">M&#257;nuka.</h2>
-      <p class="mbot-lede"><a href="https://www.google.com/search?kgmid=%2Fm%2F01731q&amp;q=manuka+botanical+listing+m%C4%81nuka" target="_blank" rel="noopener noreferrer">M&#257;nuka</a> (<a href="https://www.google.com/search?kgmid=%2Fm%2F01731q&amp;q=manuka+botanical+listing+leptospermum+scoparium" target="_blank" rel="noopener noreferrer"><i>Leptospermum scoparium</i></a>) is an evergreen shrub or small tree in the myrtle family (Myrtaceae), indigenous to New Zealand and southeastern Australia.<a class="mbot-ref" href="https://en.wikipedia.org/wiki/M%C4%81nuka" target="_blank" rel="noopener noreferrer">[1]</a></p>
+      <p class="mbot-lede"><a href="https://www.google.com/search?kgmid=%2Fm%2F01731q&amp;q=manuka+botanical+listing+m%C4%81nuka" target="_blank" rel="noopener noreferrer">M&#257;nuka</a> (<a href="https://www.google.com/search?kgmid=%2Fm%2F01731q&amp;q=manuka+botanical+listing+leptospermum+scoparium" target="_blank" rel="noopener noreferrer"><i>Leptospermum scoparium</i></a>) <br> An evergreen small tree in the myrtle family (Myrtaceae), indigenous to New Zealand and southeastern Australia.<a class="mbot-ref" href="https://en.wikipedia.org/wiki/M%C4%81nuka" target="_blank" rel="noopener noreferrer">[1]</a></p>
       <p class="mbot-h3">Taxonomic Classification</p>
       <ul class="mbot-tax">
         <li><b>Binomial name.</b> <span><a href="https://www.google.com/search?kgmid=%2Fm%2F01731q&amp;q=manuka+botanical+listing+leptospermum+scoparium" target="_blank" rel="noopener noreferrer"><i>Leptospermum scoparium</i></a> J.R.Forst. &amp; G.Forst.</span></li>
@@ -4496,6 +4510,7 @@ body.pwgate-on{overflow:hidden}
 
 <!-- ================= RITUAL ================= -->
 <section class="sec tinted" id="ritual">
+  <div class="ritual-fluid" aria-hidden="true"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><span class="rf-veil"></span></div>
   <div class="wrap">
     <div class="sec-head rv">
       <p class="eyebrow dim">02 / The Ritual</p>
@@ -4713,17 +4728,17 @@ body.pwgate-on{overflow:hidden}
         <video src="merch-bee-tumbler.mp4" poster="merch-bee-tumbler-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Merch example: a tall glass tumbler etched with a Napoleonic bee, fizzing on a hexagonal wooden coaster"></video>
       </figure>
       <div class="rewards-copy">
-        <p class="eyebrow">3rd Month subscriber bonus gift</p>
+        <p class="eyebrow">HoniOra Subscriber Quarterly bonuses</p>
         <h3 class="serif">Stay with us. <em>Feel the Love.</em></h3>
-        <p class="rw-lede">Same sub per month plus a great HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> gift in your box every third month.<br>Share the love and get intro bonuses when your mates sign up.</p>
+        <p class="rw-lede">Subscribe and stay to get a great HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> gift in your delivery every quarter.<br>Share the love and get intro bonuses when your friends sign up.</p>
         <ul class="rw-ladder">
-          <li><b>Month 0</b><span>FOUNDERS GIFT PACK</span></li>
-          <li><b>Month 3</b><span>The HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> cap<i>Embroidered HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> logo. Forest green, bone or burgundy.</i></span></li>
+          <li><b>Month 0</b><span>HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> FOUNDERS GIFT PACK</span></li>
+          <li><b>Month 3</b><span>The HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> Dad cap<i>Embroidered HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> logo. Forest green, bone or burgundy.</i></span></li>
           <li><b>Month 6</b><span>The classic tee<i>Heavyweight cotton. Small HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> on the chest, big on the back.</i></span></li>
           <li><b>Month 9</b><span>The Founders tee plus 500 g MGO500+ HONI<i style="display:inline;font-style:italic;font-size:inherit;color:inherit;margin:0">ORA</i> M&#257;nuka Honi<i>Limited edition and numbered, with the HoniOra NZ map printed in green and gold on the back.</i></span></li>
-          <li class="rw-hero"><b>Month 12</b><span>The La Roch&egrave;re Abeille set<i>Six maxi long drink glasses in pressed glass, embossed with the Napoleonic bee. 460 ml each.</i></span></li>
+          <li class="rw-hero"><b>Month 12</b><span>The La Roch&egrave;re Abeille set<i>Six maxi long drink glasses 460 ml, quality pressed glass, classic French glassware embossed with the Napoleon&rsquo;s bee.</i></span></li>
         </ul>
-        <p class="rw-fine">Rewards ship in your monthly box after each paid 3rd month. Choose sizes and colours in your account. Cancel any time and keep what has shipped. Merch shown is an example and may change before launch.</p>
+        <p class="rw-fine">Rewards ship with monthly deliveries after each paid 3rd month. Choose sizes and colours in your account. Cancel any time and keep what has shipped. Merch shown is an example and may change before launch :).</p>
       </div>
     </div>
 
@@ -6060,7 +6075,7 @@ body.pwgate-on{overflow:hidden}
          rather than appending it at the bottom. -->
 
     <article class="blogpost rv">
-      <p class="blogpost-meta">Article 11 &middot; Ingredients</p>
+      <p class="blogpost-meta">Article 12 &middot; Ingredients</p>
       <h3 class="serif blogpost-title">Dr Andrew Huberman:<br>Creatine &mdash; 5g Is the Optimal Dose</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="M7q419Dw_i4" style="aspect-ratio:1254/2266">
@@ -6072,12 +6087,24 @@ body.pwgate-on{overflow:hidden}
     </article>
 
     <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 10 &middot; Ingredients</p>
+      <p class="blogpost-meta">Article 11 &middot; Ingredients</p>
       <h3 class="serif blogpost-title">Dr Vicki Petersen:<br>The Powerful Benefits of M&#257;nuka Honey</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="d7Bky7AMQQw" style="aspect-ratio:1266/2256">
         <img width="1266" height="2256" src="blog-manuka-benefits.jpg" alt="YouTube Shorts still of Dr Vicki Petersen mid-sentence with the on-screen caption 'so manuka honey is', from the video The Powerful Benefits of Manuka Honey">
         <a class="blogplay" href="https://youtube.com/shorts/d7Bky7AMQQw?si=EMphOQL0GW6nR54B" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Vicki Petersen, The Powerful Benefits of Manuka Honey">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+        </a>
+      </figure>
+    </article>
+
+    <article class="blogpost rv" style="margin-top:56px">
+      <p class="blogpost-meta">Article 10 &middot; Movement</p>
+      <h3 class="serif blogpost-title">Dr Alyssa Lu @ ProFormance Sports Therapy:<br>Move Your Body or Lose It</h3>
+
+      <figure class="blogpost-fig video-fig" data-yt="7Zd-wfpNX1w" style="aspect-ratio:1184/1789">
+        <img width="1184" height="1789" src="blog-alyssa-seated-ir.jpg" alt="YouTube Shorts still of Dr Alyssa Lu seated on a chair demonstrating a seated internal rotation stretch, with the on-screen caption 'Unlock your body with these moves, Seated IR'">
+        <a class="blogplay" href="https://youtube.com/shorts/7Zd-wfpNX1w?si=e3HEYed-fZr1vpG_" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Alyssa Lu, Move Your Body or Lose It, seated internal rotation">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
       </figure>
@@ -7987,47 +8014,37 @@ body.pwgate-on{overflow:hidden}
 
       markFocus();
 
-      /* screen 5: hold the beekeeper image (with the scroller along its foot) until the whole line has slid through */
+      /* screen 5: the Mānuka line sweeps right-to-left tied to page scroll as the beekeeper banner
+         scrolls past normally -- no pin, no sticky hold, no freeze-frame */
       var bee = document.querySelector('.manukapan'), hbot = document.getElementById('hbot'), hbTrack = document.getElementById('hbotTrack');
       var hbDistance = function(){
         if (!hbot || !hbTrack) return 0;
         var t = hbTrack.querySelector('.hbot-txt');
         return t ? Math.max(0, t.offsetWidth - hbot.clientWidth) : 0;
       };
-      var HB_SPAN = function(){ return hbDistance() * 0.6; };
-      var HB_TAIL = function(){ return window.innerHeight * 0.2; };
-      /* the hold is native CSS position:sticky inside a tall wrapper (no JS pin switching fixed/relative,
-         so there is no jump when the page lets go). ScrollTrigger only reads the scroll and slides the text. */
-      var hbWrap = null, hbSize = null, beeImg = bee ? bee.querySelector('img') : null;
-      if (bee && hbot && hbTrack && bee.parentNode) {
-        hbot.classList.add('scrub');
-        hbWrap = document.createElement('div');
-        hbWrap.className = 'manuka-hold';
-        bee.parentNode.insertBefore(hbWrap, bee);
-        hbWrap.appendChild(bee);
-        bee.classList.add('is-sticky');
-        hbSize = function(){ hbWrap.style.height = (bee.offsetHeight + HB_SPAN() + HB_TAIL()) + 'px'; };
-        hbSize();
-        ScrollTrigger.addEventListener('refreshInit', hbSize);
-      }
-      var hst = hbWrap ? ScrollTrigger.create({
-        trigger: hbWrap,
-        start: 'top top+=70',
-        end: function(){ return '+=' + (HB_SPAN() + HB_TAIL()); },
+      if (hbot) hbot.classList.add('scrub');
+      /* full cross-screen sweep: text starts just off the right edge and exits off the left,
+         mapped linearly to the banner's scroll through the viewport (right to left) */
+      var hbSweep = function(){
+        var t = hbTrack ? hbTrack.querySelector('.hbot-txt') : null;
+        var tw = t ? t.offsetWidth : 0;
+        var cw = hbot ? hbot.clientWidth : 0;
+        return { start: cw, travel: cw + tw };
+      };
+      var hst = (bee && hbot && hbTrack) ? ScrollTrigger.create({
+        trigger: bee,
+        start: 'top bottom',
+        end: 'bottom top',
+        scrub: true,
         invalidateOnRefresh: true,
         onUpdate: function(self){
-          var total = HB_SPAN() + HB_TAIL();
-          var f = HB_SPAN() ? Math.min(1, (self.progress * total) / HB_SPAN()) : 0;
-          gsap.set(hbTrack, { x: -hbDistance() * f });
-          if (beeImg) beeImg.style.objectPosition = '50% ' + (f * 100) + '%';
+          var s = hbSweep();
+          gsap.set(hbTrack, { x: s.start - self.progress * s.travel });
         }
       }) : null;
 
       return function(){          /* cleanup when the query stops matching */
         if (hst) hst.kill();
-        if (hbSize) ScrollTrigger.removeEventListener('refreshInit', hbSize);
-        if (hbWrap && hbWrap.parentNode) { bee.classList.remove('is-sticky'); hbWrap.parentNode.insertBefore(bee, hbWrap); hbWrap.parentNode.removeChild(hbWrap); }
-        if (beeImg) beeImg.style.objectPosition = '';
         if (hbot) hbot.classList.remove('scrub');
         if (hbTrack) gsap.set(hbTrack, { clearProps: 'transform' });
         if (ist) ist.kill();
