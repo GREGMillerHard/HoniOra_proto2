@@ -693,10 +693,10 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 
 /* ---------- manuka botanical / taxonomy : full-bleed rotated flower, bleeds off right ---------- */
 #manukabot{position:relative;overflow:hidden;background:#0F2A1D;color:#F6EEDC;isolation:isolate;min-height:clamp(600px,60vw,880px);display:flex;align-items:center}
-#manukabot .mbot-bg{position:absolute;top:50%;right:clamp(-200px,-8vw,-70px);transform:translateY(calc(-51.8% + 34px));width:clamp(1000px,96vw,1700px);height:auto;max-width:none;z-index:0;pointer-events:none}
+#manukabot .mbot-bg{position:absolute;top:50%;right:clamp(-250px,calc(-8vw - 50px),-120px);transform:translateY(calc(-51.8% + 34px));width:clamp(1000px,96vw,1700px);height:auto;max-width:none;z-index:0;pointer-events:none}
 #manukabot .mbot-scrim{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#0F2A1D 0%,#0F2A1D 20%,rgba(15,42,29,.55) 29%,rgba(15,42,29,0) 36%)}
 #manukabot .mbot-wrap{position:relative;z-index:2;width:100%;max-width:none;margin:0;padding:clamp(40px,5vw,72px) 0;display:grid;grid-template-columns:1fr 1fr}
-#manukabot .mbot-copy{grid-column:1;justify-self:center;max-width:clamp(470px,44vw,640px);padding:0 24px}
+#manukabot .mbot-copy{grid-column:1;justify-self:center;max-width:clamp(470px,44vw,640px);padding:0 24px;transform:translateX(-10px)}
 #manukabot .eyebrow{color:#D9A93A;font-size:clamp(12px,1.05vw,15px)}
 #manukabot h2.serif{color:#F6EEDC;margin:0 0 clamp(16px,2vw,26px);font-size:clamp(48px,6vw,92px)}
 #manukabot .mbot-lede{font-size:clamp(18px,1.7vw,25px);line-height:1.58;color:rgba(246,238,220,.92);margin:0 0 clamp(24px,2.8vw,36px);text-shadow:0 1px 10px rgba(10,16,12,.5)}
@@ -708,12 +708,18 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 #manukabot .mbot-tax li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid rgba(246,238,220,.14);font-size:18px;line-height:1.45;color:#F6EEDC}
 #manukabot .mbot-tax b{flex:0 0 150px;color:#D9A93A;font-weight:600}
 #manukabot .mbot-tax i{font-style:italic}
+/* width-specific nudge: below the wide range the branch reaches the copy, so push the
+   image a little further right as the screen narrows. Value matches the main rule at the
+   1550 breakpoint (no jump) and is capped so the flower never slides too far off. */
+@media(max-width:1550px) and (min-width:821px){
+  #manukabot .mbot-bg{right:clamp(-300px,calc(52vw - 980px),-174px)}
+}
 @media(max-width:820px){
   #manukabot{min-height:0;display:block}
   #manukabot .mbot-bg{position:relative;left:auto;top:auto;right:auto;bottom:auto;transform:none;width:100%;height:auto}
   #manukabot .mbot-scrim{display:none}
   #manukabot .mbot-wrap{display:block;padding-left:clamp(20px,5vw,32px);padding-right:clamp(20px,5vw,32px);padding-top:clamp(26px,6vw,40px);padding-bottom:clamp(30px,7vw,48px)}
-  #manukabot .mbot-copy{max-width:none;margin-left:0;justify-self:stretch;padding:0}
+  #manukabot .mbot-copy{max-width:none;margin-left:0;justify-self:stretch;padding:0;transform:none}
   #manukabot .mbot-tax{max-width:none}
 }
 
