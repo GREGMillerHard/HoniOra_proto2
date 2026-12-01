@@ -126,7 +126,7 @@ section[id],div[id="about"],#honiblog-rachael{scroll-margin-top:160px}
 #lemon{scroll-margin-top:calc(88px - clamp(80px,11vw,152px))}
 #science{scroll-margin-top:calc(88px - clamp(80px,11vw,152px))} /* 06 / Dissolve: eyebrow right under the nav bar */
 #rita{scroll-margin-top:67px}
-#ritual{scroll-margin-top:67px;isolation:isolate}
+#ritual{scroll-margin-top:67px;isolation:isolate;overflow:clip}
 /* 02 / The Ritual: animated fluid gold-and-cream background, pure CSS, slow organic swirl */
 #ritual>.wrap{position:relative;z-index:1}
 .ritual-fluid{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#F8F2E2}
@@ -141,6 +141,14 @@ section[id],div[id="about"],#honiblog-rachael{scroll-margin-top:160px}
 @keyframes rf3{0%{transform:translate(0,0) rotate(0deg) scale(1.1)}100%{transform:translate(10%,-12%) rotate(30deg) scale(1)}}
 @keyframes rf4{0%{transform:translate(0,0) rotate(0deg) scale(1)}100%{transform:translate(-14%,-10%) rotate(-28deg) scale(1.16)}}
 @media(prefers-reduced-motion:reduce){.ritual-fluid i{animation:none}}
+/* 02 / The Ritual: concentric rings pulse outward from the counter, a new ring every second */
+.timer-pulse{position:absolute;left:50%;top:50%;width:100%;height:100%;transform:translate(-50%,-50%);pointer-events:none;z-index:-1}
+.timer-pulse i{position:absolute;left:50%;top:50%;width:100%;height:100%;border:2px solid rgba(201,150,43,.5);border-radius:50%;transform:translate(-50%,-50%) scale(.3);opacity:0;animation:ritualPing 4s ease-out infinite;will-change:transform,opacity}
+.timer-pulse i:nth-child(2){animation-delay:1s}
+.timer-pulse i:nth-child(3){animation-delay:2s}
+.timer-pulse i:nth-child(4){animation-delay:3s}
+@keyframes ritualPing{0%{transform:translate(-50%,-50%) scale(.3);opacity:.55}70%{opacity:.12}100%{transform:translate(-50%,-50%) scale(2.7);opacity:0}}
+@media(prefers-reduced-motion:reduce){.timer-pulse i{animation:none}}
 #triad{scroll-margin-top:calc(88px - clamp(80px,11vw,152px))}
 #nitric-oxide{scroll-margin-top:calc(80px - clamp(80px,11vw,152px))} /* eyebrow lands right under the nav bar */
 #glp1{scroll-margin-top:calc(88px - clamp(80px,11vw,152px))}
@@ -769,16 +777,16 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 /* third scroller: sits along the bottom of the beekeeper image (screen 5). On desktop the page pins the
    image and the scroll slides the text; below 1001px (nothing pinned) it drifts on its own. */
 .hbot{position:absolute;left:0;right:0;bottom:0;z-index:3;overflow:hidden;line-height:1.2;
-  padding:clamp(12px,1.6vw,22px) 0;background:linear-gradient(to top,rgba(14,9,2,.72),rgba(14,9,2,.5));
+  padding:clamp(12px,1.6vw,22px) 0;background:linear-gradient(to top,rgba(150,107,22,.82),rgba(201,150,43,.6));
   border-top:1px solid rgba(255,248,230,.3)}
-.hbot-track{display:flex;width:max-content;padding-left:50vw;animation:hbotScroll 150s linear infinite;will-change:transform}
-.hbot:hover .hbot-track{animation-play-state:paused}
+.hbot-track{display:block;width:100%;will-change:auto}
+.hbot-txt[aria-hidden]{display:none}
 .hbot.scrub .hbot-track{animation:none;padding-left:0}
 .hbot.scrub .hbot-dup{display:none}
-.hbot.scrub .hbot-txt{padding-left:0;padding-right:0}
-.hbot-txt{flex:none;white-space:nowrap;padding-right:clamp(60px,8vw,140px);
-  font-family:Arial,'Helvetica Neue',Helvetica,'Liberation Sans',sans-serif;font-weight:700;
-  font-size:clamp(22px,2.6vw,40px);letter-spacing:-.01em;color:#fff;line-height:1.2;
+.hbot.scrub .hbot-txt{padding-left:4vw;padding-right:4vw}
+.hbot-txt{display:block;width:100%;white-space:normal;text-align:center;padding:0 clamp(16px,4vw,48px);
+  font-family:Arial,'Helvetica Neue',Helvetica,'Liberation Sans',sans-serif;font-weight:400;text-transform:uppercase;
+  font-size:clamp(14px,1.7vw,24px);letter-spacing:.04em;color:#fff;line-height:1.3;
   text-shadow:0 1px 8px rgba(0,0,0,.5)}
 .hbot-txt i{font-style:italic}
 /* the track opens with 50vw of padding so the first word starts mid-screen; -50% of the box is 25vw + one copy, so add 25vw back to travel exactly one copy */
@@ -4515,11 +4523,12 @@ body.pwgate-on{overflow:hidden}
     <div class="sec-head rv">
       <p class="eyebrow dim">02 / The Ritual</p>
       <h2 class="serif oneline long">Ready in 60 seconds. <em>Then you own the day.</em></h2>
-      <p class="lede">HONI<i>ORA</i> turns sixty seconds into a daily pause. Tear one stack, pour it in, let it fizz, <br>and use the minute to set the day's first intention, before the phone, before the noise.<br>Ka pai starts small: one minute, chosen on purpose, every day.</p>
+      <p class="lede">HONI<i>ORA</i> turns sixty seconds into a daily ritual. Tear open a HONI<i>ORA</i> Hexcell, pour it in, let the fizz begin: use the minute to set your first intention, before the phone, before the noise.<br>Ka pai starts small: one minute, chosen on purpose, every day.</p>
     </div>
     <div class="ritual-grid">
       <div class="rv">
         <div class="timer">
+          <div class="timer-pulse" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
           <div class="ring"></div>
           <b id="cd">60</b>
           <span>seconds<br>until ready</span>
@@ -6075,7 +6084,7 @@ body.pwgate-on{overflow:hidden}
          rather than appending it at the bottom. -->
 
     <article class="blogpost rv">
-      <p class="blogpost-meta">Article 12 &middot; Ingredients</p>
+      <p class="blogpost-meta">Article 11 &middot; Ingredients</p>
       <h3 class="serif blogpost-title">Dr Andrew Huberman:<br>Creatine &mdash; 5g Is the Optimal Dose</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="M7q419Dw_i4" style="aspect-ratio:1254/2266">
@@ -6087,24 +6096,12 @@ body.pwgate-on{overflow:hidden}
     </article>
 
     <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 11 &middot; Ingredients</p>
+      <p class="blogpost-meta">Article 10 &middot; Ingredients</p>
       <h3 class="serif blogpost-title">Dr Vicki Petersen:<br>The Powerful Benefits of M&#257;nuka Honey</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="d7Bky7AMQQw" style="aspect-ratio:1266/2256">
         <img width="1266" height="2256" src="blog-manuka-benefits.jpg" alt="YouTube Shorts still of Dr Vicki Petersen mid-sentence with the on-screen caption 'so manuka honey is', from the video The Powerful Benefits of Manuka Honey">
         <a class="blogplay" href="https://youtube.com/shorts/d7Bky7AMQQw?si=EMphOQL0GW6nR54B" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Vicki Petersen, The Powerful Benefits of Manuka Honey">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
-        </a>
-      </figure>
-    </article>
-
-    <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 10 &middot; Movement</p>
-      <h3 class="serif blogpost-title">Dr Alyssa Lu @ ProFormance Sports Therapy:<br>Move Your Body or Lose It</h3>
-
-      <figure class="blogpost-fig video-fig" data-yt="7Zd-wfpNX1w" style="aspect-ratio:1184/1789">
-        <img width="1184" height="1789" src="blog-alyssa-seated-ir.jpg" alt="YouTube Shorts still of Dr Alyssa Lu seated on a chair demonstrating a seated internal rotation stretch, with the on-screen caption 'Unlock your body with these moves, Seated IR'">
-        <a class="blogplay" href="https://youtube.com/shorts/7Zd-wfpNX1w?si=e3HEYed-fZr1vpG_" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Alyssa Lu, Move Your Body or Lose It, seated internal rotation">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
       </figure>
@@ -6123,19 +6120,7 @@ body.pwgate-on{overflow:hidden}
     </article>
 
     <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 08 &middot; Ingredients</p>
-      <h3 class="serif blogpost-title">The Diary of a CEO Steven Bartlett<br>and Dr Louisa Nicola:<br>Biggest Creatine Lie Exposed?!</h3>
-
-      <figure class="blogpost-fig video-fig" data-yt="KXlkaC2tHZg" style="aspect-ratio:1260/2154">
-        <img width="1260" height="2154" src="blog-creatine-lie-exposed.jpg" alt="YouTube Shorts split-screen still from The Diary of a CEO: a host stirring creatine powder into a jar of water above the on-screen headline 'The biggest lies about creatine!', with clinical neurophysiologist Louisa Nicola below, labelled 'Cognitive decline expert'">
-        <a class="blogplay" href="https://youtube.com/shorts/KXlkaC2tHZg?si=f96b6U6_ixXuSqrJ" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Louisa Nicola on The Diary of a CEO, Biggest Creatine Lie Exposed?!">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
-        </a>
-      </figure>
-    </article>
-
-    <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 07 &middot; Nutrition</p>
+      <p class="blogpost-meta">Article 08 &middot; Nutrition</p>
       <h3 class="serif blogpost-title">SLIMLAND:<br>Why Kiwis are a GOATED Fruit</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="tiKZwCxxdMA" style="aspect-ratio:1268/2262">
@@ -6147,7 +6132,7 @@ body.pwgate-on{overflow:hidden}
     </article>
 
     <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 06 &middot; Ingredients</p>
+      <p class="blogpost-meta">Article 07 &middot; Ingredients</p>
       <h3 class="serif blogpost-title">Dr Berg:<br>Pomegranate Does THIS for Your Body!</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="8Tw0-Yv4nxA" style="aspect-ratio:1274/2130">
@@ -6159,7 +6144,7 @@ body.pwgate-on{overflow:hidden}
     </article>
 
     <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 05 &middot; Ingredients</p>
+      <p class="blogpost-meta">Article 06 &middot; Ingredients</p>
       <h3 class="serif blogpost-title">Dr Daniel Amen, Amen Clinic:<br>Can Saffron Increase Your Mood?</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="Ngx0F0TaBq0" style="aspect-ratio:1262/2154">
@@ -6171,7 +6156,7 @@ body.pwgate-on{overflow:hidden}
     </article>
 
     <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 04 &middot; Ingredients</p>
+      <p class="blogpost-meta">Article 05 &middot; Ingredients</p>
       <h3 class="serif blogpost-title">Dr Stacy Sims:<br>Should You Take Rhodiola?</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="5wSvZKDGLW0" style="aspect-ratio:1224/2084">
@@ -6183,12 +6168,24 @@ body.pwgate-on{overflow:hidden}
     </article>
 
     <article class="blogpost rv" style="margin-top:56px">
-      <p class="blogpost-meta">Article 03 &middot; Ingredients</p>
+      <p class="blogpost-meta">Article 04 &middot; Ingredients</p>
       <h3 class="serif blogpost-title">Bryan Johnson:<br>Extra Virgin Olive Oil is Better Than Ozempic</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="SZS4lVGoz6I" style="aspect-ratio:1262/2262">
         <img width="1262" height="2262" src="blog-olive-oil-ozempic.jpg" alt="YouTube Shorts still of Bryan Johnson mid-sentence with the on-screen caption 'Virgin Olive Oil', from the video Extra Virgin Olive Oil is Better Than Ozempic">
         <a class="blogplay" href="https://youtube.com/shorts/SZS4lVGoz6I?si=cYpdmy_GfhhZ4uKm" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Bryan Johnson, Extra Virgin Olive Oil is Better Than Ozempic">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+        </a>
+      </figure>
+    </article>
+
+    <article class="blogpost rv" style="margin-top:56px">
+      <p class="blogpost-meta">Article 03 &middot; Movement</p>
+      <h3 class="serif blogpost-title">Dr Alyssa Lu @ ProFormance Sports Therapy:<br>Move Your Body or Lose It</h3>
+
+      <figure class="blogpost-fig video-fig" data-yt="7Zd-wfpNX1w" style="aspect-ratio:1184/1789">
+        <img width="1184" height="1789" src="blog-alyssa-seated-ir.jpg" alt="YouTube Shorts still of Dr Alyssa Lu seated on a chair demonstrating a seated internal rotation stretch, with the on-screen caption 'Unlock your body with these moves, Seated IR'">
+        <a class="blogplay" href="https://youtube.com/shorts/7Zd-wfpNX1w?si=e3HEYed-fZr1vpG_" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Alyssa Lu, Move Your Body or Lose It, seated internal rotation">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
       </figure>
@@ -8022,26 +8019,8 @@ body.pwgate-on{overflow:hidden}
         var t = hbTrack.querySelector('.hbot-txt');
         return t ? Math.max(0, t.offsetWidth - hbot.clientWidth) : 0;
       };
-      if (hbot) hbot.classList.add('scrub');
-      /* full cross-screen sweep: text starts just off the right edge and exits off the left,
-         mapped linearly to the banner's scroll through the viewport (right to left) */
-      var hbSweep = function(){
-        var t = hbTrack ? hbTrack.querySelector('.hbot-txt') : null;
-        var tw = t ? t.offsetWidth : 0;
-        var cw = hbot ? hbot.clientWidth : 0;
-        return { start: cw, travel: cw + tw };
-      };
-      var hst = (bee && hbot && hbTrack) ? ScrollTrigger.create({
-        trigger: bee,
-        start: 'top bottom',
-        end: 'bottom top',
-        scrub: true,
-        invalidateOnRefresh: true,
-        onUpdate: function(self){
-          var s = hbSweep();
-          gsap.set(hbTrack, { x: s.start - self.progress * s.travel });
-        }
-      }) : null;
+      /* the Mānuka line is a static, centered, uppercase caption now -- no scroll animation */
+      var hst = null;
 
       return function(){          /* cleanup when the query stops matching */
         if (hst) hst.kill();
