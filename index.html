@@ -129,17 +129,17 @@ section[id],div[id="about"],#honiblog-rachael{scroll-margin-top:160px}
 #ritual{scroll-margin-top:67px;isolation:isolate;overflow:clip}
 /* 02 / The Ritual: animated fluid gold-and-cream background, pure CSS, slow organic swirl */
 #ritual>.wrap{position:relative;z-index:1}
-.ritual-fluid{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#F8F2E2}
-.ritual-fluid i{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform;opacity:.85}
-.ritual-fluid .f1{width:72%;height:72%;left:-14%;top:-18%;background:radial-gradient(circle at 50% 50%,rgba(226,178,74,.85),rgba(226,178,74,0) 70%);animation:rf1 34s ease-in-out infinite alternate}
-.ritual-fluid .f2{width:64%;height:64%;right:-12%;top:8%;background:radial-gradient(circle at 50% 50%,rgba(249,242,224,.95),rgba(249,242,224,0) 70%);animation:rf2 40s ease-in-out infinite alternate}
-.ritual-fluid .f3{width:80%;height:80%;left:6%;bottom:-26%;background:radial-gradient(circle at 50% 50%,rgba(201,150,43,.7),rgba(201,150,43,0) 70%);animation:rf3 46s ease-in-out infinite alternate}
-.ritual-fluid .f4{width:56%;height:56%;right:4%;bottom:-6%;background:radial-gradient(circle at 50% 50%,rgba(246,238,220,.9),rgba(246,238,220,0) 70%);animation:rf4 38s ease-in-out infinite alternate}
-.ritual-fluid .rf-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(248,242,226,.55),rgba(248,242,226,.3) 50%,rgba(248,242,226,.6))}
-@keyframes rf1{0%{transform:translate(0,0) rotate(0deg) scale(1)}100%{transform:translate(14%,10%) rotate(40deg) scale(1.18)}}
-@keyframes rf2{0%{transform:translate(0,0) rotate(0deg) scale(1.05)}100%{transform:translate(-12%,14%) rotate(-34deg) scale(1.2)}}
-@keyframes rf3{0%{transform:translate(0,0) rotate(0deg) scale(1.1)}100%{transform:translate(10%,-12%) rotate(30deg) scale(1)}}
-@keyframes rf4{0%{transform:translate(0,0) rotate(0deg) scale(1)}100%{transform:translate(-14%,-10%) rotate(-28deg) scale(1.16)}}
+.ritual-fluid{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(circle at 50% 50%,#F2E4C0 0%,#F8F2E2 64%)}
+.ritual-fluid i{position:absolute;filter:blur(74px);will-change:transform,border-radius}
+.ritual-fluid .f1{width:46%;height:46%;left:27%;top:27%;background:radial-gradient(circle at 50% 50%,rgba(190,138,38,.72),rgba(190,138,38,0) 68%);border-radius:48% 52% 56% 44%/52% 46% 54% 48%;opacity:.9;animation:rf1 23s ease-in-out infinite alternate}
+.ritual-fluid .f2{width:62%;height:62%;left:19%;top:20%;background:radial-gradient(circle at 50% 50%,rgba(214,162,54,.5),rgba(214,162,54,0) 70%);border-radius:54% 46% 48% 52%/46% 54% 46% 54%;opacity:.85;animation:rf2 29s ease-in-out infinite alternate}
+.ritual-fluid .f3{width:33%;height:33%;left:33%;top:34%;background:radial-gradient(circle at 50% 50%,rgba(168,118,28,.62),rgba(168,118,28,0) 66%);border-radius:50% 50% 44% 56%/56% 44% 52% 48%;opacity:.82;animation:rf3 19s ease-in-out infinite alternate}
+.ritual-fluid .f4{width:86%;height:86%;left:7%;top:7%;background:radial-gradient(circle at 50% 50%,rgba(249,242,224,.6),rgba(249,242,224,0) 72%);border-radius:46% 54% 50% 50%/52% 48% 50% 50%;opacity:.72;animation:rf4 33s ease-in-out infinite alternate}
+.ritual-fluid .rf-veil{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(248,242,226,.16) 0%,rgba(248,242,226,.44) 72%)}
+@keyframes rf1{0%{transform:translate(-5%,-4%) scale(1) rotate(0deg);border-radius:48% 52% 56% 44%/52% 46% 54% 48%}50%{transform:translate(4%,5%) scale(1.12) rotate(14deg);border-radius:56% 44% 48% 52%/46% 56% 44% 56%}100%{transform:translate(-3%,4%) scale(1.05) rotate(-8deg);border-radius:52% 48% 52% 48%/54% 46% 54% 46%}}
+@keyframes rf2{0%{transform:translate(4%,-3%) scale(1.04) rotate(0deg);border-radius:54% 46% 48% 52%/46% 54% 46% 54%}50%{transform:translate(-5%,4%) scale(1.14) rotate(-12deg);border-radius:46% 54% 56% 44%/54% 46% 52% 48%}100%{transform:translate(3%,-4%) scale(1.08) rotate(10deg);border-radius:52% 48% 46% 54%/48% 52% 46% 54%}}
+@keyframes rf3{0%{transform:translate(0,0) scale(1.06) rotate(0deg);border-radius:50% 50% 44% 56%/56% 44% 52% 48%}50%{transform:translate(5%,-5%) scale(1) rotate(16deg);border-radius:44% 56% 52% 48%/48% 52% 56% 44%}100%{transform:translate(-4%,4%) scale(1.1) rotate(-10deg);border-radius:52% 48% 50% 50%/50% 50% 48% 52%}}
+@keyframes rf4{0%{transform:translate(-3%,-3%) scale(1) rotate(0deg)}50%{transform:translate(3%,3%) scale(1.08) rotate(8deg)}100%{transform:translate(-2%,2%) scale(1.04) rotate(-6deg)}}
 @media(prefers-reduced-motion:reduce){.ritual-fluid i{animation:none}}
 /* 02 / The Ritual: concentric rings pulse outward from the counter, a new ring every second */
 .timer-pulse{position:absolute;left:50%;top:50%;width:100%;height:100%;transform:translate(-50%,-50%);pointer-events:none;z-index:-1}
@@ -173,11 +173,11 @@ section[id],div[id="about"],#honiblog-rachael{scroll-margin-top:160px}
 /* home screen: same silk flow as Taste / Protocol / GLP-1, spread over the tall hero */
 /* hero background: "Pearl" -- airy near-white with a faint pale-gold silk shimmer (hero only; the
    other silk sections keep the shared look) */
-.hero{isolation:isolate;background:#FFFFFF}
+.hero{isolation:isolate;background:#FFFFFF;overflow:clip}
 /* (user request) screen 1 back to a 100% white background: silk shimmer layers off */
 .hero .taste-silk{display:none}
 /* hero first screen: same treatment as the 01 / The Ritual section (looping glass video, dark scrim, light copy), glass video removed */
-.hero .hero-bg{position:absolute;left:0;top:0;width:100%;height:var(--herobg-h,100svh);min-height:640px;object-fit:cover;z-index:-2;pointer-events:none}
+.hero .hero-bg{position:absolute;left:0;top:0;width:100%;height:var(--herobg-h,100svh);min-height:640px;object-fit:cover;z-index:-2;pointer-events:none;transform:scale(1.09);transform-origin:50% 0}
 .hero .hero-bg-scrim{position:absolute;left:0;top:0;width:100%;height:var(--herobg-h,100svh);min-height:640px;z-index:-1;pointer-events:none;
   background:linear-gradient(180deg,rgba(24,15,2,.55) 0%,rgba(24,15,2,.42) 40%,rgba(24,15,2,.55) 100%)}
 .hero-img-col{mix-blend-mode:normal !important}
@@ -8022,10 +8022,36 @@ body.pwgate-on{overflow:hidden}
       /* the Mānuka line is a static, centered, uppercase caption now -- no scroll animation */
       var hst = null;
 
+      /* screen "02 / The Ritual": once the section is centred on screen, pin it and let the
+         scroll zoom the whole scene (fluid background + counter) straight into the centre,
+         super close, then fade it out so the next section is revealed beyond the numbers. */
+      var rit = document.getElementById('ritual');
+      var ritWrap = rit ? rit.querySelector('.wrap') : null;
+      var ritFluid = rit ? rit.querySelector('.ritual-fluid') : null;
+      var ritZoom = [ritFluid, ritWrap].filter(Boolean);
+      var rst = (rit && ritZoom.length) ? ScrollTrigger.create({
+        trigger: rit,
+        start: 'center center',
+        end: '+=145%',
+        pin: true,
+        pinSpacing: true,
+        anticipatePin: 1,
+        scrub: 0.6,
+        invalidateOnRefresh: true,
+        onUpdate: function(self){
+          var p = self.progress;
+          var s = 1 + p * p * 11;                               /* ease-in zoom, super close by the end */
+          var o = p < 0.7 ? 1 : Math.max(0, 1 - (p - 0.7) / 0.3);  /* fade out in the last third */
+          gsap.set(ritZoom, { scale: s, opacity: o, transformOrigin: '50% 56%', force3D: true });
+        }
+      }) : null;
+
       return function(){          /* cleanup when the query stops matching */
         if (hst) hst.kill();
         if (hbot) hbot.classList.remove('scrub');
         if (hbTrack) gsap.set(hbTrack, { clearProps: 'transform' });
+        if (rst) rst.kill();
+        if (ritZoom.length) gsap.set(ritZoom, { clearProps: 'transform,opacity' });
         if (ist) ist.kill();
         gsap.set(track, { clearProps: 'transform' });
         if (iTrack) gsap.set(iTrack, { clearProps: 'transform' });
