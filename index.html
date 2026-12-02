@@ -3540,6 +3540,13 @@ header{padding-top:9px;padding-bottom:9px}
 .rewards{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;max-width:1040px;margin:clamp(40px,6vw,72px) auto 0;padding:clamp(20px,3vw,36px);background:#fff;border:1px solid var(--line);border-radius:18px}
 .rewards-media{margin:0;border-radius:14px;overflow:hidden;background:#eceae6;aspect-ratio:720/1110}
 .rewards-media video{display:block;width:100%;height:100%;object-fit:cover}
+/* founders rewards: flipping Hexcell (front 5s, flip to back 5s, flip back, loop) */
+.rewards-media.hexflip{display:flex;align-items:center;justify-content:center;background:transparent;perspective:1500px}
+.hexflip-inner{position:relative;width:92%;aspect-ratio:1000/918;transform-style:preserve-3d;animation:hexFlip 11s cubic-bezier(.62,0,.38,1) infinite;will-change:transform}
+.hexflip-face{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;-webkit-backface-visibility:hidden;backface-visibility:hidden;filter:drop-shadow(0 14px 26px rgba(80,55,10,.22))}
+.hexflip-back{transform:rotateY(180deg)}
+@keyframes hexFlip{0%,45%{transform:rotateY(0deg)}50%,95%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+@media(prefers-reduced-motion:reduce){.hexflip-inner{animation:none}}
 .rewards-copy .eyebrow{margin:0 0 10px}
 .rewards-copy h3{font-size:clamp(28px,3vw,40px);line-height:1.1;margin:0 0 12px;color:var(--ink)}
 .rewards-copy h3 em{color:var(--gold-deep)}
@@ -4733,8 +4740,11 @@ body.pwgate-on{overflow:hidden}
     </div>
 
     <div class="rewards rv" id="founders-rewards">
-      <figure class="rewards-media">
-        <video src="merch-bee-tumbler.mp4" poster="merch-bee-tumbler-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Merch example: a tall glass tumbler etched with a Napoleonic bee, fizzing on a hexagonal wooden coaster"></video>
+      <figure class="rewards-media hexflip" aria-label="HoniOra Hexcell, front and back">
+        <div class="hexflip-inner">
+          <img class="hexflip-face hexflip-front" src="hex-front.webp" srcset="hex-front-lite.webp 500w, hex-front.webp 1000w" sizes="380px" width="1000" height="918" alt="HoniOra Hexcell, gold hexagonal sachet, front with the HoniOra mark">
+          <img class="hexflip-face hexflip-back" src="hex-back.webp" srcset="hex-back-lite.webp 500w, hex-back.webp 1000w" sizes="380px" width="1000" height="918" alt="HoniOra Hexcell, back with ingredient panel and QR code">
+        </div>
       </figure>
       <div class="rewards-copy">
         <p class="eyebrow">HoniOra Subscriber Quarterly bonuses</p>
