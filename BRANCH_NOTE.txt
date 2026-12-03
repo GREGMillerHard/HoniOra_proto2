@@ -5,3 +5,57 @@ Branch C from Master Site A, 2026-10-24
 2026-11-04 (zip 143): S7 renamed to vitAlign across the site (same product, FutureCeuticals). Image files keep their s7 filenames and are used for vitAlign. Copy not yet checked against the vitAlign page: seven plant list, 60 mg dose (page states 50 mg clinical), 230 percent claim.
 
 2026-11-04 (zip 144): seven plant list kept under vitAlign. Added supplier-page claims (standardised to 60 percent polyphenols, 30 percent catechins, 3 percent curcuminoids; supplier studies at 50 mg report lower mitochondrial free radicals, improved mitochondrial oxygen consumption, balanced immune response) to the NO card, hero caption, BOM row and Ask Honi. Seven plant list, 230 percent claim and PMID 38612462 still unconfirmed against FutureCeuticals pages. Dose stays 60 mg.
+
+2026-12-03: Branch HONIORA_2026_SP20_MASTER from v377. Lean working copy. Main CSS moved to site-1.css and site-2.css, main script to site-1.js, two embedded images to inline-img-1.webp and inline-img-2.webp (all flat, same folder). index.html cut from 899 KB to 341 KB. Changelog README left in v377. Content unchanged.
+
+2026-12-03 (v378): Burger menus rebuilt as translucent gold Hexcell panels (hex-front.webp). Links ranked from the logo outward. Equal size, no overlap. Mobile: full frame, sequential load, shrink to nav bar on tap. New files nav-hex.css, nav-hex.js. Old drop positioning removed from site-1.js.
+
+2026-12-03 (v379): Reserve popups (Protocol, 7 Day Pack) now translucent Hexcell pack fronts. New copy: HONIORA VII and HONIORA XXXV, also in the desktop nav dropdowns.
+
+2026-12-03 (v380): All four new hexes now fully opaque. Left nav: Hytolive Olive and Manuka Honi swapped. Right nav: HoniOra Stack and Founding List swapped.
+
+2026-12-03 (v381): Popup copy line breaks (XXXV break after per day, VII credit line on one line, no brackets). Nav bar RESERVE hexes now use the Hexcell pack: RESERVE above the logo, PROTOCOL / 7 DAY PACK below.
+
+2026-12-03 (v382): Nav bar RESERVE hexes: RESERVE and PROTOCOL / 7 DAY PACK moved in tight to the logo.
+
+2026-12-03 (v383): RESERVE / PROTOCOL / 7 DAY PACK nudged closer to the logo. Small + burgers now blank Hexcell packs (hex-blank.webp, hex-blank-lite.webp: pack front with logo removed).
+
+2026-12-03 (v384): PROTOCOL / 7 DAY PACK lifted closer to the logo on the nav RESERVE hexes.
+
+2026-12-03 (v385): PROTOCOL / 7 DAY PACK lifted tight under the logo.
+
+2026-12-03 (v386): Nav RESERVE hexes enlarged: 30% on tablet and desktop, 12% on phones, unchanged at 360px and below.
+
+2026-12-03 (v387): Popup line breaks after "for life," (XXXV) and "one week," (VII).
+
+2026-12-03 (v388): RESERVE nav hexes lifted and centred vertically on the nav strip.
+
+2026-12-03 (v389): Popup copy dark brown. XXXV and VII bigger and bold.
+
+2026-12-03 (v390): XXXV and VII letter spacing narrowed.
+
+2026-12-03 (v391): RESERVE popouts enlarged to match the menu hexes (560px max desktop, full width on phones).
+
+2026-12-03 (v392): XXXV and VII back to regular weight (size kept).
+
+2026-12-03 (v393): Reserve Now cards: per-day line moved under each plan name, above the price. Monthly Protocol: Free USA shipping as its own line under the bullets.
+
+2026-12-03 (v394): Reserve Now cards: per-day price is now the big hero figure, the total sits under it as sub copy.
+
+2026-12-03 (v395): Ask Honi popup on a big blank Hexcell pack (hex shape at 700px+, pack-finish panel on phones; phone layout fixed so the header no longer scrolls off). Compare table: Per day row moved above Price.
+
+2026-12-03 (v396): Ask Honi: tear notches removed from the blank pack (hex-blank.webp, also used by the + buttons). Wider column, input about 50% wider, all copy and Q+A larger.
+
+2026-12-03 (v397): Ask Honi column narrowed and centred; question and answer bubbles centred.
+
+2026-12-03 (v398): Ask Honi answer area is now a cream hexagon that follows the pack shape.
+
+2026-12-03 (v399): Ask Honi: header, suggested questions, input row and footnote now sized to the hex width at their height (nav-hex.js), so nothing crosses the slanted edges. Questions scrollbar hidden.
+
+2026-12-03 (v400): Ask Honi: suggested questions and your question bubble get hex (pointed) ends. Headline in Playfair Display. Intro line 16px bold.
+
+2026-12-03 (v401): Ask Honi input row: hex point on the left of the text field and on the right of the arrow button.
+
+2026-12-03 (v402): Ask Honi knowledge base (AH_KB in site-1.js) now carries every active detail from the page: each active answer gets its stack-table row (dose, supplier, mechanism) and its full section copy. New answers for Actazin, Zynamite S, Lemon water, the four GLP-1 pathways, nitric oxide and the four systems. Backup of the old site-1.js saved one level up as site-1_js_before_v402_backup.js.
+
+2026-12-03 (v403): Subscriber bonuses ladder: highlight now runs 18px past the text each side so MONTH is not clipped, mustard gold fill with a darker gold bar.
