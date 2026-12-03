@@ -193,3 +193,5 @@ body.hxnav-full{overflow:hidden}
 .rw-ladder li{padding-left:18px !important;padding-right:18px !important;margin-left:-18px;margin-right:-18px}
 .rw-ladder li.rw-active{background:rgba(214,163,42,.34) !important;box-shadow:inset 4px 0 0 #B8861B !important;border-radius:0 10px 10px 0}
 .rw-ladder li.rw-active b{color:#4A2C0A !important}
+/* v406: Month 0 gift box shows with no shadow halo behind it */
+.hexflip-show[src*="merch-gift-box-gold"]{filter:none !important}

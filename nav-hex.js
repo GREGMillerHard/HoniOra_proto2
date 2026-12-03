@@ -15,7 +15,39 @@
   var hover = window.matchMedia('(hover:hover) and (pointer:fine)');
 
   /* move both popups to <body> so position:fixed is never trapped by the header */
-  drops.forEach(function(d){ document.body.appendChild(d); d.classList.add('hxnav'); });
+  /* v411: the lite site (<=1000px) keeps the original vertical rectangle popups (wide left, slim right),
+     so the popups only move to <body> and become hexes on desktop. */
+  var homes = drops.map(function(d){ return {p: d.parentNode, n: d.nextSibling}; });
+  /* v412: the lite rectangles use their own reading order; desktop hexes keep the ranked HTML order */
+  var LITE = {
+    burgerDropLeft: ['M\u0101nuka Honi','Cr.01 Creatine','Livaux Gold Kiwi','Actazin Green Kiwi','OxyStorm Red Spinach','cGP-Pro Blackcurrant','Feiolix Feijoa','Affron Saffron','VasoDrive-AP Amealpeptide','Pomma+ Pomegranate','Synapsa Bacopa','Oxxynea Polyphenols','Eriomin Lemon','Kaneka Q30 Ubiquinol','Careflow Mango','Zynamite S','Hytolive Olive'],
+    burgerDropRight: ['HoniOra Stack','The VIB bee','Four Systems','Nitric Oxide','Protocol','Ritual','Natural GLP-1','Taste','Lemonwater?','HoniMerch','HoniBlog','Ask Honi','Stack Guide','About HoniCo','Founding List']
+  };
+  var DESK = drops.map(function(d){ return Array.prototype.slice.call(d.querySelectorAll('a')); });
+  function key(a){ return a.textContent.replace(/\s+/g,' ').trim().toLowerCase(); }
+  function reorder(d, i, lite){
+    var as = Array.prototype.slice.call(d.querySelectorAll('a'));
+    if (!lite){ DESK[i].forEach(function(a){ d.appendChild(a); }); return; }
+    var names = (LITE[d.id] || []).map(function(n){ return n.toLowerCase(); });
+    names.forEach(function(n){ as.forEach(function(a){ if (key(a) === n) d.appendChild(a); }); });
+    as.forEach(function(a){ if (names.indexOf(key(a)) === -1) d.appendChild(a); });
+  }
+  function setMode(){
+    var lite = mq.matches;
+    drops.forEach(function(d, i){
+      reorder(d, i, lite);
+      if (lite){
+        if (d.parentNode !== homes[i].p) homes[i].p.insertBefore(d, homes[i].n);
+        d.classList.remove('hxnav', 'hx-in', 'hx-peek');
+        ['left','top','width','height','transform-origin','--hx-fs'].forEach(function(k){ d.style.removeProperty(k); });
+        d.querySelectorAll('a').forEach(function(a){ a.style.removeProperty('left'); a.style.removeProperty('top'); a.style.removeProperty('width'); });
+      } else {
+        if (d.parentNode !== document.body) document.body.appendChild(d);
+        d.classList.add('hxnav');
+      }
+    });
+    document.body.classList.remove('hxnav-full', 'hxnav-shrink');
+  }
   var veil = document.createElement('div'); veil.className = 'hxnav-veil'; document.body.appendChild(veil);
 
   /* half-width of the hex (fraction of W) at vertical offset y (fraction of H from centre) */
@@ -60,6 +92,7 @@
   }
 
   function layout(){
+    if (mq.matches) return;
     var vw = document.documentElement.clientWidth, vh = window.innerHeight;
     var top = hdr ? Math.max(0, hdr.getBoundingClientRect().bottom) : 70, gap = 14, pad = 10;
     var availH = vh - top - pad * 2;
@@ -106,7 +139,7 @@
     }, 380);
   }
   window.addEventListener('click', function(e){
-    if (!mq.matches) return;
+    return; /* v411: full-frame hex menu retired on the lite site */
     var full = document.body.classList.contains('hxnav-full');
     if (e.target.closest('.burger')){
       e.preventDefault(); e.stopPropagation();
@@ -119,7 +152,7 @@
     }
   }, true);
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeFull(); });
-  mq.addEventListener ? mq.addEventListener('change', function(){ closeFull(); layout(); }) : 0;
+  mq.addEventListener ? mq.addEventListener('change', function(){ closeFull(); setMode(); layout(); }) : 0;
 
   /* ---------- desktop: hover preview, since the popups no longer sit beside their burgers ---------- */
   burgers.forEach(function(b, i){
@@ -131,6 +164,7 @@
     d.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ d.classList.remove('hx-peek'); }); });
   });
 
+  setMode();
   layout();
   var raf;
   window.addEventListener('resize', function(){ cancelAnimationFrame(raf); raf = requestAnimationFrame(layout); });
