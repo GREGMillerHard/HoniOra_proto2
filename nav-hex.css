@@ -1,0 +1,195 @@
+/* v380: all four hexes fully opaque (no see-through).
+   v378 hex nav (HONIORA_2026_SP20_MASTER): the two burger popups become translucent gold
+   Hexcell panels (hex-front.webp), links laid out around the HONIORA logo, top ranks nearest
+   the logo. Geometry is set by nav-hex.js. Desktop: two equal hexes either side of centre, never
+   overlapping. Mobile (<=1000px): full frame, hexes load one after the other, shrink back to the
+   nav bar on any tap. */
+.burger-drop.hxnav{position:fixed !important;display:block !important;margin:0 !important;padding:0 !important;
+  border:0 !important;border-image:none !important;background:none !important;box-shadow:none !important;
+  right:auto !important;bottom:auto !important;max-height:none !important;overflow:visible !important;z-index:9990;
+  clip-path:polygon(0.5% 50%,24.5% 1.5%,75.5% 1.5%,99.5% 50%,75.5% 98.5%,24.5% 98.5%);
+  ;
+  transform-origin:50% 0}
+.burger-drop.hxnav::before{content:"";position:absolute;inset:0;background:url(hex-front.webp) center/100% 100% no-repeat;
+  opacity:1;pointer-events:none}
+@media(max-width:1000px){.burger-drop.hxnav::before{background-image:url(hex-front-lite.webp)}}
+.burger-drop.hxnav a{position:absolute !important;display:block !important;box-sizing:border-box;
+  transform:translate(-50%,-50%);margin:0 !important;padding:.25em .35em !important;border:0 !important;
+  white-space:normal !important;text-align:center !important;line-height:1.12 !important;
+  font-size:var(--hx-fs,12px) !important;letter-spacing:.05em !important;font-weight:700;color:#1a1406 !important;
+  text-shadow:0 1px 0 rgba(255,240,200,.45);border-radius:4px;background:none;
+  transition:background .25s,color .25s,transform .25s}
+.burger-drop.hxnav a:hover,.burger-drop.hxnav a:focus-visible{background:rgba(255,255,255,.42) !important;
+  transform:translate(-50%,-50%) scale(1.06);outline:none}
+
+/* mobile full frame */
+.hxnav-veil{position:fixed;inset:0;z-index:9980;background:rgba(24,18,6,.42);
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .3s ease}
+body.hxnav-full .hxnav-veil{opacity:1;pointer-events:auto}
+body.hxnav-full .burger-drop.hxnav{visibility:hidden;opacity:0;pointer-events:none;transform:scale(.88);
+  transition:opacity .38s ease,transform .45s cubic-bezier(.2,.8,.2,1)}
+body.hxnav-full .burger-drop.hxnav.hx-in{visibility:visible !important;opacity:1 !important;pointer-events:auto !important;transform:none !important}
+body.hxnav-full.hxnav-shrink .burger-drop.hxnav{opacity:0 !important;transform:scale(.06) !important;pointer-events:none !important;
+  transition:opacity .34s ease,transform .36s cubic-bezier(.5,0,.8,.4)}
+body.hxnav-full.hxnav-shrink .hxnav-veil{opacity:0}
+body.hxnav-full{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.burger-drop.hxnav,.hxnav-veil{transition:none !important}}
+.burger-drop.hxnav.hx-peek{opacity:1 !important;visibility:visible !important;pointer-events:auto !important;transform:none !important}
+
+/* v379 reserve popups (RESERVE PROTOCOL / RESERVE 7 DAY PACK): translucent Hexcell pack front.
+   The pack's own HONIORA logo is the title; the numeral sits under it, copy above. */
+.hexbtn-m .hexdrop-card{background:none !important;aspect-ratio:1000/918 !important;padding:0 !important;display:block !important;
+  position:relative;overflow:visible;
+  clip-path:polygon(0.5% 50%,24.5% 1.5%,75.5% 1.5%,99.5% 50%,75.5% 98.5%,24.5% 98.5%);
+  }
+.hexbtn-m .hexdrop-card::after{content:"";position:absolute;inset:0;background:url(hex-front.webp) center/100% 100% no-repeat;opacity:1;z-index:0;pointer-events:none}
+.hexbtn-m .hexdrop-card .hxp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hexbtn-m .hexdrop-card .hxp-b{position:absolute;z-index:1;left:20%;right:20%;top:9%;height:33%;display:flex;align-items:flex-end;justify-content:center;
+  text-align:center;font-size:3.75cqw;line-height:1.22;color:#1a1406;font-weight:600;text-shadow:0 1px 0 rgba(255,240,200,.45)}
+.hexbtn-m .hexdrop-card .hxp-t{position:absolute;z-index:1;left:0;right:0;top:64%;margin:0 !important;text-align:center;
+  font-family:'Cormorant Garamond','Playfair Display',Georgia,'Times New Roman',serif;font-weight:500;font-size:9cqw !important;
+  letter-spacing:.18em !important;color:#6e4e12 !important;text-transform:none}
+
+/* v381: copy line breaks; the nav bar RESERVE hexes become the same Hexcell pack,
+   RESERVE above the pack logo, PROTOCOL / 7 DAY PACK below it. */
+.hexbtn-m .hexdrop-card .hxp-b{left:14%;right:14%}
+.hexbtn-m .hexdrop-card .hxp-one{white-space:nowrap;font-size:3.35cqw}
+.hexbtn-m .hexbtn-hex{aspect-ratio:1000/918 !important;background:url(hex-front.webp) center/100% 100% no-repeat !important}
+.hexbtn-m .hexbtn-hex-in{justify-content:space-between !important;box-sizing:border-box;padding:15cqh 0 17cqh !important;
+  font-size:10.5cqh !important;line-height:1.1 !important;letter-spacing:.06em !important;color:#1a1406 !important;
+  text-shadow:0 1px 0 rgba(255,240,200,.45)}
+.hexbtn-m .hexdrop-card .hxp-b{flex-direction:column;align-items:center;justify-content:flex-end}
+.hexbtn-m .hexbtn-hex-in{padding:29cqh 0 24cqh !important}
+.hexbtn-m .hexbtn-hex-in{padding:31.5cqh 0 22cqh !important}
+/* v383: the two small + burgers are blank Hexcell packs (hex-blank-lite.webp, logo removed) */
+.burger{width:calc(var(--bh,30px) * 1000 / 918) !important;background:url(hex-blank-lite.webp) center/100% 100% no-repeat !important}
+.burger::before{font-weight:900 !important;text-shadow:0 1px 0 rgba(255,240,200,.5)}
+.hexbtn-m .hexbtn-hex-in{padding:31.5cqh 0 25.5cqh !important}
+.hexbtn-m .hexbtn-hex-in{padding:31.5cqh 0 28.5cqh !important}
+/* v386: nav RESERVE hexes 30% bigger (zoom keeps layout, so the + burgers re-space around them) */
+.hexbtn-m-link{zoom:1.3}
+@media(max-width:480px){.hexbtn-m-link{zoom:1.12}}
+@media(max-width:360px){.hexbtn-m-link{zoom:1}}
+/* v388: RESERVE nav hexes centred vertically on the nav strip */
+.hexbtn-m.nav-hex-mobile-left,.hexbtn-m.nav-hex-mobile-right{top:50% !important;bottom:auto !important;margin-top:0 !important;transform:translateY(-50%) !important}
+/* v389: popup copy dark brown, numerals bigger and bold */
+.hexbtn-m .hexdrop-card .hxp-b{color:#3a2206 !important}
+.hexbtn-m .hexdrop-card .hxp-t{font-size:13.5cqw !important;font-weight:700 !important;letter-spacing:.12em !important;top:61% !important}
+.hexbtn-m .hexdrop-card .hxp-t{letter-spacing:.02em !important}
+/* v391: RESERVE popouts match the menu hex size */
+.hexbtn-m .hexdrop{width:min(560px,calc((100vw - 34px) / 2),calc((100vh - 105px) / 0.918)) !important}
+@media(max-width:1000px){.hexbtn-m .hexdrop{width:min(560px,calc(100vw - 20px),calc((100vh - 110px) / 0.918)) !important}}
+.hexbtn-m .hexdrop-card .hxp-t{font-weight:500 !important}
+/* v393 store: shipping line under the Monthly Protocol list, outside the bullets */
+.plan-ship{font-size:13.5px;color:var(--ink-2);font-weight:600;line-height:1.55;margin:10px 0 0;letter-spacing:.01em}
+/* v394 store: the per-day price is the hero, the total drops to sub copy */
+.plan-per.plan-hero{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;margin:16px 0 6px;letter-spacing:0}
+.plan-per.plan-hero b{font-family:Arial,'Helvetica Neue',Helvetica,'Liberation Sans',sans-serif;font-weight:300;letter-spacing:-.03em;
+  font-size:clamp(38px,3.9vw,56px);line-height:1;color:var(--ink)}
+.plan-per.plan-hero i{font-style:normal;font-size:14px;font-weight:600;color:var(--gold-deep)}
+.plan-head .plan-price{margin:0 0 6px;gap:6px}
+.plan-head .plan-price b{font-family:Arial,'Helvetica Neue',Helvetica,'Liberation Sans',sans-serif;font-size:17px !important;font-weight:600;letter-spacing:0;color:var(--ink-2)}
+.plan-head .plan-price i{font-size:13px}
+/* v395: Ask Honi popup on a big blank Hexcell pack (hex-blank.webp). Phones under 700px keep a
+   rectangular panel with the same pack finish, as a hex that narrow is too small for the chat. */
+.askhoni-panel{background:url(hex-blank.webp) center/100% 100% no-repeat !important;border:0 !important;border-radius:0 !important;
+  box-shadow:none !important;filter:drop-shadow(0 24px 40px rgba(20,12,2,.45))}
+.askhoni-head{background:transparent !important;border-bottom:1px solid rgba(74,44,10,.25) !important}
+.askhoni-title{color:#4A2C0A !important;font-size:20px !important;font-weight:600}
+.askhoni-sub{color:#3a2206 !important;font-size:11px !important;text-align:center}
+.askhoni-close{color:#4A2C0A !important;border-color:#4A2C0A !important}
+.askhoni-close:hover{background:#4A2C0A !important;color:#F6D77F !important}
+.askhoni-form{border-top:1px solid rgba(74,44,10,.25) !important}
+.askhoni-foot{color:#3a2206 !important;text-align:center}
+@media(min-width:700px){
+  .askhoni-panel{width:min(980px,96vw,calc((100vh - 24px) / 0.918)) !important;max-width:none !important;
+    height:auto !important;max-height:none !important;aspect-ratio:1000/918;box-sizing:border-box;
+    display:flex !important;flex-direction:column;padding:8.5% 21% 6.5% !important;overflow:hidden !important;
+    clip-path:polygon(0.5% 50%,24.5% 1.5%,75.5% 1.5%,99.5% 50%,75.5% 98.5%,24.5% 98.5%);filter:none}
+  .askhoni-head{flex:0 0 auto;padding:0 40px 8px !important}
+  .askhoni-title{margin-right:0 !important}
+  .askhoni-close{top:0 !important;right:0 !important}
+  .askhoni-thread{flex:1 1 auto;min-height:0;overflow:auto;padding:12px 4px !important;max-height:none !important;height:auto !important}
+  .askhoni-chips{flex:0 1 auto;max-height:30%;overflow:auto;padding:0 4px 10px !important;justify-content:center}
+  .askhoni-chips button,.askhoni-chips a,.askhoni-chips>*{font-size:12px !important;padding:6px 12px !important}
+  .askhoni-form{flex:0 0 auto;padding:10px 4px !important}
+  .askhoni-foot{flex:0 0 auto;padding:0 6px !important;font-size:9.5px !important}
+}
+@media(max-width:699.98px){.askhoni-panel{background-size:cover !important;border:1px solid rgba(74,44,10,.35) !important;border-radius:10px !important}}
+@media(min-width:700px){
+  .askhoni-panel{padding:8.5% 15.5% 6.5% !important}
+  .askhoni-head{margin:0 6% !important}
+  .askhoni-form{margin:0 4% !important}
+  .askhoni-foot{margin:0 7% !important}
+}
+@media(max-width:699.98px){
+  .askhoni-panel{display:flex !important;flex-direction:column !important}
+  .askhoni-head,.askhoni-form,.askhoni-foot{flex:0 0 auto}
+  .askhoni-thread{flex:1 1 auto;min-height:80px;overflow:auto}
+  .askhoni-chips{flex:0 1 auto;max-height:34vh;overflow:auto}
+}
+/* v396: Ask Honi hex. Padding from the hex's own width (not the page), wider column, bigger type. */
+@media(min-width:700px){
+  .askhoni-panel{--hw:min(980px,96vw,calc((100vh - 24px) / 0.918));
+    padding:calc(var(--hw) * .085) calc(var(--hw) * .125) calc(var(--hw) * .06) !important}
+  .askhoni-head{margin:0 9% !important}
+  .askhoni-form{margin:0 5% !important}
+  .askhoni-foot{margin:0 11% !important}
+}
+.askhoni-title{font-size:26px !important}
+.askhoni-sub{font-size:14px !important;line-height:1.35 !important}
+.askhoni-thread,.askhoni-thread *{font-size:17px !important;line-height:1.5 !important}
+.askhoni-chips button,.askhoni-chips a,.askhoni-chips>*{font-size:15px !important;padding:7px 14px !important}
+.askhoni-input{font-size:17px !important;padding:12px 14px !important}
+.askhoni-send{width:48px !important;height:48px !important;font-size:19px !important}
+.askhoni-foot{font-size:12.5px !important;line-height:1.45 !important}
+@media(min-width:700px){
+  .askhoni-panel{padding:calc(var(--hw) * .085) calc(var(--hw) * .15) calc(var(--hw) * .06) !important}
+  .askhoni-head{margin:0 calc(var(--hw) * .06) !important}
+  .askhoni-thread{margin:0 calc(var(--hw) * .015) !important}
+  .askhoni-form{margin:0 calc(var(--hw) * .05) !important}
+  .askhoni-foot{margin:0 calc(var(--hw) * .08) !important}
+}
+/* v397: narrower centred column; Q and A bubbles centred in it */
+@media(min-width:700px){
+  .askhoni-panel{padding-left:calc(var(--hw) * .19) !important;padding-right:calc(var(--hw) * .19) !important}
+  .askhoni-head{margin:0 calc(var(--hw) * .04) !important}
+  .askhoni-thread{margin:0 !important;scrollbar-gutter:stable both-edges}
+  .askhoni-thread>*{margin-left:auto !important;margin-right:auto !important;width:94% !important;max-width:94% !important;box-sizing:border-box}
+  .askhoni-chips{margin:0 !important}
+  .askhoni-form{margin:0 calc(var(--hw) * .025) !important}
+  .askhoni-foot{margin:0 calc(var(--hw) * .05) !important}
+}
+/* v398: the answer area is a cream hexagon that follows the pack's hex */
+@media(min-width:700px){
+  .askhoni-thread{--off:calc(var(--hw) * .093);background:rgba(246,241,228,.94) !important;
+    clip-path:polygon(var(--off) 0,calc(100% - var(--off)) 0,100% 50%,calc(100% - var(--off)) 100%,var(--off) 100%,0 50%);
+    padding:18px calc(var(--off) * .9) !important;scrollbar-width:none;margin:4px 0 8px !important}
+  .askhoni-thread::-webkit-scrollbar{display:none}
+  .askhoni-thread>*{width:100% !important;max-width:100% !important}
+  .ah-msg.bot{background:transparent !important;padding:4px 0 10px !important}
+  .ah-msg.user{border-radius:6px !important;text-align:center}
+}
+@media(min-width:700px){.askhoni-thread{padding:22px var(--off) !important;-webkit-mask-image:linear-gradient(transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%);mask-image:linear-gradient(transparent 0,#000 16px,#000 calc(100% - 16px),transparent 100%)}}
+@media(min-width:700px){.askhoni-thread{-webkit-mask-image:none;mask-image:none;padding:22px calc(var(--off) * 1.05) !important}}
+/* v399: header, questions, input row and footnote centred and sized by nav-hex.js to the hex */
+@media(min-width:700px){
+  .askhoni-head,.askhoni-chips,.askhoni-form,.askhoni-foot{align-self:center;box-sizing:border-box;max-width:100%;margin-left:0 !important;margin-right:0 !important}
+  .askhoni-chips{scrollbar-width:none}
+  .askhoni-chips::-webkit-scrollbar{display:none}
+}
+/* v400: hex-ended buttons, Playfair headline, bigger bold intro line */
+.askhoni-title{font-family:'Playfair Display',Georgia,'Times New Roman',serif !important;font-weight:700 !important;letter-spacing:.01em}
+.askhoni-sub{font-size:16px !important;font-weight:600 !important;line-height:1.35 !important}
+.askhoni-chips>*{border:0 !important;border-radius:0 !important;background:#FFFDF6 !important;
+  clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%);
+  padding:8px 26px !important;box-shadow:none !important}
+.askhoni-chips>*:hover,.askhoni-chips>*:focus-visible{background:#4A2C0A !important;color:#F6D77F !important;outline:none}
+.ah-msg.user{border-radius:0 !important;clip-path:polygon(16px 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,16px 100%,0 50%);padding:12px 32px !important}
+/* v401: input row gets hex ends: point on the left of the field, point on the right of the arrow */
+.askhoni-input{border:0 !important;border-radius:0 !important;clip-path:polygon(16px 0,100% 0,100% 100%,16px 100%,0 50%);padding-left:26px !important}
+.askhoni-send{border:0 !important;border-radius:0 !important;width:58px !important;padding-right:10px !important;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%)}
+/* v403 rewards ladder: highlight runs wider than the text, so MONTH is no longer clipped; mustard gold */
+.rw-ladder li{padding-left:18px !important;padding-right:18px !important;margin-left:-18px;margin-right:-18px}
+.rw-ladder li.rw-active{background:rgba(214,163,42,.34) !important;box-shadow:inset 4px 0 0 #B8861B !important;border-radius:0 10px 10px 0}
+.rw-ladder li.rw-active b{color:#4A2C0A !important}
