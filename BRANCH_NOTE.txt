@@ -59,3 +59,7 @@ Branch C from Master Site A, 2026-10-24
 2026-12-03 (v402): Ask Honi knowledge base (AH_KB in site-1.js) now carries every active detail from the page: each active answer gets its stack-table row (dose, supplier, mechanism) and its full section copy. New answers for Actazin, Zynamite S, Lemon water, the four GLP-1 pathways, nitric oxide and the four systems. Backup of the old site-1.js saved one level up as site-1_js_before_v402_backup.js.
 
 2026-12-03 (v403): Subscriber bonuses ladder: highlight now runs 18px past the text each side so MONTH is not clipped, mustard gold fill with a darker gold bar.
+
+2026-12-03 (v404): Rewards intro copy: "Subscribe and stay: get a great HONIORA gift in your sub delivery every quarter."
+
+2026-12-03 (v405): Rewards showcase: Month 6, 9 and 12 images now have transparent backgrounds (merch-vneck-forest-green-t.webp, merch-founders-back-t.webp, merch-bee-glass-t.webp). Originals kept.
