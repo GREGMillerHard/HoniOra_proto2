@@ -196,7 +196,7 @@ body.pwgate-on{overflow:hidden}
 </div>
 <script>
 (function(){
-  var KEY='honiora_gate_v2';
+  var KEY='honiora_gate_v3';
   try{ if(sessionStorage.getItem(KEY)==='open'){ var g=document.getElementById('pwgate'); if(g)g.classList.add('pwgate-hidden'); document.body.classList.remove('pwgate-on'); return; } }catch(e){}
   document.body.classList.add('pwgate-on');
   document.addEventListener('DOMContentLoaded',function(){
@@ -206,7 +206,7 @@ body.pwgate-on{overflow:hidden}
     form.addEventListener('submit',function(ev){
       ev.preventDefault();
       var v=(inp.value||'').trim().toUpperCase();
-      if(v==='HONICO'){
+      if(v==='KAPAI'){
         try{ sessionStorage.setItem(KEY,'open'); }catch(e){}
         var g=document.getElementById('pwgate');
         g.style.transition='opacity .4s ease'; g.style.opacity='0';
