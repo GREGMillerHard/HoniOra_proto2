@@ -40,7 +40,7 @@
         if (d.parentNode !== homes[i].p) homes[i].p.insertBefore(d, homes[i].n);
         d.classList.remove('hxnav', 'hx-in', 'hx-peek');
         ['left','top','width','height','transform-origin','--hx-fs'].forEach(function(k){ d.style.removeProperty(k); });
-        d.querySelectorAll('a').forEach(function(a){ a.style.removeProperty('left'); a.style.removeProperty('top'); a.style.removeProperty('width'); });
+        d.querySelectorAll('a').forEach(function(a){ a.style.removeProperty('left'); a.style.removeProperty('top'); a.style.removeProperty('width'); a.style.removeProperty('padding-left'); a.style.removeProperty('padding-right'); a.style.removeProperty('white-space'); });
       } else {
         if (d.parentNode !== document.body) document.body.appendChild(d);
         d.classList.add('hxnav');
@@ -80,7 +80,19 @@
       var s = sl[i];
       a.style.left = ((0.5 + s.x) * 100) + '%';
       a.style.top = ((0.5 + s.y) * 100) + '%';
-      a.style.width = Math.round(s.w * W) + 'px';
+      /* R1 v22: highlight hugs the label, text width plus 10% (5% each side), capped at the slot width */
+      var maxW = Math.round(s.w * W);
+      a.style.setProperty('padding-left', '0', 'important'); a.style.setProperty('padding-right', '0', 'important');
+      a.style.setProperty('white-space', 'nowrap', 'important');
+      a.style.width = 'max-content';
+      var tw = a.offsetWidth;
+      if (!tw || tw >= maxW) {
+        a.style.removeProperty('white-space'); a.style.width = maxW + 'px';
+        a.style.removeProperty('padding-left'); a.style.removeProperty('padding-right');
+      } else {
+        var pad = Math.min((maxW - tw) / 2, tw * 0.05);
+        a.style.setProperty('padding-left', pad.toFixed(1) + 'px', 'important'); a.style.setProperty('padding-right', pad.toFixed(1) + 'px', 'important');
+      }
     });
   }
 
@@ -166,6 +178,7 @@
 
   setMode();
   layout();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ layout(); });
   var raf;
   window.addEventListener('resize', function(){ cancelAnimationFrame(raf); raf = requestAnimationFrame(layout); });
   window.addEventListener('scroll', function(){ cancelAnimationFrame(raf); raf = requestAnimationFrame(layout); }, {passive: true});
