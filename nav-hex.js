@@ -87,8 +87,19 @@
       a.style.width = 'max-content';
       var tw = a.offsetWidth;
       if (!tw || tw >= maxW) {
+        /* too long for one line: wrap inside the slot, then shrink the box to the widest wrapped line plus 10% */
         a.style.removeProperty('white-space'); a.style.width = maxW + 'px';
-        a.style.removeProperty('padding-left'); a.style.removeProperty('padding-right');
+        var lw = 0;
+        try {
+          var rg = document.createRange(); rg.selectNodeContents(a);
+          Array.prototype.forEach.call(rg.getClientRects(), function(r){ if (r.width > lw) lw = r.width; });
+          var sc = a.getBoundingClientRect().width / (a.offsetWidth || 1); if (sc > 0) lw = lw / sc;
+        } catch(_) { lw = 0; }
+        if (lw > 0 && lw < maxW) {
+          var w2 = Math.min(maxW, Math.ceil(lw * 1.1)), p2 = (w2 - Math.ceil(lw)) / 2;
+          a.style.width = w2 + 'px';
+          a.style.setProperty('padding-left', Math.max(0, p2).toFixed(1) + 'px', 'important'); a.style.setProperty('padding-right', Math.max(0, p2).toFixed(1) + 'px', 'important');
+        } else { a.style.removeProperty('padding-left'); a.style.removeProperty('padding-right'); }
       } else {
         var pad = Math.min((maxW - tw) / 2, tw * 0.05);
         a.style.setProperty('padding-left', pad.toFixed(1) + 'px', 'important'); a.style.setProperty('padding-right', pad.toFixed(1) + 'px', 'important');

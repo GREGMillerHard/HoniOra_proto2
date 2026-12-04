@@ -206,3 +206,11 @@ body.hxnav-full{overflow:hidden}
 .hexbtn-m .hexdrop-card .hxp-cta{top:9%;height:31.5%;font-family:'Inter','Helvetica Neue',Arial,sans-serif !important;font-weight:300 !important;
   font-size:6.4cqw !important;letter-spacing:.16em !important;line-height:1 !important;text-transform:uppercase;white-space:nowrap;color:#3a2206 !important}
 .hexbtn-m .hexdrop-card .hxp-t{top:var(--hxp-top,56.9%) !important}
+
+/* R1 v23: all menu rollover highlights gold, not cream (hex menus and phone rectangles) */
+.burger-drop a:hover,.burger-drop a:focus-visible{background:rgba(201,150,38,.62) !important;color:#1a1406 !important}
+.burger-drop.hxnav a:hover,.burger-drop.hxnav a:focus-visible{background:rgba(201,150,38,.62) !important;color:#1a1406 !important;text-shadow:0 1px 0 rgba(255,236,180,.35)}
+
+/* R1 v24: About, We are HoniCo NZ: centred heading, bigger 1% for the Bees badge */
+#about .abox h3.who-h{text-align:center !important}
+#about .who-mark{height:clamp(270px,28vw,420px) !important;width:auto !important}
