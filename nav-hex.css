@@ -247,8 +247,8 @@ header .hexbtn-m.nav-hex-mobile-left,header .hexbtn-m.nav-hex-mobile-right{top:4
 /* R1 v36: soft drop shadow under the nav bar and the two big RESERVE hexes */
 header,header.stuck{box-shadow:0 3px 14px rgba(42,28,4,.20),0 1px 3px rgba(42,28,4,.12) !important}
 header .hexbtn-m.nav-hex-mobile-left .hexbtn-hex,header .hexbtn-m.nav-hex-mobile-right .hexbtn-hex{filter:drop-shadow(0 4px 5px rgba(42,28,4,.30)) drop-shadow(0 1px 1.5px rgba(42,28,4,.22))}
-/* R1 v40: "Where we're from" globe on a deep-space backdrop (globe.js draws it, GLOBE2.png stays as the fallback) */
-.globe-stage{display:block;position:relative;width:fit-content;max-width:100%;margin:0 auto;line-height:0;overflow:hidden;
+/* R1 v41: the whole 03 "Where we're from" box is deep space; globe.js draws the globe across it */
+#about .abox.mapwide{position:relative;overflow:hidden;isolation:isolate;border-color:#1b2140 !important;
   background:
    radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.9),transparent 60%),
    radial-gradient(1px 1px at 78% 12%,rgba(255,255,255,.8),transparent 60%),
@@ -258,16 +258,19 @@ header .hexbtn-m.nav-hex-mobile-left .hexbtn-hex,header .hexbtn-m.nav-hex-mobile
    radial-gradient(1px 1px at 64% 94%,rgba(255,255,255,.7),transparent 60%),
    radial-gradient(1px 1px at 94% 30%,rgba(255,240,220,.8),transparent 60%),
    radial-gradient(1px 1px at 22% 44%,rgba(255,255,255,.5),transparent 60%),
-   radial-gradient(1px 1px 
-   at 50% 6%,rgba(255,255,255,.75),transparent 60%),
-   radial-gradient(60% 60% at 50% 50%,rgba(30,50,110,.55),transparent 70%),
-   radial-gradient(90% 70% at 15% 10%,rgba(70,40,120,.35),transparent 60%),
-   #04060f}
-.globe-stage::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.7;
+   radial-gradient(1px 1px at 50% 6%,rgba(255,255,255,.75),transparent 60%),
+   radial-gradient(55% 60% at 50% 58%,rgba(30,50,110,.55),transparent 70%),
+   radial-gradient(70% 60% at 10% 8%,rgba(70,40,120,.35),transparent 60%),
+   #04060f !important}
+#about .abox.mapwide::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.7;z-index:0;
   background-image:radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 140px 90px,rgba(255,255,255,.7),transparent),
    radial-gradient(1px 1px at 80px 160px,rgba(200,215,255,.8),transparent),radial-gradient(1px 1px at 190px 20px,rgba(255,255,255,.6),transparent),
    radial-gradient(1px 1px at 60px 210px,rgba(255,255,255,.5),transparent),radial-gradient(1.2px 1.2px at 230px 140px,rgba(255,245,230,.8),transparent);
   background-size:250px 240px}
-.globe-stage .map-photo{position:relative}
-.globe-stage.globe-live .map-photo{opacity:0}
-.globe-canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:1}
+#about .abox.mapwide>*{position:relative;z-index:1}
+#about .abox.mapwide>.globe-canvas{position:absolute;left:0;top:0;z-index:0;pointer-events:none}
+#about .abox.mapwide .abox-n{display:block;text-align:center;color:#e6c56a !important}
+#about .abox.mapwide h3{text-align:center;color:#f5ecd6 !important;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+#about .abox.mapwide .map-trigger{background:transparent !important;border:0 !important;box-shadow:none !important}
+#about .abox.mapwide.globe-live .map-photo{opacity:0}
+#about .abox.mapwide .map-photo{background:transparent}

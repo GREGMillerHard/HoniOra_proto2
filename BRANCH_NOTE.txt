@@ -110,3 +110,4 @@ v37 2026-12-07: 'HoniOra Stack' moved from the right + hex menu to the left one,
 v38 2026-12-07: left menu hex, Eriomin Lemon and LactoSpore Probiotic swapped; 'VasoDrive-AP Amealpeptide' now 'VasoDrive-AP'
 v39 2026-12-07: right menu hex, Stack Guide removed, About HoniCo in its slot
 v40 2026-12-07: 'Where we're from' globe drawn live (globe.js + land-50m.json, d3-geo bundled locally) on a deep-space backdrop; spins in once when it first comes on screen, then freezes on the NZ view with the four labels; GLOBE2.png stays as fallback and in the click-to-expand
+v41 2026-12-07: 03 box is all deep space, title and 03 centred and reversed out; globe spins in, holds, then slowly zooms to a tight NZ view (nz-10m.json coastline); 'Click to expand' copy removed
