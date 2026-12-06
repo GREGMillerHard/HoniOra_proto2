@@ -244,3 +244,6 @@ header .hexbtn-m.nav-hex-mobile-left,header .hexbtn-m.nav-hex-mobile-right{top:4
   header .hexbtn-m.nav-hex-mobile-left,header .hexbtn-m.nav-hex-mobile-right{top:3px !important}
   .hero{padding-top:46px !important}
 }
+/* R1 v36: soft drop shadow under the nav bar and the two big RESERVE hexes */
+header,header.stuck{box-shadow:0 3px 14px rgba(42,28,4,.20),0 1px 3px rgba(42,28,4,.12) !important}
+header .hexbtn-m.nav-hex-mobile-left .hexbtn-hex,header .hexbtn-m.nav-hex-mobile-right .hexbtn-hex{filter:drop-shadow(0 4px 5px rgba(42,28,4,.30)) drop-shadow(0 1px 1.5px rgba(42,28,4,.22))}
