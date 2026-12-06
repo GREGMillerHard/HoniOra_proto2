@@ -106,3 +106,4 @@ v34 2026-12-07: Founders offer lede, tier list, '&' bonus line, 'plus receive'
 v34 note: store lede widened to 980px on desktop, break moved after the tier list (nav-hex.css)
 v35 2026-12-07: slimmer top banner (60px desktop, 46px phone), big RESERVE hexes keep size and hang below the bar, + hexes recentred, hero top padding matched (nav-hex.css)
 v36 2026-12-07: soft drop shadow under the nav bar and the two big RESERVE hexes (nav-hex.css)
+v37 2026-12-07: 'HoniOra Stack' moved from the right + hex menu to the left one, top centre at the Four Systems height (index.html, nav-hex.js lite order)
