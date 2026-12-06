@@ -214,3 +214,9 @@ body.hxnav-full{overflow:hidden}
 /* R1 v24: About, We are HoniCo NZ: centred heading, bigger 1% for the Bees badge */
 #about .abox h3.who-h{text-align:center !important}
 #about .who-mark{height:clamp(270px,28vw,420px) !important;width:auto !important}
+/* R1 v25: 02 Ritual rings bleed down behind the 03 Protocol Hexcell, no seam line between sections */
+#ritual{position:relative;z-index:0;overflow:visible;overflow-x:clip;overflow-y:visible}
+#ritual::after{content:"";position:absolute;left:0;right:0;top:calc(100% - 220px);height:980px;z-index:-3;pointer-events:none;background:radial-gradient(ellipse 42% 70% at 50% 0,rgba(240,228,195,.95),rgba(240,228,195,0) 100%),linear-gradient(180deg,#F8F2E2 0,#F8F5EC 100%)}
+#ritual .ritual-fluid{-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 220px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 220px),transparent)}
+#protocol.sec{position:relative;z-index:1;background:linear-gradient(180deg,rgba(248,245,236,0) 0,rgba(248,245,236,0) 120px,#F8F5EC 760px) !important}
+#protocol .taste-silk{-webkit-mask-image:linear-gradient(180deg,transparent 0,transparent 160px,#000 900px,#000 93%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,transparent 160px,#000 900px,#000 93%,transparent 100%)}
