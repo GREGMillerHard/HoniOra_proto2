@@ -102,3 +102,5 @@ v30: phone actives list (hero-actives) reordered to match the hex diagram
 v31 2026-12-07: phone/lite shows the 17 actives list under the hero (hex order) plus the 17 line; hero video fades to white above it (nav-hex.css)
 v32 2026-12-07: Manuka taxonomy, line break before 'J.R.Forst. & G.Forst.'
 v33 2026-12-07: Rewards lede 'Subscribe & get'
+v34 2026-12-07: Founders offer lede, tier list, '&' bonus line, 'plus receive'
+v34 note: store lede widened to 980px on desktop, break moved after the tier list (nav-hex.css)
