@@ -94,3 +94,5 @@ Branch C from Master Site A, 2026-10-24
 v25 2026-12-05: Protocol head copy (1 HEXCELL, new lede), removed 'A Natural Active Antipodean Matrix' heading
 v26 2026-12-05: Ritual rings bleed into Protocol top behind the Hexcell, seam line removed (nav-hex.css)
 v27 2026-12-07: Rewards copy, 'Feel the Love.' heading, new subscribe and share lines
+v28 2026-12-07: Protocol lede second line, 'superior and delicious solution to your morning protocol'
+v28 note: line break after 'good health' shows on desktop only (br.brk-d, nav-hex.css)
