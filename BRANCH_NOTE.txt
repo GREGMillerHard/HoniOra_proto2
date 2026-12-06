@@ -108,3 +108,4 @@ v35 2026-12-07: slimmer top banner (60px desktop, 46px phone), big RESERVE hexes
 v36 2026-12-07: soft drop shadow under the nav bar and the two big RESERVE hexes (nav-hex.css)
 v37 2026-12-07: 'HoniOra Stack' moved from the right + hex menu to the left one, top centre at the Four Systems height (index.html, nav-hex.js lite order)
 v38 2026-12-07: left menu hex, Eriomin Lemon and LactoSpore Probiotic swapped; 'VasoDrive-AP Amealpeptide' now 'VasoDrive-AP'
+v39 2026-12-07: right menu hex, Stack Guide removed, About HoniCo in its slot
