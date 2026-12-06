@@ -104,3 +104,4 @@ v32 2026-12-07: Manuka taxonomy, line break before 'J.R.Forst. & G.Forst.'
 v33 2026-12-07: Rewards lede 'Subscribe & get'
 v34 2026-12-07: Founders offer lede, tier list, '&' bonus line, 'plus receive'
 v34 note: store lede widened to 980px on desktop, break moved after the tier list (nav-hex.css)
+v35 2026-12-07: slimmer top banner (60px desktop, 46px phone), big RESERVE hexes keep size and hang below the bar, + hexes recentred, hero top padding matched (nav-hex.css)
