@@ -97,3 +97,5 @@ v27 2026-12-07: Rewards copy, 'Feel the Love.' heading, new subscribe and share 
 v28 2026-12-07: Protocol lede second line, 'superior and delicious solution to your morning protocol'
 v28 note: line break after 'good health' shows on desktop only (br.brk-d, nav-hex.css)
 v29 2026-12-07: Hex diagram left list reordered (Livaux, VasoDrive, Feiolix, cGP-Pro, Kaneka, Magnesium after electrolytes)
+v30 2026-12-07: Protocol head: '03 / The HoniOra Protocol', 'Every morning', new lede
+v30: phone actives list (hero-actives) reordered to match the hex diagram
