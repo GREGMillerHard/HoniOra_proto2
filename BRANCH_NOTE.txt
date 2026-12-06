@@ -101,3 +101,4 @@ v30 2026-12-07: Protocol head: '03 / The HoniOra Protocol', 'Every morning', new
 v30: phone actives list (hero-actives) reordered to match the hex diagram
 v31 2026-12-07: phone/lite shows the 17 actives list under the hero (hex order) plus the 17 line; hero video fades to white above it (nav-hex.css)
 v32 2026-12-07: Manuka taxonomy, line break before 'J.R.Forst. & G.Forst.'
+v33 2026-12-07: Rewards lede 'Subscribe & get'
