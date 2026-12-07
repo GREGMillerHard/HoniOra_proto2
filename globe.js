@@ -77,10 +77,6 @@
     ctx.beginPath(); path({type:'Sphere'}); ctx.strokeStyle = 'rgba(160,200,255,0.55)'; ctx.lineWidth = 1; ctx.stroke();
     /* keep the title reversed out of deep space as the ocean fills the box */
     if (z > 0){
-      var hb = box.querySelector('h3'), tb = hb ? hb.getBoundingClientRect().bottom - box.getBoundingClientRect().top + 30 : H * 0.25;
-      var tg = ctx.createLinearGradient(0, 0, 0, tb + 40);
-      tg.addColorStop(0, 'rgba(4,6,15,' + (0.92 * z).toFixed(3) + ')'); tg.addColorStop(tb / (tb + 40), 'rgba(4,6,15,' + (0.55 * z).toFixed(3) + ')'); tg.addColorStop(1, 'rgba(4,6,15,0)');
-      ctx.fillStyle = tg; ctx.fillRect(0, 0, W, tb + 40);
       var vg = ctx.createRadialGradient(W / 2, H * 0.58, Math.min(W, H) * 0.35, W / 2, H * 0.58, Math.max(W, H) * 0.75);
       vg.addColorStop(0, 'rgba(4,6,15,0)'); vg.addColorStop(1, 'rgba(4,6,15,' + (0.55 * z).toFixed(3) + ')');
       ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
