@@ -118,3 +118,4 @@ v45 2026-12-08: formula SP20-R1.4. Hytolive out, Pomma+ 500 mg in (section #pomm
 v46 2026-12-08: Bryan Johnson olive oil blog post removed, articles renumbered 01 to 08; orchard title now sits below the 360 pan
 v47 2026-12-08: '04' removed from the orchard 360 box; About boxes re-centred on wide screens (grid columns minmax(0,1fr), nav-hex.css)
 v48 2026-12-08: left menu hex, VasoDrive-AP and Kaneka Q30 Ubiquinol swapped
+v49 2026-12-08: left menu hex label back to 'VasoDrive-AP AmealPeptide'
