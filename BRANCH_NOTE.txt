@@ -113,3 +113,4 @@ v40 2026-12-07: 'Where we're from' globe drawn live (globe.js + land-50m.json, d
 v41 2026-12-07: 03 box is all deep space, title and 03 centred and reversed out; globe spins in, holds, then slowly zooms to a tight NZ view (nz-10m.json coastline); 'Click to expand' copy removed
 v42 2026-12-08: removed the dark band behind the 03 globe title; title keeps a soft dark glow so it reads over the ocean
 v43 2026-12-08: space globe box now full screen width; '03 Where we're from' removed (aria-label kept)
+v44 2026-12-08: Rangitoto / Aotearoa cloud video section and its typewriter title removed (video files left in the folder, unused)

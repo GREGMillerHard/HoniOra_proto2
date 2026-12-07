@@ -2199,67 +2199,6 @@ body.pwgate-on{overflow:hidden}
   </div>
 </section>
 
-<!-- ============ AOTEAROA CLOUD VIDEO (user request) ============ -->
-<style>
-#aotearoaCloud{text-align:center;overflow:hidden}
-.aotcloud-figure{margin:0 auto clamp(20px,2.6vw,34px);max-width:1104px;border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(24,15,2,.22);background:#000}@media(max-width:700px){.aotcloud-figure{width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-radius:0;box-shadow:none}}
-.aotcloud-video{display:block;width:100%;height:auto}
-.aotcloud-title{font-family:Arial,'Helvetica Neue',Helvetica,'Liberation Sans',sans-serif;font-weight:400;font-size:min(2.08vw,27px);letter-spacing:.04em;text-transform:uppercase;color:var(--ink);line-height:1.2;margin:0;white-space:nowrap}
-.aotcloud-title .tw-ch{opacity:0;transition:opacity .3s ease}
-.aotcloud-title .tw-ch.on{opacity:1}
-@media(prefers-reduced-motion:reduce){.aotcloud-title .tw-ch{transition:none}}
-</style>
-<section class="sec" id="aotearoaCloud">
-  <div class="wrap">
-    <figure class="aotcloud-figure rv">
-      <video class="aotcloud-video" id="aotCloudVideo" muted loop playsinline preload="none" poster="aotearoa-cloud-poster.jpg" aria-label="Slow-motion footage of Aotearoa, the land of the long white cloud">
-        <source data-src="aotearoa-cloud.webm" type="video/webm">
-        <source data-src="aotearoa-cloud.mp4" type="video/mp4">
-      </video>
-    </figure>
-    <p class="aotcloud-title" id="aotCloudTitle">RANGITOTO AOTEAROA - THE LAND OF THE LONG WHITE CLOUD</p>
-  </div>
-</section>
-<script>
-(function(){
-  var el=document.getElementById('aotCloudTitle');
-  if(!el) return;
-  var full=el.textContent; el.setAttribute('aria-label',full); el.textContent='';
-  var chars=[]; var words=full.split(' ');
-  words.forEach(function(w,wi){
-    var ws=document.createElement('span'); ws.className='tw-w';
-    for(var i=0;i<w.length;i++){var s=document.createElement('span');s.className='tw-ch';s.setAttribute('aria-hidden','true');s.textContent=w.charAt(i);ws.appendChild(s);chars.push(s);}
-    el.appendChild(ws);
-    if(wi<words.length-1){var sp=document.createElement('span');sp.className='tw-ch';sp.setAttribute('aria-hidden','true');sp.textContent=' ';el.appendChild(sp);chars.push(sp);}
-  });
-  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function typeAll(){ if(reduce){chars.forEach(function(c){c.classList.add('on');});return;} var i=0;(function step(){ if(i<chars.length){chars[i].classList.add('on');i++;setTimeout(step,42);} })(); }
-  var done=false;
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting&&!done){done=true;typeAll();io.disconnect();}});},{threshold:0.35});
-    io.observe(el);
-  } else { typeAll(); }
-  // lazy-load the slow-mo video: only fetch it when the viewer approaches the
-  // section, so it never weighs on the first-screen load of the HoniOra site.
-  var v=document.getElementById('aotCloudVideo');
-  if(v){
-    var loaded=false;
-    var loadVid=function(){
-      if(loaded) return; loaded=true;
-      var ss=v.querySelectorAll('source');
-      for(var i=0;i<ss.length;i++){ var d=ss[i].getAttribute('data-src'); if(d && !ss[i].getAttribute('src')) ss[i].setAttribute('src',d); }
-      try{ v.load(); }catch(e){}
-      v.addEventListener('canplay',function(){ var p=v.play&&v.play(); if(p&&p.catch)p.catch(function(){}); },{once:true});
-      var p=v.play&&v.play(); if(p&&p.catch)p.catch(function(){});
-    };
-    if('IntersectionObserver' in window){
-      var vio=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){ loadVid(); vio.disconnect(); } });},{rootMargin:'600px 0px'});
-      vio.observe(v);
-    } else { loadVid(); }
-  }
-})();
-</script>
-
 <!-- ================= HONIBLOG ================= -->
 <section class="sec" id="honiblog">
   <div class="wrap">
