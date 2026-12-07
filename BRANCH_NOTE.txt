@@ -128,3 +128,4 @@ v55 2026-12-08: 'Founding access' eyebrow removed from the password box
 v56 2026-12-08: site checked against MBR R1.4. Stack note now 15,670.74 mg actives / 20,000.00 mg fill; creatine stat 27% to 25%
 v57 2026-12-08: HoniBlog images get a soft drop shadow (nav-hex.css)
 v58 2026-12-08: stronger drop shadow on all ingredient profile boxes; shadows added to GLP-1 pillars, VIB boxes and the Stack table (nav-hex.css)
+v59 2026-12-08: Organoleptic Profile updated to MBR R1.4 (kiwi/yuzu/passionfruit flavour, Eriomin lemon, Pomma+ tannins, thaumatin + glycyrrhizin sweetener; dropped the unverified 80-mesh claim)
