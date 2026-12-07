@@ -295,3 +295,6 @@ html,body{overflow-x:clip}
 #store .plan,#store .plancompare,#merch .rewards,.livaux-box,.mitoq-box,.pomma-box,#lemon .tbox,#honiblog .habit,#triad .loop,.proto{box-shadow:0 18px 40px -18px rgba(60,42,8,.28),0 4px 12px rgba(60,42,8,.08) !important}
 /* R1 v57: HoniBlog images get the same soft drop shadow as the text boxes */
 #honiblog .blogpost-fig{box-shadow:0 18px 40px -18px rgba(60,42,8,.32),0 4px 12px rgba(60,42,8,.10) !important}
+/* R1 v58: stronger drop shadow on every ingredient profile box (they sit on photo backgrounds, where the v54 shadow was too faint), plus the GLP-1 pillars, VIB boxes and the Stack table */
+.livaux-box,.mitoq-box,.pomma-box{box-shadow:0 30px 70px -24px rgba(30,20,0,.55),0 8px 22px rgba(30,20,0,.22) !important}
+#glp1 .pillar,#vib .vib-stat,#vib .vib-pledge,#matrix .matrix{box-shadow:0 18px 40px -18px rgba(60,42,8,.30),0 4px 12px rgba(60,42,8,.10) !important}
