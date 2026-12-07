@@ -275,3 +275,6 @@ header .hexbtn-m.nav-hex-mobile-left .hexbtn-hex,header .hexbtn-m.nav-hex-mobile
 #about .abox.mapwide .map-trigger{background:transparent !important;border:0 !important;box-shadow:none !important}
 #about .abox.mapwide.globe-live .map-photo{opacity:0}
 #about .abox.mapwide .map-photo{background:transparent}
+/* R1 v43: the space globe box runs the full screen width, no 03 / title */
+#about .abox.mapwide{width:100vw !important;max-width:none !important;margin-left:calc(50% - 50vw) !important;margin-right:0 !important;border:0 !important;border-radius:0 !important;box-shadow:none !important}
+html,body{overflow-x:clip}
