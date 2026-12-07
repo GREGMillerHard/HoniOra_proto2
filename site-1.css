@@ -2078,10 +2078,10 @@ textarea{resize:vertical;min-height:64px}
 @media(max-width:1000px){
   .aboutgrid{grid-template-columns:minmax(0,1fr)}
   .aboutgrid>*{min-width:0;max-width:100%}
-  #about .abox{align-items:center;text-align:center}
-  #about .abox h3,#about .abox p{text-align:center;overflow-wrap:break-word}
-  #about .map-trigger{text-align:center;margin-left:auto;margin-right:auto}
-  #about .map-photo,#about .team-photo,#about .who-mark{margin-left:auto;margin-right:auto}
+  :is(#about,#aboutplace) .abox{align-items:center;text-align:center}
+  :is(#about,#aboutplace) .abox h3,:is(#about,#aboutplace) .abox p{text-align:center;overflow-wrap:break-word}
+  :is(#about,#aboutplace) .map-trigger{text-align:center;margin-left:auto;margin-right:auto}
+  :is(#about,#aboutplace) .map-photo,:is(#about,#aboutplace) .team-photo,:is(#about,#aboutplace) .who-mark{margin-left:auto;margin-right:auto}
 }
 /* ---------- map lightbox ---------- */
 .lightbox{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;

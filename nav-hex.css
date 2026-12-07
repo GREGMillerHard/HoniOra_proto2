@@ -212,8 +212,8 @@ body.hxnav-full{overflow:hidden}
 .burger-drop.hxnav a:hover,.burger-drop.hxnav a:focus-visible{background:rgba(201,150,38,.62) !important;color:#1a1406 !important;text-shadow:0 1px 0 rgba(255,236,180,.35)}
 
 /* R1 v24: About, We are HoniCo NZ: centred heading, bigger 1% for the Bees badge */
-#about .abox h3.who-h{text-align:center !important}
-#about .who-mark{height:clamp(270px,28vw,420px) !important;width:auto !important}
+:is(#about,#aboutplace) .abox h3.who-h{text-align:center !important}
+:is(#about,#aboutplace) .who-mark{height:clamp(270px,28vw,420px) !important;width:auto !important}
 /* R1 v25: 02 Ritual rings bleed down behind the 03 Protocol Hexcell, no seam line between sections */
 #ritual{position:relative;z-index:0;overflow:visible;overflow-x:clip;overflow-y:visible}
 #ritual::after{content:"";position:absolute;left:0;right:0;top:calc(100% - 220px);height:980px;z-index:-3;pointer-events:none;background:radial-gradient(ellipse 42% 70% at 50% 0,rgba(240,228,195,.95),rgba(240,228,195,0) 100%),linear-gradient(180deg,#F8F2E2 0,#F8F5EC 100%)}
@@ -248,7 +248,7 @@ header .hexbtn-m.nav-hex-mobile-left,header .hexbtn-m.nav-hex-mobile-right{top:4
 header,header.stuck{box-shadow:0 3px 14px rgba(42,28,4,.20),0 1px 3px rgba(42,28,4,.12) !important}
 header .hexbtn-m.nav-hex-mobile-left .hexbtn-hex,header .hexbtn-m.nav-hex-mobile-right .hexbtn-hex{filter:drop-shadow(0 4px 5px rgba(42,28,4,.30)) drop-shadow(0 1px 1.5px rgba(42,28,4,.22))}
 /* R1 v41: the whole 03 "Where we're from" box is deep space; globe.js draws the globe across it */
-#about .abox.mapwide{position:relative;overflow:hidden;isolation:isolate;border-color:#1b2140 !important;
+:is(#about,#aboutplace) .abox.mapwide{position:relative;overflow:hidden;isolation:isolate;border-color:#1b2140 !important;
   background:
    radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.9),transparent 60%),
    radial-gradient(1px 1px at 78% 12%,rgba(255,255,255,.8),transparent 60%),
@@ -262,21 +262,29 @@ header .hexbtn-m.nav-hex-mobile-left .hexbtn-hex,header .hexbtn-m.nav-hex-mobile
    radial-gradient(55% 60% at 50% 58%,rgba(30,50,110,.55),transparent 70%),
    radial-gradient(70% 60% at 10% 8%,rgba(70,40,120,.35),transparent 60%),
    #04060f !important}
-#about .abox.mapwide::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.7;z-index:0;
+:is(#about,#aboutplace) .abox.mapwide::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.7;z-index:0;
   background-image:radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 140px 90px,rgba(255,255,255,.7),transparent),
    radial-gradient(1px 1px at 80px 160px,rgba(200,215,255,.8),transparent),radial-gradient(1px 1px at 190px 20px,rgba(255,255,255,.6),transparent),
    radial-gradient(1px 1px at 60px 210px,rgba(255,255,255,.5),transparent),radial-gradient(1.2px 1.2px at 230px 140px,rgba(255,245,230,.8),transparent);
   background-size:250px 240px}
-#about .abox.mapwide>*{position:relative;z-index:1}
-#about .abox.mapwide>.globe-canvas{position:absolute;left:0;top:0;z-index:0;pointer-events:none}
-#about .abox.mapwide .abox-n{display:block;text-align:center;color:#e6c56a !important}
-#about .abox.mapwide h3{text-align:center;color:#f5ecd6 !important;text-shadow:0 1px 2px rgba(4,6,15,.85),0 0 14px rgba(4,6,15,.75),0 0 28px rgba(4,6,15,.5)}
-#about .abox.mapwide .abox-n{text-shadow:0 1px 2px rgba(4,6,15,.9),0 0 10px rgba(4,6,15,.7)}
-#about .abox.mapwide .map-trigger{background:transparent !important;border:0 !important;box-shadow:none !important}
-#about .abox.mapwide.globe-live .map-photo{opacity:0}
-#about .abox.mapwide .map-photo{background:transparent}
+:is(#about,#aboutplace) .abox.mapwide>*{position:relative;z-index:1}
+:is(#about,#aboutplace) .abox.mapwide>.globe-canvas{position:absolute;left:0;top:0;z-index:0;pointer-events:none}
+:is(#about,#aboutplace) .abox.mapwide .abox-n{display:block;text-align:center;color:#e6c56a !important}
+:is(#about,#aboutplace) .abox.mapwide h3{text-align:center;color:#f5ecd6 !important;text-shadow:0 1px 2px rgba(4,6,15,.85),0 0 14px rgba(4,6,15,.75),0 0 28px rgba(4,6,15,.5)}
+:is(#about,#aboutplace) .abox.mapwide .abox-n{text-shadow:0 1px 2px rgba(4,6,15,.9),0 0 10px rgba(4,6,15,.7)}
+:is(#about,#aboutplace) .abox.mapwide .map-trigger{background:transparent !important;border:0 !important;box-shadow:none !important}
+:is(#about,#aboutplace) .abox.mapwide.globe-live .map-photo{opacity:0}
+:is(#about,#aboutplace) .abox.mapwide .map-photo{background:transparent}
 /* R1 v43: the space globe box runs the full screen width, no 03 / title */
-#about .abox.mapwide{width:100vw !important;max-width:none !important;margin-left:calc(50% - 50vw) !important;margin-right:0 !important;border:0 !important;border-radius:0 !important;box-shadow:none !important}
+:is(#about,#aboutplace) .abox.mapwide{width:100vw !important;max-width:none !important;margin-left:calc(50% - 50vw) !important;margin-right:0 !important;border:0 !important;border-radius:0 !important;box-shadow:none !important}
 html,body{overflow-x:clip}
 /* R1 v47: keep the About boxes centred on very wide screens (the full-width globe box was stretching the grid) */
-@media(min-width:1001px){#about .aboutgrid{grid-template-columns:repeat(3,minmax(0,1fr))}#about .aboutgrid>*{min-width:0}}
+@media(min-width:1001px){:is(#about,#aboutplace) .aboutgrid{grid-template-columns:repeat(3,minmax(0,1fr))}:is(#about,#aboutplace) .aboutgrid>*{min-width:0}}
+
+/* R1 v51: one gold silk background runs from 13 / The Taste through the Founder's List and About, down to the globe */
+.taste-run{position:relative;isolation:isolate;overflow:hidden;overflow:clip;background:#F8F5EC}
+.taste-run>.silk-track{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.taste-run>.silk-track>.taste-silk{position:sticky;top:0;bottom:auto;left:0;right:auto;width:100%;height:100vh;z-index:auto;-webkit-mask-image:none;mask-image:none}
+.taste-run>#taste.sec.tinted,.taste-run>#waitlist.formsec,.taste-run>#about.sec.tinted{background:transparent !important;border-top:0}
+.taste-run>#about.sec{padding-bottom:clamp(16px,1.8vw,26px) !important}
+#aboutplace.sec{padding-top:0 !important}

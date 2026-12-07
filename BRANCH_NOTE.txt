@@ -120,3 +120,4 @@ v47 2026-12-08: '04' removed from the orchard 360 box; About boxes re-centred on
 v48 2026-12-08: left menu hex, VasoDrive-AP and Kaneka Q30 Ubiquinol swapped
 v49 2026-12-08: left menu hex label back to 'VasoDrive-AP AmealPeptide'
 v50 2026-12-08: Eriomin section moved below Pomma+, right before the Lemon Water section
+v51 2026-12-08: Taste silk background now runs unbroken from 13 / The Taste through the Founder's List and About boxes down to the globe (taste-run wrapper; globe + 360 boxes moved to #aboutplace)
