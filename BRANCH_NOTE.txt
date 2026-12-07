@@ -116,3 +116,4 @@ v43 2026-12-08: space globe box now full screen width; '03 Where we're from' rem
 v44 2026-12-08: Rangitoto / Aotearoa cloud video section and its typewriter title removed (video files left in the folder, unused)
 v45 2026-12-08: formula SP20-R1.4. Hytolive out, Pomma+ 500 mg in (section #pomma restored from history, scroller tile, stack row, menu, hex diagram, Ask Honi, morning-stack.html). Livaux 682.5 to 1,631 mg. Hexcell 18.8 g to 20 g. Creatine ~25% of fill. 17 actives.
 v46 2026-12-08: Bryan Johnson olive oil blog post removed, articles renumbered 01 to 08; orchard title now sits below the 360 pan
+v47 2026-12-08: '04' removed from the orchard 360 box; About boxes re-centred on wide screens (grid columns minmax(0,1fr), nav-hex.css)
