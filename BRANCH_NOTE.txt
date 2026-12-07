@@ -119,3 +119,4 @@ v46 2026-12-08: Bryan Johnson olive oil blog post removed, articles renumbered 0
 v47 2026-12-08: '04' removed from the orchard 360 box; About boxes re-centred on wide screens (grid columns minmax(0,1fr), nav-hex.css)
 v48 2026-12-08: left menu hex, VasoDrive-AP and Kaneka Q30 Ubiquinol swapped
 v49 2026-12-08: left menu hex label back to 'VasoDrive-AP AmealPeptide'
+v50 2026-12-08: Eriomin section moved below Pomma+, right before the Lemon Water section
