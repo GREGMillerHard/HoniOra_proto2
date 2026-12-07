@@ -114,3 +114,4 @@ v41 2026-12-07: 03 box is all deep space, title and 03 centred and reversed out;
 v42 2026-12-08: removed the dark band behind the 03 globe title; title keeps a soft dark glow so it reads over the ocean
 v43 2026-12-08: space globe box now full screen width; '03 Where we're from' removed (aria-label kept)
 v44 2026-12-08: Rangitoto / Aotearoa cloud video section and its typewriter title removed (video files left in the folder, unused)
+v45 2026-12-08: formula SP20-R1.4. Hytolive out, Pomma+ 500 mg in (section #pomma restored from history, scroller tile, stack row, menu, hex diagram, Ask Honi, morning-stack.html). Livaux 682.5 to 1,631 mg. Hexcell 18.8 g to 20 g. Creatine ~25% of fill. 17 actives.
