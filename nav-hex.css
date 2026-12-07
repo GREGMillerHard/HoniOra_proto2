@@ -288,3 +288,6 @@ html,body{overflow-x:clip}
 .taste-run>#taste.sec.tinted,.taste-run>#waitlist.formsec,.taste-run>#about.sec.tinted{background:transparent !important;border-top:0}
 .taste-run>#about.sec{padding-bottom:clamp(16px,1.8vw,26px) !important}
 #aboutplace.sec{padding-top:0 !important}
+/* R1 v52: About 01 and 02 boxes get a soft drop shadow; the 1% pledge line is centred and in caps */
+#about .aboutgrid>.abox.wide:not(.mapwide):not(.vrwide){box-shadow:0 18px 40px -18px rgba(60,42,8,.28),0 4px 12px rgba(60,42,8,.08) !important}
+#about .who-pledge{text-align:center !important;text-transform:uppercase;letter-spacing:.04em;text-wrap:balance}
