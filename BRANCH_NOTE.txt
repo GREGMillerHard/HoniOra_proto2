@@ -124,3 +124,4 @@ v51 2026-12-08: Taste silk background now runs unbroken from 13 / The Taste thro
 v52 2026-12-08: About 01 and 02 boxes drop shadow; 1% pledge line centred and all caps (nav-hex.css)
 v53 2026-12-08: pledge line breaks after 'Bee colonies,'
 v54 2026-12-08: soft drop shadow on all text boxes (plans, compare, rewards, ingredient boxes, Lemon Water, Protocol, loop, HoniBlog habits)
+v55 2026-12-08: 'Founding access' eyebrow removed from the password box
