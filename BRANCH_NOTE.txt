@@ -123,3 +123,4 @@ v50 2026-12-08: Eriomin section moved below Pomma+, right before the Lemon Water
 v51 2026-12-08: Taste silk background now runs unbroken from 13 / The Taste through the Founder's List and About boxes down to the globe (taste-run wrapper; globe + 360 boxes moved to #aboutplace)
 v52 2026-12-08: About 01 and 02 boxes drop shadow; 1% pledge line centred and all caps (nav-hex.css)
 v53 2026-12-08: pledge line breaks after 'Bee colonies,'
+v54 2026-12-08: soft drop shadow on all text boxes (plans, compare, rewards, ingredient boxes, Lemon Water, Protocol, loop, HoniBlog habits)

@@ -291,3 +291,5 @@ html,body{overflow-x:clip}
 /* R1 v52: About 01 and 02 boxes get a soft drop shadow; the 1% pledge line is centred and in caps */
 #about .aboutgrid>.abox.wide:not(.mapwide):not(.vrwide){box-shadow:0 18px 40px -18px rgba(60,42,8,.28),0 4px 12px rgba(60,42,8,.08) !important}
 #about .who-pledge{text-align:center !important;text-transform:uppercase;letter-spacing:.04em;text-wrap:balance}
+/* R1 v54: the same soft drop shadow on every text box (store plans, rewards, ingredient boxes, lemon water, protocol, loop, blog habits) */
+#store .plan,#store .plancompare,#merch .rewards,.livaux-box,.mitoq-box,.pomma-box,#lemon .tbox,#honiblog .habit,#triad .loop,.proto{box-shadow:0 18px 40px -18px rgba(60,42,8,.28),0 4px 12px rgba(60,42,8,.08) !important}
