@@ -20,7 +20,7 @@
   var homes = drops.map(function(d){ return {p: d.parentNode, n: d.nextSibling}; });
   /* v412: the lite rectangles use their own reading order; desktop hexes keep the ranked HTML order */
   var LITE = {
-    burgerDropLeft: ['HoniOra Stack','M\u0101nuka Honi','Cr.01 Creatine','Livaux Gold Kiwi','Eriomin Lemon','cGP-Pro Blackcurrant','Feiolix Feijoa','Affron Saffron','VasoDrive-AP','LactoSpore Probiotic','Kaneka Q30 Ubiquinol','Careflow Mango','Pomma+ Pomegranate'],
+    burgerDropLeft: ['HoniOra Stack','M\u0101nuka Honi','Cr.01 Creatine','Livaux Gold Kiwi','Eriomin Lemon','cGP-Pro Blackcurrant','Feiolix Feijoa','Affron Saffron','Kaneka Q30 Ubiquinol','LactoSpore Probiotic','VasoDrive-AP','Careflow Mango','Pomma+ Pomegranate'],
     burgerDropRight: ['The VIB bee','Four Systems','Nitric Oxide','Protocol','Ritual','Natural GLP-1','Taste','Lemonwater?','HoniMerch','HoniBlog','Ask Honi','About HoniCo','Founding List']
   };
   var DESK = drops.map(function(d){ return Array.prototype.slice.call(d.querySelectorAll('a')); });
