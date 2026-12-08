@@ -301,3 +301,6 @@ html,body{overflow-x:clip}
 
 /* R1 v60 */
 @media(min-width:561px){.mgrid .fn{display:flex;width:100%;box-sizing:border-box}}
+/* R1 v61: the Stack table box gets inner padding, so its text no longer runs to the box edges */
+#matrix .matrix{box-sizing:border-box;padding:6px clamp(16px,3vw,44px) 14px}
+@media(min-width:1280px){#matrix .matrix{margin-left:-64px;margin-right:-64px}}
