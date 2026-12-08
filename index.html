@@ -2927,6 +2927,27 @@ document.querySelectorAll('#merch .ftile-inner').forEach(function(b){
       hex.setAttribute('aria-label', 'HoniOra hex sachet, showing the ' + (on ? 'back' : 'front') + '. Flip to see the ' + (on ? 'front' : 'back') + '.');
     });
 
+    /* R1 v67: every time the hex turns (front to back or back to front) the gold threads
+       redraw from the hex out to the names, on the same top-to-bottom stagger as the first fan */
+    var hoverOK = window.matchMedia('(hover:hover)'), backSide = false;
+    function isBack(){
+      var fv = false; try { fv = hex.matches(':focus-visible'); } catch (e) {}
+      return hex.classList.contains('flipped') || fv || (hoverOK.matches && hex.matches(':hover'));
+    }
+    function refan(){
+      if (!shown || reduced || !paths.length) return;
+      paths.forEach(function(p){ p.style.transitionProperty = 'none'; p.style.strokeDashoffset = p._len; });
+      void row.getBoundingClientRect();
+      paths.forEach(function(p){ p.style.transitionProperty = ''; p.style.strokeDashoffset = '0'; });
+    }
+    function sideCheck(){
+      var b = isBack();
+      if (b !== backSide){ backSide = b; refan(); }
+    }
+    ['mouseenter','mouseleave','focus','blur','click'].forEach(function(ev){
+      hex.addEventListener(ev, function(){ setTimeout(sideCheck, 0); });
+    });
+
     function textY(li){
       var w = document.createTreeWalker(li, NodeFilter.SHOW_TEXT), tn = w.nextNode();
       if (!tn) return null;
