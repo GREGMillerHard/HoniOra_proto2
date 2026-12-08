@@ -308,3 +308,9 @@ html,body{overflow-x:clip}
    transparent corners, not clip-path, so the shadow follows the hex instead of being clipped off. */
 .burger-drop.hxnav{clip-path:none !important;filter:drop-shadow(0 26px 34px rgba(40,26,0,.42)) drop-shadow(0 6px 12px rgba(40,26,0,.24))}
 .hexbtn-m .hexdrop{filter:drop-shadow(0 26px 34px rgba(40,26,0,.42)) drop-shadow(0 6px 12px rgba(40,26,0,.24))}
+/* R1 v63: lighter popout shadows; nav menu rollovers turn the text gold, no highlight box */
+.burger-drop.hxnav,.hexbtn-m .hexdrop{filter:drop-shadow(0 14px 18px rgba(40,26,0,.22)) drop-shadow(0 3px 6px rgba(40,26,0,.12)) !important}
+.burger-drop.hxnav a:hover,.burger-drop.hxnav a:focus-visible{background:none !important;color:#8A6410 !important;
+  text-shadow:0 1px 0 rgba(255,240,200,.6)}
+.burger-drop.hxnav a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.burger-drop a:hover,.burger-drop a:focus-visible{background:none !important;color:#8A6410 !important}
