@@ -86,6 +86,15 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   @media (hover:hover){.hx-hex:hover .hx-card{transform:rotateY(180deg)}}
   .hx-hex.flipped .hx-card,.hx-hex:focus-visible .hx-card{transform:rotateY(180deg)}
 
+
+  /* R1 v66: while the hex shows its back, each name cross-fades to its function overview */
+  .hx-list li{display:grid}
+  .hx-list li>.hx-nm,.hx-list li>.hx-fn{grid-area:1/1;transition:opacity .45s ease}
+  .hx-left li>span{justify-self:end}.hx-right li>span{justify-self:start}
+  .hx-list li>.hx-fn{opacity:0;color:#8A6410}
+  @media (hover:hover){.hx-row:has(.hx-hex:hover) .hx-nm{opacity:0}.hx-row:has(.hx-hex:hover) .hx-fn{opacity:1}}
+  .hx-row:has(.hx-hex.flipped) .hx-nm,.hx-row:has(.hx-hex:focus-visible) .hx-nm{opacity:0}
+  .hx-row:has(.hx-hex.flipped) .hx-fn,.hx-row:has(.hx-hex:focus-visible) .hx-fn{opacity:1}
   /* gold threads */
   .hx-threads{position:absolute;left:0;top:0;pointer-events:none;z-index:4;overflow:visible}
   .hx-threads path{fill:none;stroke:#6B4A10;stroke-width:1;opacity:.85;transition:stroke-dashoffset .55s ease}
@@ -483,15 +492,15 @@ body.pwgate-on{overflow:hidden}
     <div class="hero-reo" id="heroReo" role="note" aria-label="HoniOra comes from te reo M&#257;ori. Honi means honey, Ora means life, health, and vitality. Ka Pai means all good."><span class="reo-t" aria-hidden="true">Honi<i>Ora</i> comes from te reo M&#257;ori.<br>Honi means honey,<br>Ora means life, health, and vitality.<br>Ka Pai means all good.</span></div>
       <div class="hx-row">
       <ul class="hx-list hx-left" aria-label="Actives, part one">
-        <li>MGO 850+ M&#257;nuka Honey crystals</li>
-        <li>Cr.01&trade; Creatine Monohydrate</li>
-        <li>Balanced Hydration Matrix electrolytes</li>
-        <li>Livaux<sup class="rn">&reg;</sup> gold kiwi</li>
-        <li>VasoDrive-AP<sup class="rn">&reg;</sup> peptide</li>
-        <li>Feiolix<sup class="rn">&reg;</sup> feijoa</li>
-        <li>cGP-Pro<sup class="rn">&reg;</sup> Blackcurrant</li>
-        <li>Kaneka Ubiquinol<sup class="rn">&reg;</sup></li>
-        <li>Magnesium Malate</li>
+        <li><span class="hx-nm">MGO 850+ M&#257;nuka Honey crystals</span><span class="hx-fn" aria-hidden="true">Bioactive honey · prebiotic fibre</span></li>
+        <li><span class="hx-nm">Cr.01&trade; Creatine Monohydrate</span><span class="hx-fn" aria-hidden="true">Strength · power · ATP</span></li>
+        <li><span class="hx-nm">Balanced Hydration Matrix electrolytes</span><span class="hx-fn" aria-hidden="true">Hydration · electrolyte balance</span></li>
+        <li><span class="hx-nm">Livaux<sup class="rn">&reg;</sup> gold kiwi</span><span class="hx-fn" aria-hidden="true">Gut health · prebiotic matrix</span></li>
+        <li><span class="hx-nm">VasoDrive-AP<sup class="rn">&reg;</sup> peptide</span><span class="hx-fn" aria-hidden="true">Vascular · endothelial support</span></li>
+        <li><span class="hx-nm">Feiolix<sup class="rn">&reg;</sup> feijoa</span><span class="hx-fn" aria-hidden="true">Metabolic · GLP-1 support</span></li>
+        <li><span class="hx-nm">cGP-Pro<sup class="rn">&reg;</sup> Blackcurrant</span><span class="hx-fn" aria-hidden="true">Microvascular · brain flow</span></li>
+        <li><span class="hx-nm">Kaneka Ubiquinol<sup class="rn">&reg;</sup></span><span class="hx-fn" aria-hidden="true">Mitochondrial · antioxidant protection</span></li>
+        <li><span class="hx-nm">Magnesium Malate</span><span class="hx-fn" aria-hidden="true">Energy · mineral cofactor</span></li>
       </ul>
       <button class="hx-hex" type="button" id="hxHex" aria-pressed="false" aria-label="HoniOra hex sachet, showing the front. Flip to see the back.">
         <span class="hx-card">
@@ -500,15 +509,15 @@ body.pwgate-on{overflow:hidden}
         </span>
       </button>
       <ul class="hx-list hx-right" aria-label="Actives, part two">
-        <li>L-Theanine</li>
-        <li>Affron<sup class="rn">&reg;</sup> saffron</li>
-        <li>Cognizin<sup class="rn">&reg;</sup> Citicoline</li>
-        <li>Careflow<sup class="rn">&reg;</sup> mango</li>
-        <li>Eriomin<sup class="rn">&reg;</sup> lemon</li>
-        <li>LactoSpore<sup class="rn">&reg;</sup> Bacillus coagulans</li>
-        <li>Pomma+<sup class="rn">&reg;</sup> pomegranate</li>
-        <li>Taurine</li>
-        <li>Zinc Bisglycinate TRAACS<sup class="rn">&reg;</sup></li>
+        <li><span class="hx-nm">L-Theanine</span><span class="hx-fn" aria-hidden="true">Calm focus · alpha waves</span></li>
+        <li><span class="hx-nm">Affron<sup class="rn">&reg;</sup> saffron</span><span class="hx-fn" aria-hidden="true">Mood · stress and calm</span></li>
+        <li><span class="hx-nm">Cognizin<sup class="rn">&reg;</sup> Citicoline</span><span class="hx-fn" aria-hidden="true">Cognitive · brain cell signalling</span></li>
+        <li><span class="hx-nm">Careflow<sup class="rn">&reg;</sup> mango</span><span class="hx-fn" aria-hidden="true">Microvascular · flow support</span></li>
+        <li><span class="hx-nm">Eriomin<sup class="rn">&reg;</sup> lemon</span><span class="hx-fn" aria-hidden="true">Metabolic · GLP-1 &amp; glycemic support</span></li>
+        <li><span class="hx-nm">LactoSpore<sup class="rn">&reg;</sup> Bacillus coagulans</span><span class="hx-fn" aria-hidden="true">Spore probiotic · gut microbiome</span></li>
+        <li><span class="hx-nm">Pomma+<sup class="rn">&reg;</sup> pomegranate</span><span class="hx-fn" aria-hidden="true">Antioxidant · polyphenol support</span></li>
+        <li><span class="hx-nm">Taurine</span><span class="hx-fn" aria-hidden="true">Blood pressure · osmoregulation</span></li>
+        <li><span class="hx-nm">Zinc Bisglycinate TRAACS<sup class="rn">&reg;</sup></span><span class="hx-fn" aria-hidden="true">Immune · enzymatic cofactor</span></li>
       </ul>
       </div>
     <p class="hero-swap" id="heroSwap">Swap out the messy powder scoops and tedious pills for our deliciously simple, naturally potent morning protocol.</p>
