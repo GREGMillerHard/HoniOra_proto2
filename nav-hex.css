@@ -314,3 +314,6 @@ html,body{overflow-x:clip}
   text-shadow:0 1px 0 rgba(255,240,200,.6)}
 .burger-drop.hxnav a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .burger-drop a:hover,.burger-drop a:focus-visible{background:none !important;color:#8A6410 !important}
+/* R1 v65: keyboard focus ring is ORA gold instead of the browser's default blue, site wide */
+:focus-visible{outline:2px solid #8A6410 !important;outline-offset:3px;border-radius:2px}
+.burger-drop.hxnav a:focus-visible{outline:none !important}
