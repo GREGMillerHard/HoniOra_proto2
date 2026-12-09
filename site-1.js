@@ -651,6 +651,13 @@
           var hh = document.getElementById('honeyHero');
           if (hh) return Math.max(0, hh.getBoundingClientRect().top + window.scrollY - hdr.getBoundingClientRect().bottom);
         }
+        /* R1 v89 #vitalign: land with the translucent text box ~24px under the nav bar. */
+        if (hash === '#vitalign'){
+          var vb = el.querySelector('.livaux-box') || el;
+          var vty = 0;
+          try { var vtf = getComputedStyle(vb).transform; vty = (vtf && vtf !== 'none') ? new DOMMatrix(vtf).m42 : 0; } catch(_){ vty = 0; }
+          return Math.max(0, vb.getBoundingClientRect().top - vty + window.scrollY - (hdr.getBoundingClientRect().bottom + 24));
+        }
         /* #matrix: the In The Mix banner sits ~30px under the nav bar. */
         if (hash === '#matrix'){
           var xpad = parseFloat(getComputedStyle(el).paddingTop) || 0;
