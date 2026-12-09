@@ -1804,10 +1804,6 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 <section class="sec" id="vitalign">
   <div class="wrap">
     <div class="livaux-box rv">
-      <picture class="va-hero">
-        <source media="(max-width:1000px)" srcset="vitalign-cells-lite.webp">
-        <img src="vitalign-cells.webp" width="1440" height="480" loading="lazy" alt="A human figure made of points of blue light, arms outstretched, with glowing rings at the neck and waist against a starry night sky.">
-      </picture>
       <p class="eyebrow dim">vitAlign<sup class="rn">&reg;</sup> &middot; Cellular vitality</p>
       <h2 class="serif">vitAlign<sup class="rn">&reg;</sup>: <em>Seven superfoods for cellular vitality.</em></h2>
       <p class="lede">HONI<i>ORA</i> carries 50 mg of vitAlign<sup class="rn">&reg;</sup> per serving, the dose behind all three of its human studies. vitAlign is a plant-based polyphenol complex from green tea, green coffee, turmeric, blueberry, tart cherry, broccoli and kale, standardised to 60% polyphenols, 30% catechins and 3% curcuminoids. It is made by FutureCeuticals in Momence, Illinois.</p>
@@ -1826,18 +1822,12 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 </section>
 
 <script>
-/* R1 v87: line the background figure's head up with the head in the section image */
+/* R1 v88: centre the background figure's head on the section (its art sits 1.7% right of centre) */
 (function(){
   var sec=document.getElementById('vitalign'); if(!sec) return;
-  var img=sec.querySelector('.va-hero img'), HEAD=(744-720)/1440; /* head sits 1.7% right of centre in the art */
-  function fit(){
-    var W=sec.clientWidth, H=sec.clientHeight, bw=Math.max(W, H*3), iw=img.getBoundingClientRect().width;
-    var r=sec.getBoundingClientRect(), ir=img.getBoundingClientRect();
-    var fgHead=(ir.left-r.left)+ir.width*(0.5+HEAD), bgHead=W/2+bw*HEAD;
-    sec.style.setProperty('--va-shift',(bgHead-fgHead).toFixed(1)+'px');
-  }
-  window.addEventListener('resize',fit); if(img.complete) fit(); else img.addEventListener('load',fit);
-  setTimeout(fit,600);
+  var HEAD=(744-720)/1440;
+  function fit(){ var W=sec.clientWidth,H=sec.clientHeight,bw=Math.max(W,H*3); sec.style.setProperty('--va-shift',(bw*HEAD).toFixed(1)+'px'); }
+  window.addEventListener('resize',fit); fit(); setTimeout(fit,600);
 })();
 </script>
 <!-- ================= LACTOSPORE ================= -->
