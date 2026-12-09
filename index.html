@@ -171,7 +171,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 }
 </style>
 <link rel="stylesheet" href="nav-hex.css">
-<style id="va-css">#vitalign .livaux-box .lede,#vitalign .livaux-box .d,#vitalign .livaux-box .small{color:#18202e !important}#vitalign .livaux-box{background:rgba(255,255,255,.52) !important;backdrop-filter:blur(6px) saturate(1.1);-webkit-backdrop-filter:blur(6px) saturate(1.1)}#vitalign{position:relative;isolation:isolate;overflow:hidden;background:#050d22}#vitalign::before{content:"";position:absolute;inset:0;z-index:-1;background:url(vitalign-cells.webp) center 38%/cover no-repeat;filter:saturate(1.05)}#vitalign::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,13,34,.15),rgba(5,13,34,.45))}@media(max-width:1000px){#vitalign::before{background-image:url(vitalign-cells-lite.webp)}}#vitalign .va-hero{display:block;margin:0 0 34px}#vitalign .va-hero img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 26px 60px -24px rgba(10,20,50,.55),0 6px 18px rgba(10,20,50,.2)}</style>
+<style id="va-css">#vitalign .livaux-box .lede,#vitalign .livaux-box .d,#vitalign .livaux-box .small{color:#18202e !important}#vitalign .livaux-box{background:rgba(255,255,255,.62) !important;backdrop-filter:blur(6px) saturate(1.1);-webkit-backdrop-filter:blur(6px) saturate(1.1)}#vitalign{position:relative;isolation:isolate;overflow:hidden;background:#050d22}#vitalign::before{content:"";position:absolute;inset:0;z-index:-1;background:url(vitalign-cells.webp) calc(50% - var(--va-shift,0px)) 38%/cover no-repeat;filter:saturate(1.05)}#vitalign::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,13,34,.15),rgba(5,13,34,.45))}@media(max-width:1000px){#vitalign::before{background-image:url(vitalign-cells-lite.webp)}}#vitalign .va-hero{display:block;margin:0 0 34px}#vitalign .va-hero img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 26px 60px -24px rgba(10,20,50,.55),0 6px 18px rgba(10,20,50,.2)}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -1825,6 +1825,21 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   </div>
 </section>
 
+<script>
+/* R1 v87: line the background figure's head up with the head in the section image */
+(function(){
+  var sec=document.getElementById('vitalign'); if(!sec) return;
+  var img=sec.querySelector('.va-hero img'), HEAD=(744-720)/1440; /* head sits 1.7% right of centre in the art */
+  function fit(){
+    var W=sec.clientWidth, H=sec.clientHeight, bw=Math.max(W, H*3), iw=img.getBoundingClientRect().width;
+    var r=sec.getBoundingClientRect(), ir=img.getBoundingClientRect();
+    var fgHead=(ir.left-r.left)+ir.width*(0.5+HEAD), bgHead=W/2+bw*HEAD;
+    sec.style.setProperty('--va-shift',(bgHead-fgHead).toFixed(1)+'px');
+  }
+  window.addEventListener('resize',fit); if(img.complete) fit(); else img.addEventListener('load',fit);
+  setTimeout(fit,600);
+})();
+</script>
 <!-- ================= LACTOSPORE ================= -->
 <section class="sec" id="lactospore">
   <div class="wrap">
