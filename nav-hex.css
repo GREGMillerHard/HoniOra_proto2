@@ -317,3 +317,5 @@ html,body{overflow-x:clip}
 /* R1 v65: keyboard focus ring is ORA gold instead of the browser's default blue, site wide */
 :focus-visible{outline:2px solid #8A6410 !important;outline-offset:3px;border-radius:2px}
 .burger-drop.hxnav a:focus-visible{outline:none !important}
+/* R1 v90: four-circle graphic, phones and tablets: circles run almost edge to edge (the SVG's side margins spill off-screen) */
+@media(max-width:1000px){.matrix-ikigai{overflow:visible;display:block}.matrix-ikigai svg{flex:0 0 auto;width:127vw;max-width:none;margin:0 0 0 calc(50% - 63.5vw)}}
