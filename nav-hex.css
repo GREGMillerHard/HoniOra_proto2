@@ -322,3 +322,5 @@ html,body{overflow-x:clip}
 /* R1 v94: Manuka plant section, pull copy and flower image closer together on desktop */
 @media(min-width:1921px){#manukabot .mbot-copy{translate:clamp(0px,calc((100vw - 1920px) * .2),180px) 0}#manukabot .mbot-bg{translate:clamp(-180px,calc((1920px - 100vw) * .2),0px) 0}}
 /* R1 v95: x-ray bee (vib_bee_xray*.jpg) replaces the green bee, pre-blended (screen) onto #0F2A1D like the old one */
+/* R1 v103: 7 Day Pack card, box image smaller and moved right, clear of the copy */
+@media(min-width:761px){#singlepack .plan-media{right:clamp(16px,2.2vw,32px)}#singlepack .plan-img.plan-img-box{width:clamp(220px,26vw,350px)}}
