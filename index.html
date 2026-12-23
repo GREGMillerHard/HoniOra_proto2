@@ -5,7 +5,7 @@
 (function(){var d=document.documentElement;d.classList.add('hl-settle');var done=false;function off(){if(done)return;done=true;d.classList.remove('hl-settle');}
 setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.fonts&&document.fonts.ready)?document.fonts.ready:Promise.resolve();f.then(function(){requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(off,250);});});});});})();</script>
 <script>/* hero titles type-on: hide them before first paint, failsafe reveal at 9 s */
-(function(){try{if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var d=document.documentElement;d.classList.add('ht-wait');setTimeout(function(){d.classList.remove('ht-wait');},9000);}catch(e){}})();</script>
+(function(){try{if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var d=document.documentElement;d.classList.add('ht-wait','wm-wait');setTimeout(function(){d.classList.remove('ht-wait','wm-wait');},9000);}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
 <script>
@@ -169,7 +169,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   .hx-m .hx-m-back{transform:rotateY(180deg)}
 }
 </style>
-<link rel="stylesheet" href="nav-hex.css?v=126">
+<link rel="stylesheet" href="nav-hex.css?v=127">
 <link rel="stylesheet" href="honiora-fonts.css?v=93">
 <style id="va-css">#vitalign .livaux-box .lede,#vitalign .livaux-box .d,#vitalign .livaux-box .small{color:#18202e !important}#vitalign .livaux-box{background:rgba(255,255,255,.62) !important;backdrop-filter:blur(6px) saturate(1.1);-webkit-backdrop-filter:blur(6px) saturate(1.1)}#vitalign{position:relative;isolation:isolate;overflow:hidden;background:#050d22}#vitalign::before{content:"";position:absolute;inset:0;z-index:-1;background:url(vitalign-cells.webp) calc(50% - var(--va-shift,0px)) 38%/cover no-repeat;filter:saturate(1.05)}#vitalign::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,13,34,.15),rgba(5,13,34,.45))}@media(max-width:1000px){#vitalign::before{background-image:url(vitalign-cells-lite.webp)}}#vitalign .va-hero{display:block;margin:0 0 34px}#vitalign .va-hero img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 26px 60px -24px rgba(10,20,50,.55),0 6px 18px rgba(10,20,50,.2)}</style>
 </head>
@@ -2756,7 +2756,7 @@ if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();
 (function(){
   var d=document.documentElement;
   try{
-    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.remove('ht-wait');return;}
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.remove('ht-wait','wm-wait');return;}
     /* v22: hold the video on its first (blue) frame until "HoniOra's morning solution" starts typing */
     var vid=document.querySelector('.hero .hero-bg'),held=!!vid;
     var hold=function(){if(!held)return;try{vid.pause();if(vid.currentTime>0.01)vid.currentTime=0;}catch(e){}};
@@ -2793,6 +2793,7 @@ if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();
         });
         if(live.length){live.solution=el.matches('.hsr-lead,.hero-solution-desktop,.precede-solution-wrap');live.relEnd=el.classList.contains('hero-tag');live.lead=(el.id==='precedeLead'||el.id==='precedeLeadMobile');live.gap=(el.classList.contains('hero-tag')||el.classList.contains('hsr-body'))?LONG:GAP;q.push(live);}
       });
+      if(!q.some(function(x){return x.lead;}))d.classList.remove('wm-wait');
       var b=0,i=0,cur=null;
       function step(){
         if(cur)cur.classList.remove('cur');
@@ -2800,14 +2801,14 @@ if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();
         var cs=q[b];
         if(i===0&&cs.solution)release();
         if(i>=cs.length){var g=cs.gap||GAP;b++;i=0;cur=null;setTimeout(step,g);return;}
-        cur=cs[i++];cur.classList.add('on','cur');if((cs.relEnd||cs.lead)&&i>=cs.length)release(); /* v326: background video starts the instant "Introducing" types its final letter (cs.lead); the earlier PROTOCOL/solution triggers now fall through as no-ops since release() is idempotent */
+        cur=cs[i++];cur.classList.add('on','cur');if(cs.lead&&i>=cs.length)d.classList.remove('wm-wait'); /* v127: HONIORA wordmark fades in as "Introducing" finishes */if((cs.relEnd||cs.lead)&&i>=cs.length)release(); /* v326: background video starts the instant "Introducing" types its final letter (cs.lead); the earlier PROTOCOL/solution triggers now fall through as no-ops since release() is idempotent */
         setTimeout(step,CH);
       }
       step();
     }
-    function go(){setTimeout(run,800);} /* v51: typing starts 0.8 s after load (was 3 s) */
-    if(document.readyState==='complete')go();else window.addEventListener('load',go,{once:true});
-  }catch(e){d.classList.remove('ht-wait');document.querySelectorAll('.ht-c').forEach(function(c){c.classList.add('on');});if(window.__heroVideoRelease)window.__heroVideoRelease();console.warn('[hero type-on] skipped',e);}
+    function go(){setTimeout(run,300);} /* v127: typing starts 0.3 s after the page is parsed, not after every image has loaded (was 0.8 s after load) */
+    if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go,{once:true});
+  }catch(e){d.classList.remove('ht-wait','wm-wait');document.querySelectorAll('.ht-c').forEach(function(c){c.classList.add('on');});if(window.__heroVideoRelease)window.__heroVideoRelease();console.warn('[hero type-on] skipped',e);}
 })();
 </script>
 <script>

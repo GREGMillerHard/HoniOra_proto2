@@ -338,3 +338,7 @@ html,body{overflow-x:clip}
   #vib .vib-pledge h3{white-space:nowrap}
   #vib .vib-pledge p{font-size:16px;white-space:nowrap}
 }
+
+/* v127: HONIORA wordmark waits for "Introducing" to finish typing, then fades in */
+#heroWordmark .hero-rx{transition:opacity 1s ease}
+html.wm-wait #heroWordmark .hero-rx{opacity:0}
