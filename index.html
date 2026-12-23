@@ -2801,7 +2801,7 @@ if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();
         var cs=q[b];
         if(i===0&&cs.solution)release();
         if(i>=cs.length){var g=cs.gap||GAP;b++;i=0;cur=null;setTimeout(step,g);return;}
-        cur=cs[i++];cur.classList.add('on','cur');if(cs.lead&&i>=cs.length)setTimeout(function(){d.classList.remove('wm-wait');},500); /* v129: HONIORA wordmark (and top banner) fade in 0.5 s after "Introducing" finishes (v127: straight away) */if((cs.relEnd||cs.lead)&&i>=cs.length)release(); /* v326: background video starts the instant "Introducing" types its final letter (cs.lead); the earlier PROTOCOL/solution triggers now fall through as no-ops since release() is idempotent */
+        cur=cs[i++];cur.classList.add('on','cur');if(cs.lead&&i>=cs.length)setTimeout(function(){d.classList.remove('wm-wait');release();},500); /* v130: HONIORA wordmark, top banner and fizz video all start together, 0.5 s after "Introducing" finishes */if(cs.relEnd&&i>=cs.length)release(); /* v326: background video starts the instant "Introducing" types its final letter (cs.lead); the earlier PROTOCOL/solution triggers now fall through as no-ops since release() is idempotent */
         setTimeout(step,CH);
       }
       step();
