@@ -115,7 +115,7 @@ html body .hero .hsr-nourish{display:block;text-align:center;text-transform:uppe
 html body .hero #precedeLead,html body .hero #precedeLeadMobile{font-size:min(2.8vw,38px) !important;letter-spacing:.02em}
 @media(max-width:1000px){html body .hero #precedeLead,html body .hero #precedeLeadMobile{font-size:clamp(22px,6.5vw,30px) !important}}
 /* v30: flat blue matching the video's first frame covers screen 1 while the first copy types; it fades out as the video starts on PROTOCOL */
-.hero .hero-bg-hold{position:absolute;left:0;top:0;width:100%;height:var(--herobg-h,100svh);min-height:640px;z-index:-2;pointer-events:none;background:#549CC7;opacity:1;transition:opacity 1.2s ease}
+.hero .hero-bg-hold{position:absolute;left:0;top:0;width:100%;height:var(--herobg-h,100svh);min-height:640px;z-index:-2;pointer-events:none;background:#0998C3;opacity:1;transition:opacity 1.2s ease} /* v125: matches the fizz video's opening blue frame */
 .hero .hero-bg-hold.off{opacity:0}
 @media (prefers-reduced-motion: reduce){.hero .hero-bg-hold{display:none}}
 /* v35: a full screen-width gap after the last scroller message, so its tail and the opening words are never on screen together */

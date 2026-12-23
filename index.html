@@ -323,7 +323,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 
 <!-- ================= HERO ================= -->
 <section class="hero" id="top">
-  <video class="hero-bg" autoplay muted loop playsinline preload="auto" poster="ritual-bg-poster.jpg" aria-hidden="true"><source media="(max-width:1000px)" src="ritual-bg-lite.webm" type="video/webm"><source media="(max-width:1000px)" src="ritual-bg-lite.mp4" type="video/mp4"><source src="ritual-bg.webm" type="video/webm"><source src="ritual-bg.mp4" type="video/mp4"></video>
+  <video class="hero-bg" autoplay muted playsinline preload="auto" poster="hero-fizz-poster.jpg" aria-hidden="true" data-loop-start="11.4333"><source media="(max-width:1000px)" src="hero-fizz-lite.mp4" type="video/mp4"><source src="hero-fizz.mp4" type="video/mp4"></video>
   <div class="hero-bg-hold" aria-hidden="true"></div>
   <noscript><style>.hero .hero-bg-hold{display:none}</style></noscript>
   <div class="hero-bg-scrim" aria-hidden="true"></div>
@@ -2577,9 +2577,21 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 })();
 </script>
 <script>
-(function(){var v=document.querySelector('.hero .hero-bg');if(!v)return;var R=0.35; /* v20: tablet video slowed further, from 0.5 to 0.35 */
+(function(){var v=document.querySelector('.hero .hero-bg');if(!v)return;var R=1; /* v125: fizz video is already slowed to 0.35x with smooth in-between frames, so it plays at normal rate */
 function s(){try{v.defaultPlaybackRate=R;v.playbackRate=R;}catch(e){}}
 s();['loadedmetadata','loadeddata','play','playing','ratechange'].forEach(function(e){v.addEventListener(e,function(){if(v.playbackRate!==R)s();});});
+})();
+</script>
+<script>
+/* v125: the fizz video plays its blue opening once, then loops the fizz section seamlessly
+   (the clip's last 1.5 s are blended into the frames just before the loop point). */
+(function(){var v=document.querySelector('.hero .hero-bg');if(!v)return;
+var L=parseFloat(v.getAttribute('data-loop-start'))||0;
+function back(){try{v.currentTime=L;var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+function near(t){var d=v.duration;return d&&isFinite(d)&&t>=d-0.08;}
+v.addEventListener('ended',back);
+v.addEventListener('timeupdate',function(){if(near(v.currentTime))back();});
+if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();v.requestVideoFrameCallback(f);};v.requestVideoFrameCallback(f);}
 })();
 </script>
 <script>
