@@ -342,3 +342,7 @@ html,body{overflow-x:clip}
 /* v127: HONIORA wordmark waits for "Introducing" to finish typing, then fades in */
 #heroWordmark .hero-rx{transition:opacity 1s ease}
 html.wm-wait #heroWordmark .hero-rx{opacity:0}
+
+/* v128: top banner stays hidden until the HONIORA wordmark appears, then fades in with it */
+#hdr,.hero .hrail{transition:opacity 1s ease}
+html.wm-wait #hdr,html.wm-wait .hero .hrail{opacity:0;pointer-events:none}
