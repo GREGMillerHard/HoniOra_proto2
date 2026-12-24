@@ -141,5 +141,3 @@ v130 2026-12-24: fizz video now starts with the HONIORA wordmark and top banner,
 v131 (2026-12-25): ingredient scroller, LactoSpore moved to sit right after Affron.
 
 v132 (2026-12-25): Manuka crystal 2,143 mg (1,500 mg honey solids, dry basis), Livaux 935 mg, fill 20.000 g, actives 15,670.74 mg as made.
-
-v133 (2026-12-25): hero line NOURISH YOUR BODY / UPGRADE YOUR WELLNESS replaced with the five-benefit line; phone size 4.2vw; site-2.css?v=133.
