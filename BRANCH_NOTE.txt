@@ -151,3 +151,5 @@ v137 (2026-12-27): swap copy (desktop #heroSwap and phone .hero-swap-m) now Swap
 v138 (2026-12-27): site text font Jost (self-hosted variable, latin + latin-ext; combining macron kept out of the latin subset so A-macron renders), font-synthesis none, wide tracking on hero caps lines. Hero fizz video slowed from 0.35x to 0.2x (59.8 s, loop start 20 s).
 
 v139 (2026-12-27): swap copy now ends "tastes great and gives you full dose benefits."
+
+v140 (2026-12-27): "HONIORA Hexcells contain 15.7 grams of full dose potent actives."
