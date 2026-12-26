@@ -155,3 +155,5 @@ v139 (2026-12-27): swap copy now ends "tastes great and gives you full dose bene
 v140 (2026-12-27): "HONIORA Hexcells contain 15.7 grams of full dose potent actives."
 
 v141 (2026-12-27): hero line UPGRADE YOUR MORNING WELLNESS PROTOCOL.
+
+v142 (2026-12-27): swap copy reordered, effervescence line first, then swap out the messy and mysterious green powders, then enjoy the fizz daily.
