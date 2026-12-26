@@ -157,3 +157,5 @@ v140 (2026-12-27): "HONIORA Hexcells contain 15.7 grams of full dose potent acti
 v141 (2026-12-27): hero line UPGRADE YOUR MORNING WELLNESS PROTOCOL.
 
 v142 (2026-12-27): swap copy reordered, effervescence line first, then swap out the messy and mysterious green powders, then enjoy the fizz daily.
+
+v143 (2026-12-27): swap copy tightened, HONIORA actively delivers / Swap the mess of green powders for 1 HoniOra Hexcell.
