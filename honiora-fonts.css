@@ -20,3 +20,5 @@ html body h3:not(.serif):is(#_a#_b#_c,*),html body h4:is(#_a#_b#_c,*){font-weigh
 /* v138: Jost replaces Noto Sans Mono for all body and subhead text, with real italics. No faux bold or italics. Hero caps lines get wide tracking. */
 html{font-synthesis:none}
 .hrail .hmsg,.hero .hero-tag,.hero .hsr-lead,.hero .hsr-body,.hero .hsr-nourish,.hero-precede,.hero-precede *{letter-spacing:.2em}
+/* v144: desktop swap copy, one line per sentence */
+@media(min-width:1001px){html body #heroSwap.hero-swap{max-width:none !important;white-space:nowrap}}
