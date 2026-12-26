@@ -149,3 +149,5 @@ v136 (2026-12-27): hero tag MANUKA HONI & CREATINE PROTOCOL; solution lines One 
 v137 (2026-12-27): swap copy (desktop #heroSwap and phone .hero-swap-m) now Swap out that messy green powder / Add 1 HoniOra Hexcell / effervescence actively delivers.
 
 v138 (2026-12-27): site text font Jost (self-hosted variable, latin + latin-ext; combining macron kept out of the latin subset so A-macron renders), font-synthesis none, wide tracking on hero caps lines. Hero fizz video slowed from 0.35x to 0.2x (59.8 s, loop start 20 s).
+
+v139 (2026-12-27): swap copy now ends "tastes great and gives you full dose benefits."
