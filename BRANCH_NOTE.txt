@@ -161,3 +161,5 @@ v142 (2026-12-27): swap copy reordered, effervescence line first, then swap out 
 v143 (2026-12-27): swap copy tightened, HONIORA actively delivers / Swap the mess of green powders for 1 HoniOra Hexcell.
 
 v144 (2026-12-27): desktop swap copy holds one line per sentence (no wrap); honiora-fonts.css?v=144.
+
+v145 (2026-12-27): swap copy HONIORA unique natural wellness protocol / 17 full dose natural actives; 17 Full dose wellness actives subtitle removed (desktop and phone).

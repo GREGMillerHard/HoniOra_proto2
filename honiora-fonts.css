@@ -22,3 +22,5 @@ html{font-synthesis:none}
 .hrail .hmsg,.hero .hero-tag,.hero .hsr-lead,.hero .hsr-body,.hero .hsr-nourish,.hero-precede,.hero-precede *{letter-spacing:.2em}
 /* v144: desktop swap copy, one line per sentence */
 @media(min-width:1001px){html body #heroSwap.hero-swap{max-width:none !important;white-space:nowrap}}
+/* v145: 17 actives subtitle removed; keep breathing room above the buttons */
+@media(min-width:1001px){html body .hexstage .hx-cta{margin-top:clamp(28px,3.5vh,44px)}}
