@@ -153,3 +153,5 @@ v138 (2026-12-27): site text font Jost (self-hosted variable, latin + latin-ext;
 v139 (2026-12-27): swap copy now ends "tastes great and gives you full dose benefits."
 
 v140 (2026-12-27): "HONIORA Hexcells contain 15.7 grams of full dose potent actives."
+
+v141 (2026-12-27): hero line UPGRADE YOUR MORNING WELLNESS PROTOCOL.
