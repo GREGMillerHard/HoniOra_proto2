@@ -143,3 +143,5 @@ v131 (2026-12-25): ingredient scroller, LactoSpore moved to sit right after Affr
 v132 (2026-12-25): Manuka crystal 2,143 mg (1,500 mg honey solids, dry basis), Livaux 935 mg, fill 20.000 g, actives 15,670.74 mg as made.
 
 v135 (2026-12-25): hero line now blank line + UPGRADE YOUR WELLNESS PROTOCOL, KA PAI!
+
+v136 (2026-12-27): hero tag MANUKA HONI & CREATINE PROTOCOL; solution lines One effervescent hexcell stack + A glass of water = Readiness in 60 seconds.
