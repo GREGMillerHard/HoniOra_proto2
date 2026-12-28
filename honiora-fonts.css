@@ -48,3 +48,7 @@ html.bgl section:not(.bg-in),html.bgl section:not(.bg-in) *,html.bgl section:not
 html body .hero .hero-bg-scrim{background:linear-gradient(rgba(176,130,31,.24),rgba(176,130,31,.24)),linear-gradient(180deg,rgba(10,8,4,.30) 0%,rgba(10,8,4,.18) 45%,rgba(10,8,4,.30) 100%) !important}
 /* v152: nav hex + signs in embossed gold (replaces the v150 white) */
 html body .hexbtn-m .hexbtn-hex-in::before,html body #burgerLeft::before,html body #burgerRight::before{color:transparent !important;background:linear-gradient(180deg,#FFF4CC 0%,#E8C266 40%,#B8871F 70%,#8A6410 100%) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent !important;text-shadow:none !important;filter:drop-shadow(0 1px 0 rgba(255,248,220,.75)) drop-shadow(0 -1px 0 rgba(80,52,6,.6)) drop-shadow(0 1.5px 1.5px rgba(50,32,4,.35))}
+/* v156: gold tint is off while the blue opening frame shows, and fades in once the fizz video starts playing */
+html body .hero .hero-bg-scrim{background:linear-gradient(180deg,rgba(10,8,4,.30) 0%,rgba(10,8,4,.18) 45%,rgba(10,8,4,.30) 100%) !important}
+html body .hero .hero-bg-scrim::after{content:"";position:absolute;inset:0;background:rgba(176,130,31,.24);opacity:0;transition:opacity 2s ease;pointer-events:none}
+html.fizz-on body .hero .hero-bg-scrim::after{opacity:1}

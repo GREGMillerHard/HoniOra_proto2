@@ -181,3 +181,4 @@ v153: hex fan swapped. Front (on load) shows function highlights in gold; flip/h
 v153: screen 1 background now hero-wash (IMG_9769_2 from 3 s, 4 s crossfade loop, 12.75 s, 24 fps, no audio). Desktop 1280w 378 KB, phone 854w 159 KB, poster 9 KB. data-loop-start=0.
 v154: back to the fizz video, rebuilt from IMG_8001 at 0.4x (blue 1.2 s in, loop from 7.0 s, 4 s blend), 19.4 s, 24 fps, denoised, x264 slower. Desktop 900w 3.7 MB, phone 720w 2.2 MB. No autoplay: holds on the blue first frame until the STACK line fades in, then plays (5 s failsafe). Mobile swap copy given new line breaks and 'Add to your morning water' wording.
 v155: desktop swap copy last line now 'Add to your morning water and enjoy the deliciously active boost to your morning ritual.'
+v156: gold tint over screen 1 is off on the blue opening frame and fades in over 2 s once the fizz video starts playing (html.fizz-on).
