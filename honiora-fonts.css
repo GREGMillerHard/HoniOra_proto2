@@ -57,3 +57,9 @@ html body .hero .hsr-reo{display:block;text-align:center;color:#fff;font-family:
 @media(min-width:1001px){html body .hero .hsr-reo{position:relative;left:50%;transform:translateX(-50%);width:max-content;white-space:nowrap}}
 @media(max-width:1000px){html body .hero .hsr-reo{font-size:clamp(18px,5vw,26px);margin-top:6px;padding-bottom:30px}html body .hero .hsr-nourish{padding-bottom:0}}
 html body .hero .hsr-reo .hsr-alive-in{transform-origin:50% 0%}
+/* v159: vascular pillar icon is a gold line drawing of the circulatory system; only the heart beats */
+html body .pillar-icon.pi-vascular{height:clamp(99px,10.4vw,161px)}
+html body .pillar-icon.pi-vascular>img.pi-heart{position:absolute;left:0;top:0;height:100%;width:auto}
+html body .pillar-icon.pi-vascular.in>img{animation:none}
+html body .pillar-icon.pi-vascular.in>img.pi-heart{transform-origin:51.1% 25.6%;animation:piBeat 1.8s ease-in-out 2.4s infinite}
+@media(prefers-reduced-motion:reduce){html body .pillar-icon.pi-vascular.in>img.pi-heart{animation:none}}
