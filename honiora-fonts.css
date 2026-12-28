@@ -31,3 +31,10 @@ header#hdr.stuck::before{opacity:0}
 html body header#hdr{transition:transform .45s ease,opacity .45s ease,box-shadow .4s}
 html:not(.hdr-show) body header#hdr{transform:translateY(-110%);opacity:0;pointer-events:none}
 @media(max-width:1000px){html body .hero .hsr-nourish{padding-bottom:30px}}
+/* v150: header hexes. Big Reserve hexes lose their text and wordmark, show a white + sized in proportion to the hex
+   (plus about 29% of the hex width, matching the small + hexes). All + signs pure white. */
+.hexbtn-m .hexbtn-hex{background-image:url(hex-blank-lite.webp) !important}
+.hexbtn-m .hexbtn-hex-in>span{display:none !important}
+.hexbtn-m .hexbtn-hex-in{padding:0 !important;align-items:center !important;justify-content:center !important}
+.hexbtn-m .hexbtn-hex-in::before{content:"+";color:#fff;font:900 61cqw/1 Arial,'Helvetica Neue',Helvetica,sans-serif;text-shadow:0 1px 2px rgba(80,55,0,.35)}
+#burgerLeft::before,#burgerRight::before{color:#fff !important;text-shadow:0 1px 2px rgba(80,55,0,.35) !important}
