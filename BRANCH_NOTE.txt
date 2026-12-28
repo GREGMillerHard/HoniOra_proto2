@@ -173,3 +173,5 @@ v148 (2026-12-29): KA PAI! removed from hero, "Ka Pai means all good." removed f
 v149 (2026-12-29): pillar icons (NZ map, mitochondrion, heart) recoloured to the brand brown #B0821F to match headings and the H2O icon; glows, NZ marker and mitochondria sparks moved to brown/gold; site-1.css?v=149, icon pngs ?v=149.
 
 v150 (2026-12-29): header hexes, big Reserve hexes show a white + only (blank hex art, no text), + sized at about 29% of hex width like the small hexes; all + signs pure white.
+
+v151 (2026-12-29): phantom bar under the hidden header removed (hero rail top rule now transparent; hidden header also set visibility:hidden).
