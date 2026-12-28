@@ -2581,15 +2581,6 @@ s();['loadedmetadata','loadeddata','play','playing','ratechange'].forEach(functi
 })();
 </script>
 <script>
-/* v154: the fizz video holds on its blue first frame until the "...STACK" line fades in, then plays (failsafe 5 s) */
-(function(){var v=document.querySelector('.hero .hero-bg'),g=document.querySelector('.hfade-g');if(!v)return;
-v.addEventListener('playing',function(){document.documentElement.classList.add('fizz-on');},{once:true});
-var go=false;function play(){if(go)return;go=true;try{var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
-if(g){if(g.classList.contains('is-on'))play();else new MutationObserver(function(m,o){if(g.classList.contains('is-on')){o.disconnect();play();}}).observe(g,{attributes:true,attributeFilter:['class']});}else play();
-setTimeout(play,5000);
-})();
-</script>
-<script>
 /* v125: the fizz video plays its blue opening once, then loops the fizz section seamlessly
    (the clip's last 1.5 s are blended into the frames just before the loop point). */
 (function(){var v=document.querySelector('.hero .hero-bg');if(!v)return;
@@ -2767,7 +2758,7 @@ if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();
     /* v22: hold the video on its first (blue) frame until "HoniOra's morning solution" starts typing */
     var vid=document.querySelector('.hero .hero-bg'),held=!!vid;
     var hold=function(){if(!held)return;try{vid.pause();if(vid.currentTime>0.01)vid.currentTime=0;}catch(e){}};
-    var release=function(){if(!held)return;held=false;var hb=document.querySelector('.hero .hero-bg-hold');if(hb)hb.classList.add('off');if(!vid)return;vid.removeEventListener('play',hold);vid.removeEventListener('playing',hold);try{var pr=vid.play();if(pr&&pr.catch)pr.catch(function(){});}catch(e){}};
+    var release=function(){if(!held)return;held=false;d.classList.add('fizz-on');var hb=document.querySelector('.hero .hero-bg-hold');if(hb)hb.classList.add('off');if(!vid)return;vid.removeEventListener('play',hold);vid.removeEventListener('playing',hold);try{var pr=vid.play();if(pr&&pr.catch)pr.catch(function(){});}catch(e){}};
     window.__heroVideoRelease=release;
     if(vid){vid.addEventListener('play',hold);vid.addEventListener('playing',hold);hold();setTimeout(release,45000);}
     var els=Array.prototype.slice.call(document.querySelectorAll('#precedeLeadMobile,#precedeLead,#heroWordmark,.hero .hero-tag,.hero-solution-desktop,.hero-precede.rv .precede-solution-wrap,.hsr-lead,.hsr-body,.hsr-nourish,#aliveZoom'));
@@ -2808,7 +2799,7 @@ if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();
         var cs=q[b];
         if(i===0&&cs.solution)release();
         if(i>=cs.length){var g=cs.gap||GAP;b++;i=0;cur=null;setTimeout(step,g);return;}
-        cur=cs[i++];cur.classList.add('on','cur');if(cs.lead&&i>=cs.length)setTimeout(function(){d.classList.remove('wm-wait');release();},500); /* v130: HONIORA wordmark, top banner and fizz video all start together, 0.5 s after "Introducing" finishes */if(cs.relEnd&&i>=cs.length)release(); /* v326: background video starts the instant "Introducing" types its final letter (cs.lead); the earlier PROTOCOL/solution triggers now fall through as no-ops since release() is idempotent */
+        cur=cs[i++];cur.classList.add('on','cur');if(cs.lead&&i>=cs.length)setTimeout(function(){d.classList.remove('wm-wait');},500); /* v130: HONIORA wordmark, top banner and fizz video all start together, 0.5 s after "Introducing" finishes */if(cs.relEnd&&cur.parentNode&&cur.parentNode.textContent==='CREATINE'&&cur===cur.parentNode.lastChild)release(); /* v157: fizz video starts the moment CREATINE finishes typing */if(cs.relEnd&&i>=cs.length)release(); /* v326: background video starts the instant "Introducing" types its final letter (cs.lead); the earlier PROTOCOL/solution triggers now fall through as no-ops since release() is idempotent */
         setTimeout(step,CH);
       }
       step();
