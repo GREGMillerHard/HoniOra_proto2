@@ -167,3 +167,5 @@ v145 (2026-12-27): swap copy HONIORA unique natural wellness protocol / 17 full 
 v146 (2026-12-27): all titles (h1, h2, .serif and display items) switch from Michroma to Jost, with real Jost italics for the gold accent lines.
 
 v147 (2026-12-29): header band solid white at the top of the page, fades to the translucent gold sheen once scrolled past 40px.
+
+v148 (2026-12-29): KA PAI! removed from hero, "Ka Pai means all good." removed from te reo note; layout scripts now key off .hsr-nourish. Header hidden on load, shows while scrolling, hides after 1.6 s idle (kept up on hover, focus, open hex menu, pointer near top on desktop).
