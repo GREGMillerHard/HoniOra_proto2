@@ -325,7 +325,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 
 <!-- ================= HERO ================= -->
 <section class="hero bg-in" id="top">
-  <video class="hero-bg" autoplay muted playsinline preload="auto" poster="hero-wash-poster.jpg?v=153" aria-hidden="true" data-loop-start="0"><source media="(max-width:1000px)" src="hero-wash-lite.mp4?v=153" type="video/mp4"><source src="hero-wash.mp4?v=153" type="video/mp4"></video>
+  <video class="hero-bg" muted playsinline preload="auto" poster="hero-fizz-poster.jpg?v=154" aria-hidden="true" data-loop-start="7.0"><source media="(max-width:1000px)" src="hero-fizz-lite.mp4?v=154" type="video/mp4"><source src="hero-fizz.mp4?v=154" type="video/mp4"></video>
   <div class="hero-bg-hold" aria-hidden="true"></div>
   <noscript><style>.hero .hero-bg-hold{display:none}</style></noscript>
   <div class="hero-bg-scrim" aria-hidden="true"></div>
@@ -375,7 +375,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
         </span>
       </button>
       <!-- v40 phone copy of the swap line sits under the pack (desktop copy is #heroSwap) -->
-      <p class="hero-swap-m rv">HONI<i>ORA</i> unique natural wellness protocol<br>With great taste and 17 full dose natural actives.<br> Swap the mess of green powders for 1 Honi<i>Ora</i> Hexcell.<br> Add and enjoy the deliciously active boost to your morning ritual.</p>
+      <p class="hero-swap-m rv">HONI<i>ORA</i> unique natural wellness protocol<br>With great taste<br>and<br>17 full dose natural actives.<br>Swap the mess of green powders<br>for 1 Honi<i>Ora</i> Hexcell.<br>Add to your morning water<br>and enjoy the deliciously active<br>boost to your morning ritual.</p>
     </div>
     <div class="wrap hero-grid">
     <div>
@@ -2578,6 +2578,14 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 (function(){var v=document.querySelector('.hero .hero-bg');if(!v)return;var R=1; /* v125: fizz video is already slowed to 0.35x with smooth in-between frames, so it plays at normal rate */
 function s(){try{v.defaultPlaybackRate=R;v.playbackRate=R;}catch(e){}}
 s();['loadedmetadata','loadeddata','play','playing','ratechange'].forEach(function(e){v.addEventListener(e,function(){if(v.playbackRate!==R)s();});});
+})();
+</script>
+<script>
+/* v154: the fizz video holds on its blue first frame until the "...STACK" line fades in, then plays (failsafe 5 s) */
+(function(){var v=document.querySelector('.hero .hero-bg'),g=document.querySelector('.hfade-g');if(!v)return;
+var go=false;function play(){if(go)return;go=true;try{var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+if(g){if(g.classList.contains('is-on'))play();else new MutationObserver(function(m,o){if(g.classList.contains('is-on')){o.disconnect();play();}}).observe(g,{attributes:true,attributeFilter:['class']});}else play();
+setTimeout(play,5000);
 })();
 </script>
 <script>
