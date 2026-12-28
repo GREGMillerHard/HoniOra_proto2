@@ -169,3 +169,5 @@ v146 (2026-12-27): all titles (h1, h2, .serif and display items) switch from Mic
 v147 (2026-12-29): header band solid white at the top of the page, fades to the translucent gold sheen once scrolled past 40px.
 
 v148 (2026-12-29): KA PAI! removed from hero, "Ka Pai means all good." removed from te reo note; layout scripts now key off .hsr-nourish. Header hidden on load, shows while scrolling, hides after 1.6 s idle (kept up on hover, focus, open hex menu, pointer near top on desktop).
+
+v149 (2026-12-29): pillar icons (NZ map, mitochondrion, heart) recoloured to the brand brown #B0821F to match headings and the H2O icon; glows, NZ marker and mitochondria sparks moved to brown/gold; site-1.css?v=149, icon pngs ?v=149.

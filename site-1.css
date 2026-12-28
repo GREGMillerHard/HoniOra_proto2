@@ -580,9 +580,9 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 .pillar-icon.pi-origin.in>img{filter:url(#piNZ)}
 /* Bay of Plenty marker on the NZ map: larger asterisk that pulses orange, with a ripple ring */
 .pi-mark{position:absolute;left:75.6%;top:27.7%;width:0;height:0;pointer-events:none}
-.pi-mark b{position:absolute;left:0;top:0;transform:translate(-50%,-34%);font:700 17px/1 Arial,'Helvetica Neue',Helvetica,sans-serif;color:#ff7a00;text-shadow:0 0 6px rgba(255,140,0,.85),0 0 14px rgba(255,110,0,.55);transform-origin:50% 62%}
-.pi-mark i{position:absolute;left:0;top:0;width:15px;height:15px;margin:-7.5px 0 0 -7.5px;border:1.5px solid #ff8a00;border-radius:50%;opacity:0}
-@keyframes piMarkPulse{0%,100%{transform:translate(-50%,-34%) scale(1);color:#ff7a00;filter:brightness(1)}50%{transform:translate(-50%,-34%) scale(1.45);color:#ff9a1f;filter:brightness(1.25)}}
+.pi-mark b{position:absolute;left:0;top:0;transform:translate(-50%,-34%);font:700 17px/1 Arial,'Helvetica Neue',Helvetica,sans-serif;color:#B0821F;text-shadow:0 0 6px rgba(176,130,31,.75),0 0 14px rgba(176,130,31,.45);transform-origin:50% 62%}
+.pi-mark i{position:absolute;left:0;top:0;width:15px;height:15px;margin:-7.5px 0 0 -7.5px;border:1.5px solid #B0821F;border-radius:50%;opacity:0}
+@keyframes piMarkPulse{0%,100%{transform:translate(-50%,-34%) scale(1);color:#B0821F;filter:brightness(1)}50%{transform:translate(-50%,-34%) scale(1.45);color:#C99A3A;filter:brightness(1.25)}}
 @keyframes piMarkRing{0%{transform:scale(.3);opacity:.9}100%{transform:scale(2.6);opacity:0}}
 .pillar-icon.pi-origin.in .pi-mark b{animation:piMarkPulse 1.6s ease-in-out infinite}
 .pillar-icon.pi-origin.in .pi-mark i{animation:piMarkRing 1.6s ease-out infinite}

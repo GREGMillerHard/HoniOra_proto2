@@ -34,7 +34,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-<link rel="stylesheet" href="site-1.css">
+<link rel="stylesheet" href="site-1.css?v=149">
 <link rel="stylesheet" href="site-2.css">
 <style id="hexstage-css">
 /* ===== v211 HEX STAGE (desktop >=1001px) ===== */
@@ -497,28 +497,28 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     </div>
     <div class="hero-pillars">
       <div class="pillar" data-edge="l">
-        <span class="pillar-icon pillar-icon-origin pi-glow pi-origin" data-edge="l" style="--gl:63,164,106"><img src="pillar-icon-origin.png" alt=""><span class="pi-mark" aria-hidden="true"><i></i><b>*</b></span></span>
+        <span class="pillar-icon pillar-icon-origin pi-glow pi-origin" data-edge="l" style="--gl:176,130,31"><img src="pillar-icon-origin.png?v=149" alt=""><span class="pi-mark" aria-hidden="true"><i></i><b>*</b></span></span>
         <div class="pillar-body">
           <h3>Pure Origin:<br>Born in NZ</h3>
           <p>Authenticity begins with provenance:<br>We live at the source of our pure traceable botanicals.<br><br>Featuring <span class="kw">High-MGO New Zealand M&#257;nuka honey</span> &amp; polyphenol-rich <span class="kw">Golden Kiwifruit</span>. HONI<i>ORA</i> is a curated blend of NZ and Global potent beneficial botanicals.<br><br>All full dose and processed strictly to clean-label standards.</p>
         </div>
       </div>
       <div class="pillar" data-edge="r">
-        <span class="pillar-icon pi-glow pi-energy" data-edge="r" style="--gl:142,63,200"><img src="pillar-icon-energy.png" alt=""><canvas class="pi-sparks" width="656" height="960" aria-hidden="true"></canvas></span>
+        <span class="pillar-icon pi-glow pi-energy" data-edge="r" style="--gl:176,130,31"><img src="pillar-icon-energy.png?v=149" alt=""><canvas class="pi-sparks" width="656" height="960" aria-hidden="true"></canvas></span>
         <div class="pillar-body">
           <h3>Cellular Energy</h3>
           <p>HONI<i>ORA</i> delivers direct mitochondrial and metabolic support. A full clinical dose of premium <span class="kw">micronized creatine</span>, paired with <span class="kw">Kaneka Ubiquinol<sup class="rn">&reg;</sup></span> and magnesium malate. Together they support <span class="kw">ATP</span> production and steady energy all day.</p>
         </div>
       </div>
       <div class="pillar" data-edge="l">
-        <span class="pillar-icon pi-glow pi-vascular" data-edge="l" style="--gl:190,40,60"><img src="pillar-icon-vascular.png" alt=""></span>
+        <span class="pillar-icon pi-glow pi-vascular" data-edge="l" style="--gl:176,130,31"><img src="pillar-icon-vascular.png?v=149" alt=""></span>
         <div class="pillar-body">
           <h3>Vascular Support<br>+<br>Natural<br>Nitric Oxide</h3>
           <p>Optimization drives systemic nutrient delivery. Using multi-pathway bioactives including <span class="kw">eNOS activators</span>, <span class="kw">ACE-inhibiting tripeptides</span> and <span class="kw">mango and pomegranate polyphenols</span>, HONI<i>ORA</i> supports healthy blood flow, natural nitric oxide production and nutrient transport to your tissues.</p>
         </div>
       </div>
       <div class="pillar" data-edge="r">
-        <span class="pillar-icon pi-glow pi-hydration" data-edge="r" style="--gl:176,134,40"><img src="pillar-icon-hydration.png" alt=""><svg class="pi-ripple" viewBox="0 0 469 480" aria-hidden="true"><circle cx="132" cy="285" r="125"/><circle cx="132" cy="285" r="125"/><circle cx="132" cy="285" r="125"/></svg></span>
+        <span class="pillar-icon pi-glow pi-hydration" data-edge="r" style="--gl:176,134,40"><img src="pillar-icon-hydration.png?v=149" alt=""><svg class="pi-ripple" viewBox="0 0 469 480" aria-hidden="true"><circle cx="132" cy="285" r="125"/><circle cx="132" cy="285" r="125"/><circle cx="132" cy="285" r="125"/></svg></span>
         <div class="pillar-body">
           <h3>Efficient Hydration</h3>
           <p>Sodium, potassium and magnesium dissolved and buffered, through <span class="kw">stoichiometric effervescent mineral carbonates</span> paired with <span class="kw">bioavailable electrolytes</span>. Every dose dissolved to reduce gut reaction and increase absorption.</p>
@@ -2528,17 +2528,17 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       // trail
       for (var k=0;k<g.tr.length;k++){
         var f = (k+1)/g.tr.length, a = f*f*.7*fade, q = g.tr[k];
-        ctx.fillStyle = 'rgba(196,120,255,'+a.toFixed(3)+')';
+        ctx.fillStyle = 'rgba(214,170,70,'+a.toFixed(3)+')';
         ctx.beginPath(); ctx.arc(q[0], q[1], 3 + f*9, 0, 6.2832); ctx.fill();
       }
       // halo
       var gr = ctx.createRadialGradient(pos[0],pos[1],0,pos[0],pos[1],64);
-      gr.addColorStop(0,'rgba(185,95,255,'+(.95*fade).toFixed(3)+')');
-      gr.addColorStop(.3,'rgba(165,70,240,'+(.5*fade).toFixed(3)+')');
-      gr.addColorStop(1,'rgba(150,60,220,0)');
+      gr.addColorStop(0,'rgba(205,160,60,'+(.95*fade).toFixed(3)+')');
+      gr.addColorStop(.3,'rgba(176,130,31,'+(.5*fade).toFixed(3)+')');
+      gr.addColorStop(1,'rgba(150,110,25,0)');
       ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(pos[0],pos[1],64,0,6.2832); ctx.fill();
       // hot core
-      ctx.fillStyle = 'rgba(255,245,255,'+(.98*fade).toFixed(3)+')';
+      ctx.fillStyle = 'rgba(255,248,230,'+(.98*fade).toFixed(3)+')';
       ctx.beginPath(); ctx.arc(pos[0],pos[1],8.5,0,6.2832); ctx.fill();
       if (g.age > g.life) spawn(g, .2 + Math.random()*1.2);
     }
