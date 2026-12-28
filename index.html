@@ -172,7 +172,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 }
 </style>
 <link rel="stylesheet" href="nav-hex.css?v=128">
-<link rel="stylesheet" href="honiora-fonts.css?v=156">
+<link rel="stylesheet" href="honiora-fonts.css?v=158">
 <style id="va-css">#vitalign .livaux-box .lede,#vitalign .livaux-box .d,#vitalign .livaux-box .small{color:#18202e !important}#vitalign .livaux-box{background:rgba(255,255,255,.62) !important;backdrop-filter:blur(6px) saturate(1.1);-webkit-backdrop-filter:blur(6px) saturate(1.1)}#vitalign{position:relative;isolation:isolate;overflow:hidden;background:#050d22}#vitalign::before{content:"";position:absolute;inset:0;z-index:-1;background:url(vitalign-cells.webp) calc(50% - var(--va-shift,0px)) 38%/cover no-repeat;filter:saturate(1.05)}#vitalign::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,13,34,.15),rgba(5,13,34,.45))}@media(max-width:1000px){#vitalign::before{background-image:url(vitalign-cells-lite.webp)}}#vitalign .va-hero{display:block;margin:0 0 34px}#vitalign .va-hero img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 26px 60px -24px rgba(10,20,50,.55),0 6px 18px rgba(10,20,50,.2)}</style>
 </head>
 <body>
@@ -383,7 +383,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <div class="hero-precede rv"><table class="precede-table" role="presentation"><tbody><tr><td><span class="precede-rest"><span class="precede-lead-inline" id="precedeLeadInline"><span class="precede-lead" id="precedeLead">Introducing</span> <br></span><span class="precede-solution-wrap"> <span class="precede-solution">Honi<i>Ora</i>'s morning solution:</span> <br> <span class="precede-body precede-fit" id="precedeFit">One effervescent hexcell stack + A glass of water = Readiness in 60 seconds.</span></span></span></td></tr></tbody></table></div>
       <h1 class="serif rv hero-logo" id="heroWordmark"><img src="honiora-logo-rx-white.webp" alt="HONIORA" class="hero-rx" width="1446" height="489"></h1>
       <p class="hero-tag rv">M&#256;NUKA HONI &amp; CREATINE PROTOCOL</p>
-      <div class="hero-solution-right"><span class="hsr-lead">Honi<i>Ora</i>'s morning solution:</span><span class="hsr-body">One effervescent hexcell stack<br>+<br>A glass of water<br>=<br><span style="white-space:nowrap">Readiness in 60 seconds.</span></span><span class="hsr-nourish"><br>UPGRADE YOUR MORNING WELLNESS PROTOCOL<br></span></div>
+      <div class="hero-solution-right"><span class="hsr-lead">Honi<i>Ora</i>'s morning solution:</span><span class="hsr-body">One effervescent hexcell stack<br>+<br>A glass of water<br>=<br><span style="white-space:nowrap">Readiness in 60 seconds.</span></span><span class="hsr-nourish"><br>UPGRADE YOUR MORNING WELLNESS PROTOCOL<br></span><span class="hsr-reo"><span class="hsr-alive-in" id="aliveZoom">Honi<i>Ora</i> comes from te reo M&#257;ori.<br>Honi means honey,<br>Ora means life, health, and vitality.</span></span></div>
       </div>
       <ul class="keyact flat hero-actives">
         <li>MGO 850+ M&#257;nuka Honey crystals</li>
@@ -417,8 +417,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
          left and right points. Hover (or tap / Enter) flips the hex to its back.
          Lite (<=1000px) hides this block and keeps its own flow (tube shot now the hex front). -->
     <section class="hexstage" id="hexStage" aria-label="Inside every HoniOra hex">
-    <div class="hero-reo" id="heroReo" role="note" aria-label="HoniOra comes from te reo M&#257;ori. Honi means honey, Ora means life, health, and vitality."><span class="reo-t" aria-hidden="true">Honi<i>Ora</i> comes from te reo M&#257;ori.<br>Honi means honey,<br>Ora means life, health, and vitality.</span></div>
-      <div class="hx-row">
+          <div class="hx-row">
       <ul class="hx-list hx-left" aria-label="Actives, part one">
         <li><span class="hx-nm">MGO 850+ M&#257;nuka Honey crystals</span><span class="hx-fn" aria-hidden="true">Bioactive honey · prebiotic fibre</span></li>
         <li><span class="hx-nm">Cr.01&trade; Creatine Monohydrate</span><span class="hx-fn" aria-hidden="true">Strength · power · ATP</span></li>
@@ -2628,7 +2627,7 @@ if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();
 <script>
 /* phone: the video background runs down behind "ACTIVE LIKE YOU!" as well */
 (function(){
-  var hero=document.getElementById('top'),a=document.querySelector('.hero-solution-right .hsr-nourish');
+  var hero=document.getElementById('top'),a=document.querySelector('.hero-solution-right .hsr-reo');
   if(!hero||!a)return;
   function fit(){
     var h=a.getBoundingClientRect().bottom-hero.getBoundingClientRect().top+40;
@@ -2812,7 +2811,7 @@ if(v.requestVideoFrameCallback){var f=function(n,m){if(near(m.mediaTime))back();
 <script>
 /* (user request v131) fit screen-1 copy block to window height on desktop */
 (function(){
-  var box=document.querySelector('.hero .hero-copy-shift'),end=document.querySelector('.hero .hsr-nourish');
+  var box=document.querySelector('.hero .hero-copy-shift'),end=document.querySelector('.hero .hsr-reo');
   if(!box||!end)return;
   function fit(){
     box.style.zoom='';

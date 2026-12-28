@@ -183,3 +183,4 @@ v154: back to the fizz video, rebuilt from IMG_8001 at 0.4x (blue 1.2 s in, loop
 v155: desktop swap copy last line now 'Add to your morning water and enjoy the deliciously active boost to your morning ritual.'
 v156: gold tint over screen 1 is off on the blue opening frame and fades in over 2 s once the fizz video starts playing (html.fizz-on).
 v157: fizz video (and gold tint) now start the moment CREATINE finishes typing in 'MĀNUKA HONI & CREATINE PROTOCOL'. Removed the v154 STACK trigger and the 'Introducing' release. 45 s failsafe kept.
+v158: te reo lines ('HoniOra comes from te reo Māori...') moved from screen 2 to screen 1 under UPGRADE YOUR MORNING WELLNESS PROTOCOL. They type on last in the hero sequence, then zoom out and fade on exit scroll (the old Ka Pai effect, #aliveZoom). Screen 2 copy removed; hex fan no longer waits for it.
