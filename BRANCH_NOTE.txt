@@ -186,3 +186,4 @@ v157: fizz video (and gold tint) now start the moment CREATINE finishes typing i
 v158: te reo lines ('HoniOra comes from te reo Māori...') moved from screen 2 to screen 1 under UPGRADE YOUR MORNING WELLNESS PROTOCOL. They type on last in the hero sequence, then zoom out and fade on exit scroll (the old Ka Pai effect, #aliveZoom). Screen 2 copy removed; hex fan no longer waits for it.
 v159: vascular pillar icon is now a gold line drawing of the circulatory system (original, generated). Body layer + heart overlay; only the heart beats. Icon height matches the NZ map icon.
 v161: vascular pillar icon now full colour, red arteries on the left, blue veins on the right, red heart (still the only part that beats).
+v162: circulatory icon redrawn with a head (faint outline, facial and temporal vessels over the scalp) and open hands (palm arch, paired finger vessels, thumb), plus toe vessels. Heart beat pivot moved to 50.6% 28.5%.

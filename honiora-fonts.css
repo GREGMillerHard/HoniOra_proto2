@@ -61,5 +61,5 @@ html body .hero .hsr-reo .hsr-alive-in{transform-origin:50% 0%}
 html body .pillar-icon.pi-vascular{height:clamp(99px,10.4vw,161px)}
 html body .pillar-icon.pi-vascular>img.pi-heart{position:absolute;left:0;top:0;height:100%;width:auto}
 html body .pillar-icon.pi-vascular.in>img{animation:none}
-html body .pillar-icon.pi-vascular.in>img.pi-heart{transform-origin:51.1% 25.6%;animation:piBeat 1.8s ease-in-out 2.4s infinite}
+html body .pillar-icon.pi-vascular.in>img.pi-heart{transform-origin:50.6% 28.5%;animation:piBeat 1.8s ease-in-out 2.4s infinite}
 @media(prefers-reduced-motion:reduce){html body .pillar-icon.pi-vascular.in>img.pi-heart{animation:none}}
