@@ -712,7 +712,7 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 .manukapan{position:relative;width:100%;line-height:0}
 .manukapan picture{display:contents}
 .manukapan img{width:100%;height:auto;display:block}
-/* lite swaps in its own tighter, more square crop (MANUKA_PAN_lite.jpg, 1091x1067)
+/* lite swaps in its own tighter, more square crop (MANUKA_PAN_lite.webp, 1091x1067)
    below 1000px -- its real ratio differs from the desktop photo's 1600x1067, so
    without this the <img> width/height attributes (sized for the desktop photo)
    would reserve the wrong-shaped box for it and cause a layout jump on load. */
@@ -1306,9 +1306,9 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 /* full-bleed kiwifruit backdrop behind the whole Livaux section, shown at full
    colour (no wash) -- legibility instead comes from the .livaux-box the copy
    sits in. lite crop swaps in below 1000px. */
-#livaux{background-image:url("livaux_kiwi_bg.jpg");background-size:cover;background-position:center}
+#livaux{background-image:url("livaux_kiwi_bg.webp");background-size:cover;background-position:center}
 @media(max-width:1000px){
-  #livaux{background-image:url("livaux_kiwi_bg-lite.jpg")}
+  #livaux{background-image:url("livaux_kiwi_bg-lite.webp")}
 }
 /* (user request) Actazin section: full-bleed green kiwi backdrop, green partner to the Livaux gold section, same frosted-box treatment. */
 #actazin{background-image:url("actazin_bg.jpg");background-size:cover;background-position:center}
@@ -1321,7 +1321,7 @@ footer .brand{font-size:15px;letter-spacing:.42em}
   padding:clamp(32px,5vw,64px) clamp(26px,5vw,72px);max-width:920px;margin:0 auto}
 
 /* (user request) VasoDrive-AP section: same treatment as #pomma, milk splash full-bleed and centred behind the frosted gold-edged box. */
-#vasodrive{background-color:#fff;background-image:url("vasodrive_bg.jpg");background-repeat:no-repeat;background-size:contain;background-position:center}
+#vasodrive{background-color:#fff;background-image:url("vasodrive_bg.webp");background-repeat:no-repeat;background-size:contain;background-position:center}
 #vasodrive{min-height:min(calc(100vw / 1.16),1400px);display:flex;align-items:center}
 #vasodrive .wrap{width:100%}
 /* the splash is pale, so this box is lighter and unblurred than the others, otherwise it hides the image */
@@ -1333,11 +1333,11 @@ footer .brand{font-size:15px;letter-spacing:.42em}
   #vasodrive{background-image:url("vasodrive_bg-lite.jpg")}
 }
 /* (user request v65) VasoDrive bg: Gold Spotlight multiplied under the milk splash, panel tinted to match */
-#vasodrive{background-image:url("vasodrive_bg.jpg"),radial-gradient(ellipse 60% 70% at 50% 45%,#FFFBEF 0%,#F8EBC8 50%,#EED79C 100%);background-size:contain,cover;background-position:center,center;background-repeat:no-repeat,no-repeat;background-blend-mode:multiply}
+#vasodrive{background-image:url("vasodrive_bg.webp"),radial-gradient(ellipse 60% 70% at 50% 45%,#FFFBEF 0%,#F8EBC8 50%,#EED79C 100%);background-size:contain,cover;background-position:center,center;background-repeat:no-repeat,no-repeat;background-blend-mode:multiply}
 #vasodrive .livaux-box{background:rgba(255,251,239,.42)}
 @media(max-width:1000px){#vasodrive{background-image:url("vasodrive_bg-lite.jpg"),radial-gradient(ellipse 60% 70% at 50% 45%,#FFFBEF 0%,#F8EBC8 50%,#EED79C 100%)}}
 /* (user request) Careflow section: full-bleed mango backdrop, same treatment as #pomma. */
-#careflow{background-image:url("careflow_bg.jpg");background-size:cover;background-position:center}
+#careflow{background-image:url("careflow_bg.webp");background-size:cover;background-position:center}
 /* (user request) Zynamite section: full-bleed mango-leaf backdrop, cropped in. */
 #zynamite{background-image:url("zynamite_bg.jpg");background-size:cover;background-position:center}
 @media(max-width:1000px){#zynamite{background-image:url("zynamite_bg-lite.jpg")}}
@@ -1346,28 +1346,28 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 #oxystorm{background-image:url("oxystorm_bg.jpg");background-size:cover;background-position:center}
 @media(max-width:1000px){#oxystorm{background-image:url("oxystorm_bg-lite.jpg")}}
 /* (user request) LactoSpore section: full-bleed bacteria render, same treatment as #oxxynea */
-#lactospore{background-image:url("lactospore_bg.jpg");background-size:cover;background-position:center}
+#lactospore{background-image:url("lactospore_bg.webp");background-size:cover;background-position:center}
 @media(max-width:1000px){#lactospore{background-image:url("lactospore_bg-lite.jpg")}}
 @media(max-width:1000px){#oxxynea{background-image:url("oxxynea_bg-lite.jpg")}}
 @media(max-width:1000px){
-  #careflow{background-image:url("careflow_bg-lite.jpg")}
+  #careflow{background-image:url("careflow_bg-lite.webp")}
 }
 /* (user request) cGP-Pro section: full-bleed blackcurrant backdrop, same treatment as #livaux. */
-#cgp{background-image:url("cgp_bg.jpg");background-size:cover;background-position:center}
+#cgp{background-image:url("cgp_bg.webp");background-size:cover;background-position:center}
 @media(max-width:1000px){
-  #cgp{background-image:url("cgp_bg-lite.jpg")}
+  #cgp{background-image:url("cgp_bg-lite.webp")}
 }
 /* (user request) Feiolix section: full-bleed feijoa backdrop, same treatment as #livaux (frosted box carries the legibility). */
-#feiolix{background-image:url("feiolix_bg.jpg");background-size:cover;background-position:center}
+#feiolix{background-image:url("feiolix_bg.webp");background-size:cover;background-position:center}
 @media(max-width:1000px){
-  #feiolix{background-image:url("feiolix_bg-lite.jpg")}
+  #feiolix{background-image:url("feiolix_bg-lite.webp")}
 }
 /* full-bleed cracked-pomegranate backdrop behind the whole Pomma+ section,
    same treatment as #livaux above: full-colour background image, legibility
    from the .pomma-box the copy sits in. lite crop swaps in below 1000px. */
-#pomma{background-image:url("pomma_pomegranate_bg.jpg");background-size:cover;background-position:center}
+#pomma{background-image:url("pomma_pomegranate_bg.webp");background-size:cover;background-position:center}
 @media(max-width:1000px){
-  #pomma{background-image:url("pomma_pomegranate_bg-lite.jpg")}
+  #pomma{background-image:url("pomma_pomegranate_bg-lite.webp")}
 }
 .pomma-box{background:rgba(255,255,255,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   border-left:2px solid var(--gold);border-radius:4px;
@@ -1549,7 +1549,7 @@ footer .brand{font-size:15px;letter-spacing:.42em}
 .stats{--hw:calc(min(1500px,98vw)*.2535);display:flex;justify-content:center;align-items:center;gap:0;background:none;border:0;
   width:min(1500px,98vw);margin-left:calc((100% - min(1500px,98vw))/2)}
 .stat{position:relative;flex:0 0 var(--hw);width:var(--hw);height:calc(var(--hw)*.875);box-sizing:border-box;
-  background:url(pconv-hexbadge.png) center/100% 100% no-repeat;
+  background:url(pconv-hexbadge.webp) center/100% 100% no-repeat;
   display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
   padding:calc(var(--hw)*.14) calc(var(--hw)*.17) calc(var(--hw)*.15);margin-left:calc(var(--hw)*-.018)}
 .stat:first-child{margin-left:0}
@@ -1694,8 +1694,8 @@ footer .brand{font-size:15px;letter-spacing:.42em}
    photo, aligned to the real photo, once the hex sits over it */
 .fg{position:absolute;inset:calc(var(--gb) * -1);z-index:0;pointer-events:none;background-repeat:no-repeat;background-color:#c98a1a;
   filter:blur(8px) saturate(1.5) brightness(1.15);transition:opacity .55s ease}
-.fg-rest{background-image:url('honeycomb-bg.jpg');background-size:cover;background-position:center;opacity:1}
-.fg-photo{background-image:url('manuka-coast.jpg');opacity:0;filter:blur(8px) saturate(1.7) brightness(1.45);
+.fg-rest{background-image:url('honeycomb-bg.webp');background-size:cover;background-position:center;opacity:1}
+.fg-photo{background-image:url('manuka-coast.webp');opacity:0;filter:blur(8px) saturate(1.7) brightness(1.45);
   background-size:calc(var(--pw,1400px) / var(--s)) calc(var(--ph,750px) / var(--s));
   background-position:calc(var(--fw)/2 - var(--pw,1400px)/(2*var(--s)) + var(--gb)) calc(var(--fw)*.57735 - var(--ph,750px)/(2*var(--s)) + var(--gb))}
 .fhex.is-open .fg-rest{opacity:0}
@@ -2299,7 +2299,7 @@ footer{background:var(--paper);border-top:1px solid var(--line);padding:70px 0 4
 }
 #store .lede .gift-link{display:inline;cursor:pointer}
 /* ---------- The VIB (Very Important Bee) section ---------- */
-#vib{background:#FBF6E9 url('honeycomb-bg-lite.jpg') center/cover no-repeat;position:relative;isolation:isolate}
+#vib{background:#FBF6E9 url('honeycomb-bg-lite.webp') center/cover no-repeat;position:relative;isolation:isolate}
 #vib:before{content:"";position:absolute;inset:0;background:rgba(251,246,233,.88);z-index:-1}
 #vib .vib-head{text-align:center}
 #vib .vib-head h2,#vib .vib-head .lede{margin-left:auto;margin-right:auto}

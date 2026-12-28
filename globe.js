@@ -8,7 +8,7 @@
 
 /* R1 v41: "Where we're from" globe. The whole 03 box is deep space; the globe spins in once when
    it first comes on screen, settles on the NZ view, then slowly zooms in to a tight view of New
-   Zealand (high-detail NZ coastline). GLOBE2.png stays as the fallback. */
+   Zealand (high-detail NZ coastline). GLOBE2.webp stays as the fallback. */
 (function(){
   var trig = document.getElementById('mapTrigger');
   if (!trig || !window.d3 || !window.topojson || !d3.geoOrthographic) return;

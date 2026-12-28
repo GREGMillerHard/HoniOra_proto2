@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>/* v152: defer section background images until near view */if('IntersectionObserver' in window)document.documentElement.classList.add('bgl');</script>
 <script>/* v52: keep screen 2 (Hexcell, te reo line, ingredient lines) hidden until the page layout has settled, so nothing flashes onto screen 1 while loading */
 (function(){var d=document.documentElement;d.classList.add('hl-settle');var done=false;function off(){if(done)return;done=true;d.classList.remove('hl-settle');}
 setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.fonts&&document.fonts.ready)?document.fonts.ready:Promise.resolve();f.then(function(){requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(off,250);});});});});})();</script>
@@ -170,7 +171,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 }
 </style>
 <link rel="stylesheet" href="nav-hex.css?v=128">
-<link rel="stylesheet" href="honiora-fonts.css?v=151">
+<link rel="stylesheet" href="honiora-fonts.css?v=152b">
 <style id="va-css">#vitalign .livaux-box .lede,#vitalign .livaux-box .d,#vitalign .livaux-box .small{color:#18202e !important}#vitalign .livaux-box{background:rgba(255,255,255,.62) !important;backdrop-filter:blur(6px) saturate(1.1);-webkit-backdrop-filter:blur(6px) saturate(1.1)}#vitalign{position:relative;isolation:isolate;overflow:hidden;background:#050d22}#vitalign::before{content:"";position:absolute;inset:0;z-index:-1;background:url(vitalign-cells.webp) calc(50% - var(--va-shift,0px)) 38%/cover no-repeat;filter:saturate(1.05)}#vitalign::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,13,34,.15),rgba(5,13,34,.45))}@media(max-width:1000px){#vitalign::before{background-image:url(vitalign-cells-lite.webp)}}#vitalign .va-hero{display:block;margin:0 0 34px}#vitalign .va-hero img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 26px 60px -24px rgba(10,20,50,.55),0 6px 18px rgba(10,20,50,.2)}</style>
 </head>
 <body>
@@ -208,7 +209,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     <a href="#problem" class="hexnav-item">CR.01<br>CREATINE
       <span class="hexdrop"><span class="hexdrop-card"><b>Cr.01 Creatine</b>Jenerise Cr.01&trade; Creatine Monohydrate, sourced from creatine pioneer Steve Jennings. Content assay 99.9%, SGS verified.</span></span>
     </a>
-    <a href="#top" class="hexnav-logo"><img src="honiora-logo-rx.png" alt="HONIORA" class="brand-logo" width="1446" height="489"></a>
+    <a href="#top" class="hexnav-logo"><img src="honiora-logo-rx.webp" alt="HONIORA" class="brand-logo" width="1446" height="489"></a>
     <a href="#honeytop" class="hexnav-item">M&#257;NUKA<br>HONI
       <span class="hexdrop"><span class="hexdrop-card"><b>M&#257;nuka Honi</b>1,500 mg of MGO 850+ / UMF 20+ M&#257;nuka honey solids in every dose, as 2,143 mg of crystals on a Fiberest<sup class="rn">&reg;</sup> HF fibre base.</span></span>
     </a>
@@ -259,7 +260,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       </a>
       <span class="hexdrop"><span class="hexdrop-card"><b class="hxp-t"><span class="hxp-sr">HONI<i>ORA</i> </span>XXXV</b><span class="hxp-b hxp-cta">SUBSCRIBE</span></span></span>
     </div>
-    <a href="#top" class="brand brand-mobile"><img src="honiora-logo-rx.png" alt="HONIORA" class="brand-logo" width="1446" height="489"></a>
+    <a href="#top" class="brand brand-mobile"><img src="honiora-logo-rx.webp" alt="HONIORA" class="brand-logo" width="1446" height="489"></a>
     <div class="hexbtn-m nav-hex-mobile-right">
       <a href="#singlepack" class="hexbtn-m-link" aria-label="Reserve a 7 Day Pack">
         <span class="hexbtn-hex" aria-hidden="true"><span class="hexbtn-hex-in"><span>RESERVE</span><span>7 DAY PACK</span></span></span>
@@ -288,8 +289,8 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 <div class="lightbox" id="mapLightbox" role="dialog" aria-modal="true" aria-label="Expanded map">
   <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close expanded map">&times;</button>
   <picture>
-    <source media="(max-width:1000px)" srcset="GLOBE2-nz.png">
-    <img width="1060" height="1060" src="GLOBE2.png" alt="Map of New Zealand's North Island and the South Pacific, with the Bay of Plenty, East Cape, Waikato and Hobbiton marked" class="lightbox-img">
+    <source media="(max-width:1000px)" srcset="GLOBE2-nz.webp">
+    <img width="1060" height="1060" src="GLOBE2.webp" alt="Map of New Zealand's North Island and the South Pacific, with the Bay of Plenty, East Cape, Waikato and Hobbiton marked" class="lightbox-img" loading="lazy" decoding="async">
   </picture>
 </div>
 
@@ -299,7 +300,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     <div class="gift-cap"><b>Founders Subscription</b><span>Enjoy your free limited edition<br>HONI<i>ORA</i> Founders Stainless Steel<br>500ML Bottle PLUS 1 FREE 7 DAY PACK</span></div>
     <picture>
       <source media="(max-width:1000px)" srcset="founders-gift-pack-sp-lite.jpg">
-      <img width="1280" height="956" src="founders-gift-pack-sp.jpg" alt="HONIORA Founders gift pack: an open gold presentation box with a bee emblem and 'HoniOra - A Pure Gift' on the lid, holding a gold HoniOra bottle and a gold box of HoniOra Hexcells" class="gift-lightbox-img">
+      <img width="1280" height="956" src="founders-gift-pack-sp.webp" alt="HONIORA Founders gift pack: an open gold presentation box with a bee emblem and 'HoniOra - A Pure Gift' on the lid, holding a gold HoniOra bottle and a gold box of HoniOra Hexcells" class="gift-lightbox-img" loading="lazy" decoding="async">
     </picture>
   </div>
 </div>
@@ -322,7 +323,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 </div>
 
 <!-- ================= HERO ================= -->
-<section class="hero" id="top">
+<section class="hero bg-in" id="top">
   <video class="hero-bg" autoplay muted playsinline preload="auto" poster="hero-fizz-poster.jpg" aria-hidden="true" data-loop-start="20"><source media="(max-width:1000px)" src="hero-fizz-lite.mp4?v=138" type="video/mp4"><source src="hero-fizz.mp4?v=138" type="video/mp4"></video>
   <div class="hero-bg-hold" aria-hidden="true"></div>
   <noscript><style>.hero .hero-bg-hold{display:none}</style></noscript>
@@ -368,8 +369,8 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <div class="hero-precede hero-solution-desktop"><span class="precede-solution" id="precedeSolutionDesktop">Honi<i>Ora</i>'s morning solution:</span><br><span class="precede-body precede-fit" id="precedeFitDesktop">One effervescent hexcell stack + A glass of water = Readiness in 60 seconds.</span></div>
       <button class="hero-tube-shot hex-m hx-m" id="hxMobile" type="button" aria-pressed="false" aria-label="HoniOra gold hex sachet, showing the front. Tap to flip and see the back.">
         <span class="hx-m-card">
-          <img class="hx-m-face hx-m-front" src="hex-front.webp?v=231" alt="HoniOra gold hex sachet front, one 20 g serving" width="1000" height="918">
-          <img class="hx-m-face hx-m-back" src="hex-back.webp?v=276" alt="HoniOra hex sachet back, ingredients panel" width="1000" height="918">
+          <img class="hx-m-face hx-m-front" src="hex-front.webp?v=231" alt="HoniOra gold hex sachet front, one 20 g serving" width="1000" height="918" loading="lazy" decoding="async">
+          <img class="hx-m-face hx-m-back" src="hex-back.webp?v=276" alt="HoniOra hex sachet back, ingredients panel" width="1000" height="918" loading="lazy" decoding="async">
         </span>
       </button>
       <!-- v40 phone copy of the swap line sits under the pack (desktop copy is #heroSwap) -->
@@ -379,7 +380,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     <div>
       <div class="hero-copy-shift">
       <div class="hero-precede rv"><table class="precede-table" role="presentation"><tbody><tr><td><span class="precede-rest"><span class="precede-lead-inline" id="precedeLeadInline"><span class="precede-lead" id="precedeLead">Introducing</span> <br></span><span class="precede-solution-wrap"> <span class="precede-solution">Honi<i>Ora</i>'s morning solution:</span> <br> <span class="precede-body precede-fit" id="precedeFit">One effervescent hexcell stack + A glass of water = Readiness in 60 seconds.</span></span></span></td></tr></tbody></table></div>
-      <h1 class="serif rv hero-logo" id="heroWordmark"><img src="honiora-logo-rx-white.png" alt="HONIORA" class="hero-rx" width="1446" height="489"></h1>
+      <h1 class="serif rv hero-logo" id="heroWordmark"><img src="honiora-logo-rx-white.webp" alt="HONIORA" class="hero-rx" width="1446" height="489"></h1>
       <p class="hero-tag rv">M&#256;NUKA HONI &amp; CREATINE PROTOCOL</p>
       <div class="hero-solution-right"><span class="hsr-lead">Honi<i>Ora</i>'s morning solution:</span><span class="hsr-body">One effervescent hexcell stack<br>+<br>A glass of water<br>=<br><span style="white-space:nowrap">Readiness in 60 seconds.</span></span><span class="hsr-nourish"><br>UPGRADE YOUR MORNING WELLNESS PROTOCOL<br></span></div>
       </div>
@@ -430,8 +431,8 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       </ul>
       <button class="hx-hex" type="button" id="hxHex" aria-pressed="false" aria-label="HoniOra hex sachet, showing the front. Flip to see the back.">
         <span class="hx-card">
-          <img class="hx-face hx-front" src="hex-front.webp?v=231" alt="" width="1000" height="918">
-          <img class="hx-face hx-back" src="hex-back.webp?v=276" alt="" width="1000" height="918">
+          <img class="hx-face hx-front" src="hex-front.webp?v=231" alt="" width="1000" height="918" loading="lazy" decoding="async">
+          <img class="hx-face hx-back" src="hex-back.webp?v=276" alt="" width="1000" height="918" loading="lazy" decoding="async">
         </span>
       </button>
       <ul class="hx-list hx-right" aria-label="Actives, part two">
@@ -455,26 +456,26 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     <div class="iband">
       <div class="iband-vp">
         <div class="iband-track" id="ibandTrack">
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="manuka_crystal-lite.webp"><img width="820" height="820" src="manuka_crystal.webp" alt="MGO 850+ Manuka honey crystals"></picture><figcaption class="icap"><b>MGO 850+ M&#257;nuka / Fiberest<sup class="rn">&reg;</sup> HF Crystals</b><s>2,143 mg NZ</s><u class="ifn">Daily Digestive + Immune Support</u><i>The M&#257;nuka honey clears and the gluten free fibre rebuilds: clinical grade Methylglyoxal MGO 850+ M&#257;nuka selectively clears gut pathogens &amp; Fiberest<sup class="rn">&reg;</sup> HF fibre matrix substrate feeds your beneficial gut barrier microbes, whose fermentation of that fibre also supports your own natural GLP-1.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="creatine_HCL-lite.webp"><img width="820" height="820" src="creatine_HCL.webp" alt="Cr.01&trade; creatine crystals"></picture><figcaption class="icap"><b>Cr.01&trade; Creatine Monohydrate</b><s>5,000 mg</s><u class="ifn">ENERGY &amp; STRENGTH</u><i>Creatine rapidly regenerates ATP through the phosphocreatine system, your cells' basic energy currency, supporting muscle strength and healthy aging. Sourced as Jenerise Cr.01&trade;, SGS verified lot by lot, content assay 99.9%.</i></figcaption></figure></div>
-          <div class="ishot ishot-livaux"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="livaux_gold_kiwi-lite.webp"><img width="820" height="820" src="livaux_gold_kiwi.webp" alt="Livaux gold kiwifruit"></picture><figcaption class="icap"><b>Livaux<sup class="rn">&reg;</sup> Gold Kiwifruit</b><s>935 mg NZ</s><u class="ifn">GUT HEALTH</u><i>At 600 mg a day, doubled <em>F. prausnitzii</em> in 70% of trial participants within 28 days, lifting butyrate for the colonic lining. A pectin matrix carrying 41 phenolics, fermented slowly along the full colon instead of spiking gas at the top. Its soluble pectins add full-bodied tropical fruit texture through the mid palate, boosted by a natural golden kiwi flavour.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="cGP-Pro_blackcurrant-lite.webp"><img width="820" height="820" src="cGP-Pro_blackcurrant.webp" alt="cGP-Pro New Zealand blackcurrant"></picture><figcaption class="icap"><b>cGP-Pro<sup class="rn">&reg;</sup> Blackcurrant</b><s>100 mg NZ</s><u class="ifn">BRAIN FLOW</u><i>cGP (cyclic glycine-proline) is a small peptide your body makes naturally. It frees IGF-1, a hormone for brain growth, repair and blood vessel upkeep that declines with age, from the carrier protein that binds it. cGP-Pro is NZ blackcurrant combined with bovine collagen, the world&rsquo;s first natural ingredient that delivers a daily dose of cGP. In people with Parkinson disease, a higher blood cGP to IGF-1 ratio was linked to better cognitive status.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="vasodrive_ap-lite.webp"><img width="820" height="820" src="vasodrive_ap.webp" alt="VasoDrive-AP milk-derived tripeptide"></picture><figcaption class="icap"><b>VasoDrive-AP<sup class="rn">&reg;</sup></b><s>508 mg NZ</s><u class="ifn">ARTERIAL ELASTICITY</u><i>A milk-derived tripeptide that blocks ACE, supporting arterial elasticity. Backed by 30 or more published studies, including over a dozen double-blind, placebo-controlled human trials.</i></figcaption></figure></div>
-          <div class="ishot ishot-feijoa"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="feijoa-lite.webp"><img width="820" height="820" src="feijoa.webp" alt="Feiolix feijoa"></picture><figcaption class="icap"><b>Feiolix<sup class="rn">&reg;</sup> Feijoa</b><s>1,150 mg NZ</s><u class="ifn">GLP-1 SUPPORT</u><i>Feijoa (Pineapple Guava) is a delicious fruit with cult status in New Zealand. Its abscisic acid acts on the L-cells in your gut, shown in lab and animal models to raise GLP-1. Its fibre ferments into propionate, which prompts the same release by a second route, again in lab models. Both aim at your own GLP-1, not a synthetic analogue. In a 2026 human trial at this dose, Feiolix lowered systolic blood pressure but did not change blood sugar. Two routes, <a href="#glp1" style="color:inherit;text-decoration:underline">see how</a>.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="affron_saffron-lite.webp"><img width="820" height="820" src="affron_saffron.webp" alt="Saffron crocus flowers with red stigmas"></picture><figcaption class="icap"><b>Affron<sup class="rn">&reg;</sup> Saffron</b><s>30 mg</s><u class="ifn">MOOD &amp; CALM</u><i>Affron<sup class="rn">&reg;</sup> Saffron supports a positive mood, helps relieve occasional stress, promotes relaxation, and enhances sleep quality. A saffron extract made in Spain by Pharmactive and standardised to 3.5% Lepticrosalides. In placebo-controlled trials, 28 mg a day helped adults keep a positive mood and ease occasional stress. <a href="#affron" style="color:inherit;text-decoration:underline">See the trials</a>.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="lactospore-lite.webp"><img width="820" height="820" src="lactospore.webp" alt="LactoSpore Bacillus coagulans probiotic, colourised micrograph"></picture><figcaption class="icap"><b>LactoSpore<sup class="rn">&reg;</sup> Bacillus coagulans</b><s>2 billion CFU</s><u class="ifn">GUT MICROBIOME</u><i>A spore-forming probiotic (strain MTCC 5856) built to come through the Hexcell&#39;s effervescent dissolution, so live spores reach the gut. Dosed alongside the Livaux and M&#257;nuka prebiotic fibres.</i></figcaption></figure></div>
-<div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="eriomin_lemon-lite.webp"><img width="820" height="820" src="eriomin_lemon.webp" alt="Eriomin lemon flavonoid extract"></picture><figcaption class="icap"><b>Eriomin<sup class="rn">&reg;</sup> Lemon Flavonoid</b><s>200 mg</s><u class="ifn">GLP-1 SUPPORT</u><i>Eriocitrin is the main flavonoid in lemon. Eriomin<sup class="rn">&reg;</sup> standardises it, so every Hexcell carries the clinical 200 mg. In a randomised trial this dose raised GLP-1 and supported healthy blood sugar and inflammation markers. A second trial linked it to a healthier gut microbiota. It works by its own pathway to your own GLP-1, beside Feiolix<sup class="rn">&reg;</sup>, <a href="#glp1" style="color:inherit;text-decoration:underline">see how</a>.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="careflow_mango-lite.webp"><img width="820" height="820" src="careflow_mango.webp" alt="Careflow organic mango fruit powder"></picture><figcaption class="icap"><b>Careflow<sup class="rn">&reg;</sup> Mango Fruit</b><s>400 mg</s><u class="ifn">MICROCIRCULATION</u><i>Organic powder of whole Totapuri mango from India. In lab tests it switched on eNOS, the enzyme that makes nitric oxide, and SIRT1. At 100 mg a day, blood flow in the smallest vessels rose within hours and again after four weeks of daily use. <a href="#careflow" style="color:inherit;text-decoration:underline">See the trials</a>.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="s7_leaf-lite.webp"><img width="820" height="820" src="s7_leaf.webp" alt="vitAlign S7 plant blend"></picture><figcaption class="icap"><b>vitAlign<sup class="rn">&reg;</sup> S7 Plant Blend</b><s>50 mg</s><u class="ifn">NITRIC OXIDE SUPPORT</u><i>FutureCeuticals&rsquo; S7: green coffee bean, green tea, turmeric, tart cherry, blueberry, broccoli and kale. It supplies no nitrate. It acts on your cells&rsquo; own signalling to raise the nitric oxide you already make. In a 90-day trial, 50 mg a day raised circulating nitric oxide about 53% against placebo.</i></figcaption></figure></div>
-          <div class="ishot ishot-pomma"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="pomma_pomegranate-lite.webp"><img width="820" height="820" src="pomma_pomegranate.webp" alt="Pomma+ whole-fruit pomegranate extract"></picture><figcaption class="icap"><b>Pomma+<sup class="rn">&reg;</sup> Whole-Fruit Pomegranate</b><s>500 mg</s><u class="ifn">ANTIOXIDANT SUPPORT</u><i>An upcycled, whole-fruit extract carrying pomegranate's punicalagins and ellagitannins, the polyphenols behind its antioxidant reputation. Your gut bacteria can convert ellagitannins into urolithins including Urolithin A. How much you make varies from person to person. <a href="#pomma" style="color:inherit;text-decoration:underline">See how</a>.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="Kaneka Ubiquinol"></picture><figcaption class="icap"><b>Kaneka Ubiquinol<sup class="rn">&reg;</sup></b><s>200 mg</s><u class="ifn">MITOCHONDRIAL SUPPORT</u><i>The active antioxidant form of coenzyme Q10, the same molecule your body makes. It carries electrons in the mitochondrial membrane where cells make ATP, with no conversion step. About 3x better absorbed than standard CoQ10. Delivered as Kaneka Q30&trade;, an air-stable powder made for Hexcells. <a href="#mitoq" style="color:inherit;text-decoration:underline">See the studies</a>.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="Taurine powder"></picture><figcaption class="icap"><b>Taurine</b><s>2,000 mg</s><u class="ifn">BLOOD PRESSURE &amp; HYDRATION</u><i>A conditionally essential amino acid, concentrated in heart, muscle, brain and eyes, where it helps hold fluid balance. A 2024 meta-analysis of 25 trials found taurine lowered systolic blood pressure by about 4 mmHg (Tzang 2024).</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="Magnesium malate powder"></picture><figcaption class="icap"><b>Magnesium Malate</b><s>1,302.9 mg</s><u class="ifn">ENERGY &amp; MUSCLE</u><i>Albion / Balchem magnesium malate. Magnesium is a cofactor in hundreds of enzyme reactions, including ATP production, and malate is itself an intermediate of the energy cycle inside mitochondria. Elemental magnesium per serving is being confirmed against the supplier certificate of analysis.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="TRAACS zinc bisglycinate powder"></picture><figcaption class="icap"><b>TRAACS<sup class="rn">&reg;</sup> zinc bisglycinate</b><s>105 mg &middot; 21 mg zinc</s><u class="ifn">IMMUNE &amp; ENZYME COFACTOR</u><i>Albion&rsquo;s TRAACS<sup class="rn">&reg;</sup> zinc bisglycinate, a fully reacted amino acid chelate. 105 mg supplies 21 mg of elemental zinc, a cofactor for enzymes across immunity, protein synthesis and antioxidant defence.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="AlphaWave L-Theanine powder"></picture><figcaption class="icap"><b>AlphaWave<sup class="rn">&reg;</sup> L-Theanine</b><s>200 mg</s><u class="ifn">CALM FOCUS</u><i>An amino acid first found in tea leaves, made by Ethical Naturals in California. It supports alpha-wave brain activity and GABA, so focus reads as calm rather than wired. 200 mg is a dose widely used in human studies of stress and attention. <a href="https://ethicalnaturals.com/products-manufacturing-services/alphawave-l-theanine/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">See the studies</a>.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="yuzu-lite.webp"><img width="820" height="820" src="yuzu.webp" alt="Yuzu"></picture><figcaption class="icap"><b>Natural Japanese Yuzu Flavor</b><s>Flavour system &middot; 17 mg</s><u class="ifn">CITRUS AROMA</u><i>An Asian citrus grown in Japan and prized for its rind. Sharper than lemon, floral like mandarin, and it holds that delicious top note through acid and cold.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="passionfruit-lite.webp"><img width="820" height="820" src="passionfruit.webp" alt="Passionfruit"></picture><figcaption class="icap"><b>Natural Passionfruit Flavor</b><s>Flavour system &middot; 44 mg</s><u class="ifn">TROPICAL AROMA</u><i>A South American vine fruit, now grown across New Zealand and the subtropics. Musky, almost fermented sweetness with a tart edge that fills in underneath the yuzu and rounds the finish.</i></figcaption></figure></div>
-          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="thaumatin-lite.webp"><img width="820" height="786" src="thaumatin.webp" alt="Katemfe fruit, source of Pure Talin thaumatin"></picture><figcaption class="icap"><b>Thaumatin<sup class="rn">&reg;</sup> Pure Talin</b><s>33 mg</s><u class="ifn">NATURAL SWEETNESS</u><i>It is protein, not a sugar, harvested from the African katemfe fruit, 2,000 to 3,000 times sweeter than sugar (hence the tiny amount).</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="manuka_crystal-lite.webp"><img width="820" height="820" src="manuka_crystal.webp" alt="MGO 850+ Manuka honey crystals" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>MGO 850+ M&#257;nuka / Fiberest<sup class="rn">&reg;</sup> HF Crystals</b><s>2,143 mg NZ</s><u class="ifn">Daily Digestive + Immune Support</u><i>The M&#257;nuka honey clears and the gluten free fibre rebuilds: clinical grade Methylglyoxal MGO 850+ M&#257;nuka selectively clears gut pathogens &amp; Fiberest<sup class="rn">&reg;</sup> HF fibre matrix substrate feeds your beneficial gut barrier microbes, whose fermentation of that fibre also supports your own natural GLP-1.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="creatine_HCL-lite.webp"><img width="820" height="820" src="creatine_HCL.webp" alt="Cr.01&trade; creatine crystals" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Cr.01&trade; Creatine Monohydrate</b><s>5,000 mg</s><u class="ifn">ENERGY &amp; STRENGTH</u><i>Creatine rapidly regenerates ATP through the phosphocreatine system, your cells' basic energy currency, supporting muscle strength and healthy aging. Sourced as Jenerise Cr.01&trade;, SGS verified lot by lot, content assay 99.9%.</i></figcaption></figure></div>
+          <div class="ishot ishot-livaux"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="livaux_gold_kiwi-lite.webp"><img width="820" height="820" src="livaux_gold_kiwi.webp" alt="Livaux gold kiwifruit" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Livaux<sup class="rn">&reg;</sup> Gold Kiwifruit</b><s>935 mg NZ</s><u class="ifn">GUT HEALTH</u><i>At 600 mg a day, doubled <em>F. prausnitzii</em> in 70% of trial participants within 28 days, lifting butyrate for the colonic lining. A pectin matrix carrying 41 phenolics, fermented slowly along the full colon instead of spiking gas at the top. Its soluble pectins add full-bodied tropical fruit texture through the mid palate, boosted by a natural golden kiwi flavour.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="cGP-Pro_blackcurrant-lite.webp"><img width="820" height="820" src="cGP-Pro_blackcurrant.webp" alt="cGP-Pro New Zealand blackcurrant" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>cGP-Pro<sup class="rn">&reg;</sup> Blackcurrant</b><s>100 mg NZ</s><u class="ifn">BRAIN FLOW</u><i>cGP (cyclic glycine-proline) is a small peptide your body makes naturally. It frees IGF-1, a hormone for brain growth, repair and blood vessel upkeep that declines with age, from the carrier protein that binds it. cGP-Pro is NZ blackcurrant combined with bovine collagen, the world&rsquo;s first natural ingredient that delivers a daily dose of cGP. In people with Parkinson disease, a higher blood cGP to IGF-1 ratio was linked to better cognitive status.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="vasodrive_ap-lite.webp"><img width="820" height="820" src="vasodrive_ap.webp" alt="VasoDrive-AP milk-derived tripeptide" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>VasoDrive-AP<sup class="rn">&reg;</sup></b><s>508 mg NZ</s><u class="ifn">ARTERIAL ELASTICITY</u><i>A milk-derived tripeptide that blocks ACE, supporting arterial elasticity. Backed by 30 or more published studies, including over a dozen double-blind, placebo-controlled human trials.</i></figcaption></figure></div>
+          <div class="ishot ishot-feijoa"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="feijoa-lite.webp"><img width="820" height="820" src="feijoa.webp" alt="Feiolix feijoa" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Feiolix<sup class="rn">&reg;</sup> Feijoa</b><s>1,150 mg NZ</s><u class="ifn">GLP-1 SUPPORT</u><i>Feijoa (Pineapple Guava) is a delicious fruit with cult status in New Zealand. Its abscisic acid acts on the L-cells in your gut, shown in lab and animal models to raise GLP-1. Its fibre ferments into propionate, which prompts the same release by a second route, again in lab models. Both aim at your own GLP-1, not a synthetic analogue. In a 2026 human trial at this dose, Feiolix lowered systolic blood pressure but did not change blood sugar. Two routes, <a href="#glp1" style="color:inherit;text-decoration:underline">see how</a>.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="affron_saffron-lite.webp"><img width="820" height="820" src="affron_saffron.webp" alt="Saffron crocus flowers with red stigmas" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Affron<sup class="rn">&reg;</sup> Saffron</b><s>30 mg</s><u class="ifn">MOOD &amp; CALM</u><i>Affron<sup class="rn">&reg;</sup> Saffron supports a positive mood, helps relieve occasional stress, promotes relaxation, and enhances sleep quality. A saffron extract made in Spain by Pharmactive and standardised to 3.5% Lepticrosalides. In placebo-controlled trials, 28 mg a day helped adults keep a positive mood and ease occasional stress. <a href="#affron" style="color:inherit;text-decoration:underline">See the trials</a>.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="lactospore-lite.webp"><img width="820" height="820" src="lactospore.webp" alt="LactoSpore Bacillus coagulans probiotic, colourised micrograph" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>LactoSpore<sup class="rn">&reg;</sup> Bacillus coagulans</b><s>2 billion CFU</s><u class="ifn">GUT MICROBIOME</u><i>A spore-forming probiotic (strain MTCC 5856) built to come through the Hexcell&#39;s effervescent dissolution, so live spores reach the gut. Dosed alongside the Livaux and M&#257;nuka prebiotic fibres.</i></figcaption></figure></div>
+<div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="eriomin_lemon-lite.webp"><img width="820" height="820" src="eriomin_lemon.webp" alt="Eriomin lemon flavonoid extract" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Eriomin<sup class="rn">&reg;</sup> Lemon Flavonoid</b><s>200 mg</s><u class="ifn">GLP-1 SUPPORT</u><i>Eriocitrin is the main flavonoid in lemon. Eriomin<sup class="rn">&reg;</sup> standardises it, so every Hexcell carries the clinical 200 mg. In a randomised trial this dose raised GLP-1 and supported healthy blood sugar and inflammation markers. A second trial linked it to a healthier gut microbiota. It works by its own pathway to your own GLP-1, beside Feiolix<sup class="rn">&reg;</sup>, <a href="#glp1" style="color:inherit;text-decoration:underline">see how</a>.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="careflow_mango-lite.webp"><img width="820" height="820" src="careflow_mango.webp" alt="Careflow organic mango fruit powder" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Careflow<sup class="rn">&reg;</sup> Mango Fruit</b><s>400 mg</s><u class="ifn">MICROCIRCULATION</u><i>Organic powder of whole Totapuri mango from India. In lab tests it switched on eNOS, the enzyme that makes nitric oxide, and SIRT1. At 100 mg a day, blood flow in the smallest vessels rose within hours and again after four weeks of daily use. <a href="#careflow" style="color:inherit;text-decoration:underline">See the trials</a>.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="s7_leaf-lite.webp"><img width="820" height="820" src="s7_leaf.webp" alt="vitAlign S7 plant blend" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>vitAlign<sup class="rn">&reg;</sup> S7 Plant Blend</b><s>50 mg</s><u class="ifn">NITRIC OXIDE SUPPORT</u><i>FutureCeuticals&rsquo; S7: green coffee bean, green tea, turmeric, tart cherry, blueberry, broccoli and kale. It supplies no nitrate. It acts on your cells&rsquo; own signalling to raise the nitric oxide you already make. In a 90-day trial, 50 mg a day raised circulating nitric oxide about 53% against placebo.</i></figcaption></figure></div>
+          <div class="ishot ishot-pomma"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="pomma_pomegranate-lite.webp"><img width="820" height="820" src="pomma_pomegranate.webp" alt="Pomma+ whole-fruit pomegranate extract" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Pomma+<sup class="rn">&reg;</sup> Whole-Fruit Pomegranate</b><s>500 mg</s><u class="ifn">ANTIOXIDANT SUPPORT</u><i>An upcycled, whole-fruit extract carrying pomegranate's punicalagins and ellagitannins, the polyphenols behind its antioxidant reputation. Your gut bacteria can convert ellagitannins into urolithins including Urolithin A. How much you make varies from person to person. <a href="#pomma" style="color:inherit;text-decoration:underline">See how</a>.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="Kaneka Ubiquinol" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Kaneka Ubiquinol<sup class="rn">&reg;</sup></b><s>200 mg</s><u class="ifn">MITOCHONDRIAL SUPPORT</u><i>The active antioxidant form of coenzyme Q10, the same molecule your body makes. It carries electrons in the mitochondrial membrane where cells make ATP, with no conversion step. About 3x better absorbed than standard CoQ10. Delivered as Kaneka Q30&trade;, an air-stable powder made for Hexcells. <a href="#mitoq" style="color:inherit;text-decoration:underline">See the studies</a>.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="Taurine powder" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Taurine</b><s>2,000 mg</s><u class="ifn">BLOOD PRESSURE &amp; HYDRATION</u><i>A conditionally essential amino acid, concentrated in heart, muscle, brain and eyes, where it helps hold fluid balance. A 2024 meta-analysis of 25 trials found taurine lowered systolic blood pressure by about 4 mmHg (Tzang 2024).</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="Magnesium malate powder" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Magnesium Malate</b><s>1,302.9 mg</s><u class="ifn">ENERGY &amp; MUSCLE</u><i>Albion / Balchem magnesium malate. Magnesium is a cofactor in hundreds of enzyme reactions, including ATP production, and malate is itself an intermediate of the energy cycle inside mitochondria. Elemental magnesium per serving is being confirmed against the supplier certificate of analysis.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="TRAACS zinc bisglycinate powder" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>TRAACS<sup class="rn">&reg;</sup> zinc bisglycinate</b><s>105 mg &middot; 21 mg zinc</s><u class="ifn">IMMUNE &amp; ENZYME COFACTOR</u><i>Albion&rsquo;s TRAACS<sup class="rn">&reg;</sup> zinc bisglycinate, a fully reacted amino acid chelate. 105 mg supplies 21 mg of elemental zinc, a cofactor for enzymes across immunity, protein synthesis and antioxidant defence.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="nmn-lite.webp"><img width="820" height="820" src="nmn.webp" alt="AlphaWave L-Theanine powder" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>AlphaWave<sup class="rn">&reg;</sup> L-Theanine</b><s>200 mg</s><u class="ifn">CALM FOCUS</u><i>An amino acid first found in tea leaves, made by Ethical Naturals in California. It supports alpha-wave brain activity and GABA, so focus reads as calm rather than wired. 200 mg is a dose widely used in human studies of stress and attention. <a href="https://ethicalnaturals.com/products-manufacturing-services/alphawave-l-theanine/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">See the studies</a>.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="yuzu-lite.webp"><img width="820" height="820" src="yuzu.webp" alt="Yuzu" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Natural Japanese Yuzu Flavor</b><s>Flavour system &middot; 17 mg</s><u class="ifn">CITRUS AROMA</u><i>An Asian citrus grown in Japan and prized for its rind. Sharper than lemon, floral like mandarin, and it holds that delicious top note through acid and cold.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="passionfruit-lite.webp"><img width="820" height="820" src="passionfruit.webp" alt="Passionfruit" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Natural Passionfruit Flavor</b><s>Flavour system &middot; 44 mg</s><u class="ifn">TROPICAL AROMA</u><i>A South American vine fruit, now grown across New Zealand and the subtropics. Musky, almost fermented sweetness with a tart edge that fills in underneath the yuzu and rounds the finish.</i></figcaption></figure></div>
+          <div class="ishot"><figure><picture class="ishot-pic"><source media="(max-width:1000px)" srcset="thaumatin-lite.webp"><img width="820" height="786" src="thaumatin.webp" alt="Katemfe fruit, source of Pure Talin thaumatin" loading="lazy" decoding="async"></picture><figcaption class="icap"><b>Thaumatin<sup class="rn">&reg;</sup> Pure Talin</b><s>33 mg</s><u class="ifn">NATURAL SWEETNESS</u><i>It is protein, not a sugar, harvested from the African katemfe fruit, 2,000 to 3,000 times sweeter than sugar (hence the tiny amount).</i></figcaption></figure></div>
         </div>
       </div>
     </div>
@@ -497,28 +498,28 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     </div>
     <div class="hero-pillars">
       <div class="pillar" data-edge="l">
-        <span class="pillar-icon pillar-icon-origin pi-glow pi-origin" data-edge="l" style="--gl:176,130,31"><img src="pillar-icon-origin.png?v=149" alt=""><span class="pi-mark" aria-hidden="true"><i></i><b>*</b></span></span>
+        <span class="pillar-icon pillar-icon-origin pi-glow pi-origin" data-edge="l" style="--gl:176,130,31"><img src="pillar-icon-origin.png?v=149" alt="" loading="lazy" decoding="async"><span class="pi-mark" aria-hidden="true"><i></i><b>*</b></span></span>
         <div class="pillar-body">
           <h3>Pure Origin:<br>Born in NZ</h3>
           <p>Authenticity begins with provenance:<br>We live at the source of our pure traceable botanicals.<br><br>Featuring <span class="kw">High-MGO New Zealand M&#257;nuka honey</span> &amp; polyphenol-rich <span class="kw">Golden Kiwifruit</span>. HONI<i>ORA</i> is a curated blend of NZ and Global potent beneficial botanicals.<br><br>All full dose and processed strictly to clean-label standards.</p>
         </div>
       </div>
       <div class="pillar" data-edge="r">
-        <span class="pillar-icon pi-glow pi-energy" data-edge="r" style="--gl:176,130,31"><img src="pillar-icon-energy.png?v=149" alt=""><canvas class="pi-sparks" width="656" height="960" aria-hidden="true"></canvas></span>
+        <span class="pillar-icon pi-glow pi-energy" data-edge="r" style="--gl:176,130,31"><img src="pillar-icon-energy.png?v=149" alt="" loading="lazy" decoding="async"><canvas class="pi-sparks" width="656" height="960" aria-hidden="true"></canvas></span>
         <div class="pillar-body">
           <h3>Cellular Energy</h3>
           <p>HONI<i>ORA</i> delivers direct mitochondrial and metabolic support. A full clinical dose of premium <span class="kw">micronized creatine</span>, paired with <span class="kw">Kaneka Ubiquinol<sup class="rn">&reg;</sup></span> and magnesium malate. Together they support <span class="kw">ATP</span> production and steady energy all day.</p>
         </div>
       </div>
       <div class="pillar" data-edge="l">
-        <span class="pillar-icon pi-glow pi-vascular" data-edge="l" style="--gl:176,130,31"><img src="pillar-icon-vascular.png?v=149" alt=""></span>
+        <span class="pillar-icon pi-glow pi-vascular" data-edge="l" style="--gl:176,130,31"><img src="pillar-icon-vascular.png?v=149" alt="" loading="lazy" decoding="async"></span>
         <div class="pillar-body">
           <h3>Vascular Support<br>+<br>Natural<br>Nitric Oxide</h3>
           <p>Optimization drives systemic nutrient delivery. Using multi-pathway bioactives including <span class="kw">eNOS activators</span>, <span class="kw">ACE-inhibiting tripeptides</span> and <span class="kw">mango and pomegranate polyphenols</span>, HONI<i>ORA</i> supports healthy blood flow, natural nitric oxide production and nutrient transport to your tissues.</p>
         </div>
       </div>
       <div class="pillar" data-edge="r">
-        <span class="pillar-icon pi-glow pi-hydration" data-edge="r" style="--gl:176,134,40"><img src="pillar-icon-hydration.png?v=149" alt=""><svg class="pi-ripple" viewBox="0 0 469 480" aria-hidden="true"><circle cx="132" cy="285" r="125"/><circle cx="132" cy="285" r="125"/><circle cx="132" cy="285" r="125"/></svg></span>
+        <span class="pillar-icon pi-glow pi-hydration" data-edge="r" style="--gl:176,134,40"><img src="pillar-icon-hydration.png?v=149" alt="" loading="lazy" decoding="async"><svg class="pi-ripple" viewBox="0 0 469 480" aria-hidden="true"><circle cx="132" cy="285" r="125"/><circle cx="132" cy="285" r="125"/><circle cx="132" cy="285" r="125"/></svg></span>
         <div class="pillar-body">
           <h3>Efficient Hydration</h3>
           <p>Sodium, potassium and magnesium dissolved and buffered, through <span class="kw">stoichiometric effervescent mineral carbonates</span> paired with <span class="kw">bioavailable electrolytes</span>. Every dose dissolved to reduce gut reaction and increase absorption.</p>
@@ -621,8 +622,8 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 <!-- ================= MANUKA VISTA BANNER ================= -->
 <section class="manukapan">
   <picture>
-    <source media="(max-width:1000px)" srcset="MANUKA_PAN_lite.jpg">
-    <img width="2752" height="1536" src="MANUKA_PAN.jpg" alt="Two beekeepers smoking and checking hives among flowering m&#257;nuka at sunrise, on a hillside above the New Zealand coast">
+    <source media="(max-width:1000px)" srcset="MANUKA_PAN_lite.webp">
+    <img width="2752" height="1536" src="MANUKA_PAN.webp" alt="Two beekeepers smoking and checking hives among flowering m&#257;nuka at sunrise, on a hillside above the New Zealand coast" loading="lazy" decoding="async">
   </picture>
   <p class="manukapan-caption" id="manukapanCaption">FROM AOTEAROA : THE LAND OF THE LONG WHITE CLOUD</p>
   <div class="hbot" id="hbot" aria-label="New Zealand MGO 850+ M&#257;nuka honey is an ultra-high-potency honey for wellness and gut health.">
@@ -634,10 +635,10 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 <section class="sec tinted" id="honey">
   <div class="honey-hero" id="honeyHero">
     <picture>
-      <source media="(max-width:1000px)" srcset="honeycomb-bg-lite.jpg">
-      <img class="honey-hero-bg" src="honeycomb-bg.jpg" alt="" width="1408" height="768" decoding="async">
+      <source media="(max-width:1000px)" srcset="honeycomb-bg-lite.webp">
+      <img class="honey-hero-bg" src="honeycomb-bg.webp" alt="" width="1408" height="768" decoding="async" loading="lazy" decoding="async">
     </picture>
-    <div class="honey-bees" aria-hidden="true"><span class="hbee"><img src="honico-bee-master.png" alt="" width="263" height="340"></span><span class="hbee"><img src="honico-bee-master.png" alt="" width="263" height="340"></span><span class="hbee"><img src="honico-bee-master.png" alt="" width="263" height="340"></span></div>
+    <div class="honey-bees" aria-hidden="true"><span class="hbee"><img src="honico-bee-master.webp" alt="" width="263" height="340" loading="lazy" decoding="async"></span><span class="hbee"><img src="honico-bee-master.webp" alt="" width="263" height="340" loading="lazy" decoding="async"></span><span class="hbee"><img src="honico-bee-master.webp" alt="" width="263" height="340" loading="lazy" decoding="async"></span></div>
     <div class="wrap">
       <div class="hexwrap rv"><div class="hex-shadow" aria-hidden="true"></div>
       <div class="sec-head honey-box">
@@ -839,8 +840,8 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   <div class="wrap honey-rest">
     <div class="mphoto rv" id="coastPhoto">
       <picture class="mphoto-pic">
-        <source media="(max-width:1000px)" srcset="manuka-coast-sq.jpg">
-        <img width="2400" height="1280" src="manuka-coast.jpg" alt="M&#257;nuka bush, Aotearoa New Zealand">
+        <source media="(max-width:1000px)" srcset="manuka-coast-sq.webp">
+        <img width="2400" height="1280" src="manuka-coast.webp" alt="M&#257;nuka bush, Aotearoa New Zealand" loading="lazy" decoding="async">
       </picture>
       <span class="cap"><span style="white-space:nowrap">M&#257;nuka bush &middot;</span> <span style="white-space:nowrap">Aotearoa &middot; New Zealand</span></span>
     </div>
@@ -849,7 +850,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 
 <!-- ================= MANUKA BOTANICAL / TAXONOMY ================= -->
 <section id="manukabot">
-  <img class="mbot-bg" src="manuka-flower-corner.jpg" srcset="manuka-flower-corner-lite.jpg 860w, manuka-flower-corner.jpg 1500w" sizes="(max-width:820px) 100vw, 55vw" width="1600" height="1586" alt="M&#257;nuka flowers, Leptospermum scoparium, white five-petalled blooms on a flowering branch" aria-hidden="true">
+  <img class="mbot-bg" src="manuka-flower-corner.webp" srcset="manuka-flower-corner-lite.jpg 860w, manuka-flower-corner.webp 1500w" sizes="(max-width:820px) 100vw, 55vw" width="1600" height="1586" alt="M&#257;nuka flowers, Leptospermum scoparium, white five-petalled blooms on a flowering branch" aria-hidden="true" loading="lazy" decoding="async">
   <div class="mbot-scrim" aria-hidden="true"></div>
   <div class="wrap mbot-wrap">
     <div class="mbot-copy rv">
@@ -880,7 +881,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   </div>
 
   <div class="vib-grid">
-    <div class="vib-bee" aria-hidden="true"><picture><source media="(max-width:1000px)" srcset="vib_bee_xray-lite.jpg"><img src="vib_bee_xray.jpg" width="1290" height="1437" alt=""></picture></div>
+    <div class="vib-bee" aria-hidden="true"><picture><source media="(max-width:1000px)" srcset="vib_bee_xray-lite.jpg"><img src="vib_bee_xray.webp" width="1290" height="1437" alt="" loading="lazy" decoding="async"></picture></div>
     <div class="vib-copy">
     <div class="vib-stats rv">
       <div class="vib-stat"><b>39.9%</b><h4>US colonies lost in a year</h4><p>April 2025 to April 2026, down from 55.6% the year before and 55.1% the year before that. Winter losses alone were 30.3%, 10 points above what beekeepers consider acceptable.</p><a class="cite" href="https://wire.auburn.edu/content/agriculture/2026/06/honeybeecolony0626.php" target="_blank" rel="noopener noreferrer">Source <span>Auburn University, June 2026 &nearr;</span></a></div>
@@ -897,7 +898,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     </ul>
 
     <div class="vib-pledge rv">
-      <img src="honico-1pct-for-bees.png" width="2438" height="2926" alt="1% for the Bees badge">
+      <img src="honico-1pct-for-bees.webp" width="2438" height="2926" alt="1% for the Bees badge" loading="lazy" decoding="async">
       <div><h3 class="serif"><span class="pct-one">1</span><span class="pct-sign">%</span> for the bees.</h3><p>HoniCo pledges 1% of profit to NZ bee welfare.<br>Every HONI<i>ORA</i> gives back to the hive.</p></div>
     </div>
 
@@ -933,15 +934,15 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   <div class="wrap">
     <div class="unit-head">
       <div class="tablet-roll">
-        <img width="1000" height="918" class="tablet-roll-l" src="hex-front-lite.webp?v=231" alt="" aria-hidden="true">
+        <img width="1000" height="918" class="tablet-roll-l" src="hex-front-lite.webp?v=231" alt="" aria-hidden="true" loading="lazy" decoding="async">
         <!-- v215: the hexcell is now the hex sachet. GSAP still slides this wrapper in; hover, tap or Enter flips it to the back -->
         <button type="button" class="tablet-roll-m pk-hex" aria-pressed="false" aria-label="HoniOra hex sachet, one 20 g serving, showing the front. Flip to see the back.">
           <span class="pk-card">
-            <img class="pk-face pk-front" src="hex-front.webp?v=231" alt="" width="1000" height="918">
-            <img class="pk-face pk-back" src="hex-back.webp?v=276" alt="" width="1000" height="918">
+            <img class="pk-face pk-front" src="hex-front.webp?v=231" alt="" width="1000" height="918" loading="lazy" decoding="async">
+            <img class="pk-face pk-back" src="hex-back.webp?v=276" alt="" width="1000" height="918" loading="lazy" decoding="async">
           </span>
         </button>
-        <img width="1000" height="918" class="tablet-roll-r" src="hex-front-lite.webp?v=231" alt="" aria-hidden="true">
+        <img width="1000" height="918" class="tablet-roll-r" src="hex-front-lite.webp?v=231" alt="" aria-hidden="true" loading="lazy" decoding="async">
       </div>
     </div>
     <div class="sec-head rv">
@@ -1029,7 +1030,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
             <div class="plan-price"><b>$59.08</b><i>USD one-off</i></div>
             <p class="plan-what">Experience cumulative benefits<br> +<br> Enjoy HONI<i>ORA</i>&rsquo;s great flavour.</p>
           </div>
-          <div class="plan-media"><img class="plan-img plan-img-box" src="plan-sp7-box.png" alt="HONIORA 7 Day Pack, a gold HoniOra box of seven Hexcells" width="760" height="682"></div>
+          <div class="plan-media"><img class="plan-img plan-img-box" src="plan-sp7-box.webp" alt="HONIORA 7 Day Pack, a gold HoniOra box of seven Hexcells" width="760" height="682" loading="lazy" decoding="async"></div>
         </div>
         <ul class="plan-list">
           <li>7 Hexcells = 7 daily servings</li>
@@ -1049,7 +1050,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
         <p class="plan-what">35 daily servings every month - Honiboost yourself or share the love.</p>
         <button type="button" class="gift-trigger js-gift-trigger" id="giftTrigger" aria-haspopup="dialog" aria-controls="giftLightbox">PLUS your Free Founders gift pack <span class="ar">&rarr;</span></button>
           </div>
-          <div class="plan-media"><img class="plan-img plan-img-stack" src="plan-stack5.png" alt="HONIORA Monthly Protocol subscription, five gold HoniOra boxes of Hexcells" width="832" height="966"></div>
+          <div class="plan-media"><img class="plan-img plan-img-stack" src="plan-stack5.webp" alt="HONIORA Monthly Protocol subscription, five gold HoniOra boxes of Hexcells" width="832" height="966" loading="lazy" decoding="async"></div>
         </div>
         <ul class="plan-list">
           <li>The whole 17-active matrix, full dose</li>
@@ -1062,7 +1063,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
         <p class="plan-ship">Free USA shipping, always</p>
 <a href="#waitlist" class="plan-seal" data-plan="Monthly Protocol subscription &middot; USD 236.32" aria-label="Reserve the protocol"><span class="plan-seal-inner" aria-hidden="true">
 <svg class="plan-seal-ring" viewBox="0 0 300 300"><defs><path id="planSealPath" d="M150,22 a128,128 0 1,1 0,256 a128,128 0 1,1 0,-256"/></defs><text text-anchor="start" xml:space="preserve"><textPath href="#planSealPath" startOffset="0" textLength="786" lengthAdjust="spacingAndGlyphs">LIMITED EDITION FIRST DROP Q2 2027  RESERVE YOUR HONI<tspan font-style="italic">ORA</tspan> SUB &amp; GIFTS </textPath></text></svg>
-<picture><source media="(max-width:1000px)" srcset="bee-seal-badge-lite.png"><img class="plan-seal-img" src="bee-seal-badge.png" alt="" width="760" height="760"></picture>
+<picture><source media="(max-width:1000px)" srcset="bee-seal-badge-lite.webp"><img class="plan-seal-img" src="bee-seal-badge.webp" alt="" width="760" height="760" loading="lazy" decoding="async"></picture>
 </span></a>
       </div>
 
@@ -1076,7 +1077,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
             <p class="plan-what">28 Hexcells = Four weeks. <br> No subscription, <br> one gold HONI<i>ORA</i> box, one order.</p>
             <p class="plan-per plan-upsell"><a href="#monthlyprotocol">Or subscribe and get 7 bonus Hexcells free every month for the same price and never run out. <span class="ar">&rarr;</span></a></p>
           </div>
-          <div class="plan-media"><img class="plan-img plan-img-stack" src="plan-sp28-box.png" alt="HONIORA Monthly Pack, four gold HoniOra boxes of Hexcells" width="784" height="868"></div>
+          <div class="plan-media"><img class="plan-img plan-img-stack" src="plan-sp28-box.webp" alt="HONIORA Monthly Pack, four gold HoniOra boxes of Hexcells" width="784" height="868" loading="lazy" decoding="async"></div>
         </div>
         <ul class="plan-list">
           <li>4 boxes &middot; 28 Hexcells &middot; 28 daily servings</li>
@@ -1119,8 +1120,8 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     <div class="rewards rv" id="founders-rewards">
       <figure class="rewards-media hexflip" aria-label="HoniOra Hexcell, front and back">
         <div class="hexflip-inner">
-          <img class="hexflip-face hexflip-front" src="hex-front.webp" srcset="hex-front-lite.webp 500w, hex-front.webp 1000w" sizes="380px" width="1000" height="918" alt="HoniOra Hexcell, gold hexagonal sachet, front with the HoniOra mark">
-          <img class="hexflip-face hexflip-back" src="hex-back.webp?v=276" srcset="hex-back-lite.webp?v=276 500w, hex-back.webp?v=276 1000w" sizes="380px" width="1000" height="918" alt="HoniOra Hexcell, back with ingredient panel and QR code">
+          <img class="hexflip-face hexflip-front" src="hex-front.webp" srcset="hex-front-lite.webp 500w, hex-front.webp 1000w" sizes="380px" width="1000" height="918" alt="HoniOra Hexcell, gold hexagonal sachet, front with the HoniOra mark" loading="lazy" decoding="async">
+          <img class="hexflip-face hexflip-back" src="hex-back.webp?v=276" srcset="hex-back-lite.webp?v=276 500w, hex-back.webp?v=276 1000w" sizes="380px" width="1000" height="918" alt="HoniOra Hexcell, back with ingredient panel and QR code" loading="lazy" decoding="async">
         </div>
       </figure>
       <div class="rewards-copy">
@@ -1143,84 +1144,84 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     <div class="ftgrid rv">
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="MGO850+ Manuka Honi: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-honi-jar-850.webp" alt=""></span><span class="ft-name">MGO850+ M&#257;nuka Honi</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-honi-jar-850.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">MGO850+ M&#257;nuka Honi</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">HoniCo Honi Jar &middot; Shop</span><span class="ft-title">MGO850+ M&#257;nuka Honi</span><span class="ft-rows"><span class="ft-row"><b>Net wt</b><span>250 g (8.8 oz)</span></span><span class="ft-row"><b>Grade</b><span>MGO850+, lab certified per batch</span></span><span class="ft-row"><b>Base</b><span>Barcode: provenance, batch, whitepaper</span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="MGO500+ Manuka Honi: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-honi-jar-500.webp" alt=""></span><span class="ft-name">MGO500+ M&#257;nuka Honi</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-honi-jar-500.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">MGO500+ M&#257;nuka Honi</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">HoniCo Honi Jar &middot; Shop</span><span class="ft-title">MGO500+ M&#257;nuka Honi</span><span class="ft-rows"><span class="ft-row"><b>Net wt</b><span>500 g (17.6 oz)</span></span><span class="ft-row"><b>Grade</b><span>MGO500+, lab certified per batch</span></span><span class="ft-row"><b>Base</b><span>Barcode: provenance, batch, whitepaper</span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Bee Glass Set: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-bee-glass-w.webp" alt=""></span><span class="ft-name">Bee Glass Set</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-bee-glass-w.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Bee Glass Set</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Month 12 &middot; Subscribers only</span><span class="ft-title">La Roch&egrave;re Abeille</span><span class="ft-rows"><span class="ft-row"><b>Set</b><span>Six maxi long drinks, La Roch&egrave;re</span></span><span class="ft-row"><b>Glass</b><span>Pressed glass, embossed Napoleonic bees</span></span><span class="ft-row"><b>Each</b><span>460 ml, 16 cm tall</span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Gift Box: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-gift-box-gold-w.webp" alt=""></span><span class="ft-name">Gift Box</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-gift-box-gold-w.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Gift Box</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Shop at launch</span><span class="ft-title">Gift Box</span><span class="ft-rows"><span class="ft-row"><b>Contents</b><span>7 Day Pack + matt gold cup</span></span><span class="ft-row"><b>Box</b><span>Forest green, magnetic, gold RX logos</span></span><span class="ft-row"><b>Price</b><span>At launch</span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Matt Gold Cup: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-cup-matt-gold-w.webp" alt=""></span><span class="ft-name">Matt Gold Cup</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-cup-matt-gold-w.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Matt Gold Cup</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Shop at launch</span><span class="ft-title">Matt Gold Cup</span><span class="ft-rows"><span class="ft-row"><b>Finish</b><span>Matt gold, clear lid, gold straw</span></span><span class="ft-row"><b>Capacity</b><span>Holds a full 500 ml serve</span></span><span class="ft-row"><b>Price</b><span>At launch</span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Hoodie: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-hoodie-forest-green.webp" alt=""></span><span class="ft-name">Hoodie</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-hoodie-forest-green.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Hoodie</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Shop at launch</span><span class="ft-title">Hoodie</span><span class="ft-rows"><span class="ft-row"><b>Sizes</b><span>XS to XXL</span></span><span class="ft-row"><b>Fabric</b><span>Heavyweight fleece, boxy fit</span></span><span class="ft-row"><b>Colours</b><span><span class="ft-dot" style="background:#223B2C" title="Forest green"></span><span class="ft-dot" style="background:#ECE4D4" title="Bone"></span><span class="ft-dot" style="background:#4A1824" title="Burgundy"></span></span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Crewneck: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-crew-forest-green.webp" alt=""></span><span class="ft-name">Crewneck</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-crew-forest-green.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Crewneck</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Shop at launch</span><span class="ft-title">Crewneck</span><span class="ft-rows"><span class="ft-row"><b>Sizes</b><span>XS to XXL</span></span><span class="ft-row"><b>Fabric</b><span>Heavyweight fleece, relaxed fit</span></span><span class="ft-row"><b>Colours</b><span><span class="ft-dot" style="background:#223B2C" title="Forest green"></span><span class="ft-dot" style="background:#ECE4D4" title="Bone"></span><span class="ft-dot" style="background:#4A1824" title="Burgundy"></span></span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Crop Zip and Jogger Set: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-set-forest-green.webp" alt=""></span><span class="ft-name">Crop Zip &amp; Jogger Set</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-set-forest-green.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Crop Zip &amp; Jogger Set</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Women&rsquo;s set &middot; Shop at launch</span><span class="ft-title">Crop Zip &amp; Jogger</span><span class="ft-rows"><span class="ft-row"><b>Set</b><span>Cropped zip hoodie + relaxed jogger</span></span><span class="ft-row"><b>Sizes</b><span>XS to XL</span></span><span class="ft-row"><b>Colours</b><span><span class="ft-dot" style="background:#223B2C" title="Forest green"></span><span class="ft-dot" style="background:#ECE4D4" title="Bone"></span><span class="ft-dot" style="background:#4A1824" title="Burgundy"></span></span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Dad Cap: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-cap-forest-green.webp" alt=""></span><span class="ft-name">Dad Cap</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-cap-forest-green.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Dad Cap</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Month 3 gift &middot; Shop</span><span class="ft-title">Dad Cap</span><span class="ft-rows"><span class="ft-row"><b>Size</b><span>One size, adjustable</span></span><span class="ft-row"><b>Fabric</b><span>Cotton twill, embroidered</span></span><span class="ft-row"><b>Colours</b><span><span class="ft-dot" style="background:#223B2C" title="Forest green"></span><span class="ft-dot" style="background:#ECE4D4" title="Bone"></span><span class="ft-dot" style="background:#4A1824" title="Burgundy"></span></span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Classic Tee: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-vneck-forest-green.webp" alt=""></span><span class="ft-name">Classic Tee</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-vneck-forest-green.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Classic Tee</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Month 6 gift &middot; Shop</span><span class="ft-title">Classic Tee</span><span class="ft-rows"><span class="ft-row"><b>Sizes</b><span>XS to 2XL</span></span><span class="ft-row"><b>Print</b><span>Small on the chest, big on the back</span></span><span class="ft-row"><b>Colours</b><span><span class="ft-dot" style="background:#223B2C" title="Forest green"></span><span class="ft-dot" style="background:#ECE4D4" title="Bone"></span><span class="ft-dot" style="background:#4A1824" title="Burgundy"></span></span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Ribbed Scoop Neck Tee: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-scoop-forest-green.webp" alt=""></span><span class="ft-name">Ribbed Scoop Tee</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-scoop-forest-green.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Ribbed Scoop Tee</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Women&rsquo;s &middot; Shop at launch</span><span class="ft-title">Ribbed Scoop Tee</span><span class="ft-rows"><span class="ft-row"><b>Sizes</b><span>XS to 2XL</span></span><span class="ft-row"><b>Fabric</b><span>Fitted rib knit, half sleeve</span></span><span class="ft-row"><b>Colours</b><span><span class="ft-dot" style="background:#223B2C" title="Forest green"></span><span class="ft-dot" style="background:#ECE4D4" title="Bone"></span><span class="ft-dot" style="background:#4A1824" title="Burgundy"></span></span></span></span></span></span>
         </button>
       </div>
 
       <div class="ftile">
         <button type="button" class="ftile-inner" aria-pressed="false" aria-label="Founders Tee: show details">
-          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-founders-back.webp" alt=""></span><span class="ft-name">Founders Tee</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
+          <span class="ft-face ft-front"><span class="ft-hex"><span class="ft-pic"><img class="ft-img" src="merch-founders-back.webp" alt="" loading="lazy" decoding="async"></span><span class="ft-name">Founders Tee</span><span class="ft-hint" aria-hidden="true">Details &#8635;</span></span></span>
           <span class="ft-face ft-back"><span class="ft-hex"><span class="ft-tag">Month 9 &middot; Subscribers only</span><span class="ft-title">Founders Tee</span><span class="ft-rows"><span class="ft-row"><b>Edition</b><span>Numbered 001 to 500</span></span><span class="ft-row"><b>Plus</b><span>500 g MGO500+ M&#257;nuka Honi</span></span><span class="ft-row"><b>Back</b><span>HoniOra NZ map, green and gold</span></span></span></span></span>
         </button>
       </div>
@@ -1302,7 +1303,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   <div class="wrap">
     <div class="sec-head rv">
       <p class="eyebrow dim">05 / Creatine Evolved</p>
-      <img src="jenerise-cr01-logo.png" alt="Jenerise Cr.01 logo" class="cr01-logo" width="864" height="864">
+      <img src="jenerise-cr01-logo.png" alt="Jenerise Cr.01 logo" class="cr01-logo" width="864" height="864" loading="lazy" decoding="async">
       <h2 class="serif threeline">Introducing Jenerise Cr.01&trade;<br><em>Super Creatine&nbsp;Monohydrate<br>By the Creatine OG Steve Jennings.</em></h2>
       <p class="lede oneline-fit" style="text-align:center">Creatine is one of the most trusted and heavily researched ingredients in wellness today, used well beyond athletics and the gym.</p>
       <p class="lede" style="text-align:center"><span class="nowrap-line">Our creatine is Jenerise Cr.01&trade; Creatine Monohydrate by creatine's own UK pioneers, Steve and Rachael Jennings.</span> <br> <span class="nowrap-line">Steve first developed and introduced creatine to the British Olympic Team at the 1992 Olympics.</span> <br> <span class="nowrap-line">2026 Jenerise Cr.01&trade; Creatine is pure and evolutionary, built to stricter standards: an SGS verified content assay of 99.9%.</span></p>
@@ -1313,8 +1314,8 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
           <small>Cr.01&trade; Creatine&nbsp;Monohydrate<br><a class="cite sup" href="https://www.jenerise.com/creatine-101" target="_blank" rel="noopener noreferrer">Ingredient science <span>Jenerise &nearr;</span></a></small>
         </div>
         <div class="jj-people">
-          <figure><picture><source media="(max-width:1000px)" srcset="steve_jennings_portrait-lite.jpg"><img width="820" height="820" src="steve_jennings_portrait.jpg" alt="Steve Jennings"></picture><figcaption>Steve Jennings</figcaption></figure>
-          <figure><picture><source media="(max-width:1000px)" srcset="rachael_jennings_portrait-lite.jpg"><img width="820" height="820" src="rachael_jennings_portrait.jpg" alt="Rachael Jennings"></picture><figcaption>Rachael Jennings</figcaption><a class="jj-blog-link" href="#honiblog-rachael"><span class="jj-blog-meta">HoniBlog : Article 08 &middot; Ingredients</span><span class="jj-blog-title">Rachael Jennings @ Jenerise UK: Creatine &mdash; The Lifelong Supplement for Women's Health &amp; Longevity</span></a></figure>
+          <figure><picture><source media="(max-width:1000px)" srcset="steve_jennings_portrait-lite.jpg"><img width="820" height="820" src="steve_jennings_portrait.jpg" alt="Steve Jennings" loading="lazy" decoding="async"></picture><figcaption>Steve Jennings</figcaption></figure>
+          <figure><picture><source media="(max-width:1000px)" srcset="rachael_jennings_portrait-lite.jpg"><img width="820" height="820" src="rachael_jennings_portrait.jpg" alt="Rachael Jennings" loading="lazy" decoding="async"></picture><figcaption>Rachael Jennings</figcaption><a class="jj-blog-link" href="#honiblog-rachael"><span class="jj-blog-meta">HoniBlog : Article 08 &middot; Ingredients</span><span class="jj-blog-title">Rachael Jennings @ Jenerise UK: Creatine &mdash; The Lifelong Supplement for Women's Health &amp; Longevity</span></a></figure>
         </div>
       </div>
       <div class="rv">
@@ -1344,17 +1345,17 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     </div>
     <div class="pillars rv">
       <div class="pillar">
-        <div class="pn"><picture class="gimg-pic"><source media="(max-width:1000px)" srcset="manuka_crystal-lite.webp"><img class="gimg" src="manuka_crystal.webp" alt="MGO 850+ Manuka honey crystals" width="820" height="820"></picture><span class="n">i</span><span class="ing">Fiberest<sup class="rn">&reg;</sup> HF</span></div>
+        <div class="pn"><picture class="gimg-pic"><source media="(max-width:1000px)" srcset="manuka_crystal-lite.webp"><img class="gimg" src="manuka_crystal.webp" alt="MGO 850+ Manuka honey crystals" width="820" height="820" loading="lazy" decoding="async"></picture><span class="n">i</span><span class="ing">Fiberest<sup class="rn">&reg;</sup> HF</span></div>
         <h3>The fiber in the honey crystals drives it.</h3>
         <p>In the MGO 850+ M&#257;nuka / Fiberest<sup class="rn">&reg;</sup> HF pairing, the honey's methylglyoxal clears space for good gut bacteria to grow. It is the Fiberest<sup class="rn">&reg;</sup> HF fiber alongside it that those bacteria ferment into short-chain fatty acids, the same signal that triggers your gut's own GLP-1 release through the FFAR2 receptor on intestinal L-cells. A 2026 review of 52 human trials found this exact fiber class, Resistant Dextrin, the strongest performer of any fiber type tested for raising GLP-1.<br><a class="cite" href="https://doi.org/10.2337/db11-1019" target="_blank" rel="noopener noreferrer">Tolhurst 2012 <span>Diabetes &middot; FFAR2 mechanism &nearr;</span></a><a class="cite" href="https://doi.org/10.3389/fendo.2026.1880500" target="_blank" rel="noopener noreferrer">Frontiers 2026 <span>52 human RCTs &middot; Dextrin fibre &nearr;</span></a></p>
       </div>
       <div class="pillar">
-        <div class="pn"><picture class="gimg-pic"><source media="(max-width:1000px)" srcset="feijoa-lite.webp"><img class="gimg" src="feijoa.webp" alt="Feiolix feijoa" width="820" height="820"></picture><span class="n">ii</span><span class="ing">Feiolix<sup class="rn">&reg;</sup> Feijoa</span></div>
+        <div class="pn"><picture class="gimg-pic"><source media="(max-width:1000px)" srcset="feijoa-lite.webp"><img class="gimg" src="feijoa.webp" alt="Feiolix feijoa" width="820" height="820" loading="lazy" decoding="async"></picture><span class="n">ii</span><span class="ing">Feiolix<sup class="rn">&reg;</sup> Feijoa</span></div>
         <h3>Two routes to your own GLP-1</h3>
         <p>Feijoa's abscisic acid acts directly on intestinal L-cells, shown in lab and animal models to raise GLP-1 through a cAMP-driven mechanism. A separate fibre in the same fruit is fermented by gut bacteria into propionate, a short-chain fatty acid that prompts the same release through a different door. Two mechanisms, both aimed at your own GLP-1, not a synthetic analogue. Feijoa (pineapple guava) carries genuine cult status across New Zealand, where it's grown.<br><a class="cite" href="https://doi.org/10.1371/journal.pone.0140588" target="_blank" rel="noopener noreferrer">Guri 2015 <span>PLOS ONE &middot; L-cell mechanism &nearr;</span></a><a class="cite sup" href="https://feiolix.com/the-science-behind-feiolix/" target="_blank" rel="noopener noreferrer">Ingredient science <span>Anagenix &nearr;</span></a></p>
       </div>
       <div class="pillar">
-        <div class="pn"><picture class="gimg-pic"><source media="(max-width:1000px)" srcset="eriomin_lemon-lite.webp"><img class="gimg" src="eriomin_lemon.webp" alt="Eriomin lemon" width="820" height="820"></picture><span class="n">iii</span><span class="ing">Eriomin<sup class="rn">&reg;</sup> Lemon Flavonoid</span></div>
+        <div class="pn"><picture class="gimg-pic"><source media="(max-width:1000px)" srcset="eriomin_lemon-lite.webp"><img class="gimg" src="eriomin_lemon.webp" alt="Eriomin lemon" width="820" height="820" loading="lazy" decoding="async"></picture><span class="n">iii</span><span class="ing">Eriomin<sup class="rn">&reg;</sup> Lemon Flavonoid</span></div>
         <h3>A fourth, separate pathway</h3>
         <p>A standardised extract of eriocitrin, the dominant flavonoid in lemon, working its own pathway onto GLP-1, distinct from Feiolix<sup class="rn">&reg;</sup> above rather than duplicating it. Clinical trials at this same 200&nbsp;mg/day dose raised GLP-1 and lowered hyperglycemia and inflammation, and a separate trial linked the same dose to improved gut microbiota in people with prediabetes.<br><a class="cite" href="https://doi.org/10.1002/ptr.6386" target="_blank" rel="noopener noreferrer">Ribeiro 2019 <span>Phytotherapy Research &middot; RCT &nearr;</span></a><a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/35796695/" target="_blank" rel="noopener noreferrer">Cesar 2022 <span>PMID 35796695 &middot; GLP-1 &amp; inflammation &nearr;</span></a><a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/37242433/" target="_blank" rel="noopener noreferrer">Ramos 2023 <span>PMID 37242433 &middot; Gut microbiota &nearr;</span></a></p>
       </div>
@@ -1405,8 +1406,8 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   <div class="silk-track" aria-hidden="true"><div class="taste-silk"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="veil"></i></div></div>
   <div class="wrap">
     <picture class="matrix-banner-pic">
-      <source media="(max-width:1000px)" srcset="matrix-stack-header-lite.jpg">
-      <img class="matrix-banner rv" src="matrix-stack-header.jpg" alt="In The Mix: our whole-system formula. A gold HONIORA tablet fizzing with bubbles, surrounded by honeycomb, gold kiwifruit, feijoa, mango and blackcurrants against a gold hexagon pattern." width="2678" height="1600">
+      <source media="(max-width:1000px)" srcset="matrix-stack-header-lite.webp">
+      <img class="matrix-banner rv" src="matrix-stack-header.webp" alt="In The Mix: our whole-system formula. A gold HONIORA tablet fizzing with bubbles, surrounded by honeycomb, gold kiwifruit, feijoa, mango and blackcurrants against a gold hexagon pattern." width="2678" height="1600" loading="lazy" decoding="async">
     </picture>
     <div class="sec-head rv">
       <p class="eyebrow dim">08 TheStack /</p>
@@ -1727,7 +1728,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
           <h2 class="serif">Kaneka Ubiquinol<sup class="rn">&reg;</sup>: <em>CoQ10, ready to work.</em></h2>
           <p class="lede">HONI<i>ORA</i> carries 200&nbsp;mg of Kaneka Ubiquinol<sup class="rn">&reg;</sup> per serving, as Kaneka Q30&trade;, an air-stable powder made for Hexcells. Kaneka Ubiquinol is the active antioxidant form of coenzyme Q10. In a healthy adult, over 95% of the CoQ10 in blood is ubiquinol.</p>
         </div>
-        <img class="mitoq-pic" src="nmn.webp" width="820" height="820" alt="Kaneka Ubiquinol">
+        <img class="mitoq-pic" src="nmn.webp" width="820" height="820" alt="Kaneka Ubiquinol" loading="lazy" decoding="async">
       </div>
 
       <ul class="prob-list">
@@ -1883,7 +1884,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     <div class="sec-head rv">
       <p class="eyebrow dim">12 / The Lemon Water Upgrade</p>
       <h2 class="serif">Everything lemon water<br><em>But at measured dose.</em></h2>
-      <div class="lemon-roll"><img src="inline-img-1.webp" alt="A cross-section slice of lemon" width="520" height="520" decoding="async"></div>
+      <div class="lemon-roll"><img src="inline-img-1.webp" alt="A cross-section slice of lemon" width="520" height="520" decoding="async" loading="lazy" decoding="async"></div>
 <script>
 /* Lemon roll-in and Mānuka bee pause: self-contained, no dependency on the main script, so a
    failure elsewhere on the page cannot stop them. The lemon is only hidden once this has run. */
@@ -2100,14 +2101,14 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
     <div class="aboutgrid rv">
       <div class="abox wide">
         <span class="abox-n">01</span>
-        <img width="2438" height="2926" src="honico-1pct-for-bees.png" alt="1% for the Bees badge" class="who-mark">
+        <img width="2438" height="2926" src="honico-1pct-for-bees.webp" alt="1% for the Bees badge" class="who-mark" loading="lazy" decoding="async">
         <h3 class="who-h">We are HoniCo NZ</h3>
         <p>We are a small NZ M&#257;nuka honey company based in the Bay of Plenty. HoniCo was born from our deep passion for M&#257;nuka honey and the welfare of our VIBs, The Honey Bees (Ng&#257; P&#299;). We live at the source in The Bay of Plenty: NZ&rsquo;s main Kiwifruit and Feijoa growing region. Captain Cook didn&rsquo;t name it the Bay of Plenty for nothing! The BOP is an ideal environment for subtropical fruit Horticulture, and Apiculture (beekeeping) is an integral part of orchard life in the region. To the east is the remote and rugged Te Urewera range and East Cape: The first place on Earth to see the sunrise each day and it is where Pure Raw M&#257;nuka honey is harvested by Artisan Beekeepers. Brother Scott lives over the Kaimai range near Hobbiton in the Waikato dairy region, home to the mighty Chiefs Super Rugby team.</p>
         <p class="who-pledge"><b>HoniCo is dedicated to supporting Bee colonies,<br> 1% of all profit goes to NZ Bee welfare research initiatives.</b></p>
       </div>
       <div class="abox wide teamwide">
         <span class="abox-n">02</span>
-        <img class="team-combined" width="2200" height="1074" src="team-honico.jpg" alt="HoniCo Team NZ. Gregory Miller-Hard, Founder and CEO, startup investor, photographer, kiwifruit orchardist and farmer. Laura Clinton, R&amp;D and QA, quality assurance specialist, prototype management, compliance and R&amp;D for market deliverance. Nicole Miller-Hard, Founder and Marketing, environmental press agency founder, writer, animal welfare activist, wildlife and horse sanctuary owner. Scott Smith, Medical Herbalist and Naturopath, clinician and product development in the natural healthcare industry for almost 20 years. Odette Miller-Hard, Brand Design, artist, photographer and visual coder, BFA Fine Arts." class="team-photo">
+        <img class="team-combined" width="2200" height="1074" src="team-honico.webp" alt="HoniCo Team NZ. Gregory Miller-Hard, Founder and CEO, startup investor, photographer, kiwifruit orchardist and farmer. Laura Clinton, R&amp;D and QA, quality assurance specialist, prototype management, compliance and R&amp;D for market deliverance. Nicole Miller-Hard, Founder and Marketing, environmental press agency founder, writer, animal welfare activist, wildlife and horse sanctuary owner. Scott Smith, Medical Herbalist and Naturopath, clinician and product development in the natural healthcare industry for almost 20 years. Odette Miller-Hard, Brand Design, artist, photographer and visual coder, BFA Fine Arts." class="team-photo" loading="lazy" decoding="async">
         <div class="teamlist sr-only">
           <div><b>Gregory Miller-Hard</b><i>Founder &amp; CEO</i><span>Startup investor, photographer, kiwifruit orchardist &amp; farmer.</span></div>
           <div><b>Laura Clinton</b><i>R&amp;D + QA</i><span>Quality assurance specialist, prototype management, compliance and R&amp;D for market deliverance.</span></div>
@@ -2116,11 +2117,11 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
           <div><b>Odette Miller-Hard</b><i>Brand Design</i><span>Artist, photographer &amp; visual coder, BFA Fine Arts.</span></div>
         </div>
         <div class="team-stack" aria-hidden="true">
-          <img src="team_gregory.jpg" alt="Gregory Miller-Hard, Founder and CEO">
-          <img src="team_laura.jpg" alt="Laura Clinton, R&amp;D and QA">
-          <img src="team_nicole.jpg" alt="Nicole Miller-Hard, Founder and Marketing">
-          <img src="team_scott.jpg" alt="Scott Smith, Medical Herbalist and Naturopath">
-          <img src="team_odette.jpg" alt="Odette Miller-Hard, Brand Design">
+          <img src="team_gregory.jpg" alt="Gregory Miller-Hard, Founder and CEO" loading="lazy" decoding="async">
+          <img src="team_laura.jpg" alt="Laura Clinton, R&amp;D and QA" loading="lazy" decoding="async">
+          <img src="team_nicole.jpg" alt="Nicole Miller-Hard, Founder and Marketing" loading="lazy" decoding="async">
+          <img src="team_scott.jpg" alt="Scott Smith, Medical Herbalist and Naturopath" loading="lazy" decoding="async">
+          <img src="team_odette.jpg" alt="Odette Miller-Hard, Brand Design" loading="lazy" decoding="async">
         </div>
       </div>
     </div>
@@ -2134,13 +2135,13 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
         <button type="button" class="map-trigger" id="mapTrigger" aria-label="Click to expand the map">
           <picture class="map-photo-pic">
             <source media="(max-width:1000px)" srcset="GLOBE2-lite.png">
-            <img width="1060" height="1060" src="GLOBE2.png" alt="Globe map of the South Pacific highlighting New Zealand, with the Bay of Plenty, East Cape, Waikato and Hobbiton marked on the North Island" class="map-photo">
+            <img width="1060" height="1060" src="GLOBE2.webp" alt="Globe map of the South Pacific highlighting New Zealand, with the Bay of Plenty, East Cape, Waikato and Hobbiton marked on the North Island" class="map-photo" loading="lazy" decoding="async">
           </picture>
         </button>
       </div>
       <div class="abox wide vrwide">
         <div class="vr360-frame">
-          <iframe src="https://momento360.com/e/u/b3a8fdb12dca47529722b86437ecdffd?utm_campaign=embed&amp;utm_source=other&amp;utm_medium=embed&amp;heading=360.87&amp;pitch=-27.97&amp;field-of-view=75&amp;size=large&amp;display-mode=clean&amp;display-plan=true&amp;pan-speed=0.1" allowfullscreen title="360 degree view of Shangara Gold kiwifruit orchard, Aongatete, Bay of Plenty NZ"></iframe>
+          <iframe loading="lazy" src="https://momento360.com/e/u/b3a8fdb12dca47529722b86437ecdffd?utm_campaign=embed&amp;utm_source=other&amp;utm_medium=embed&amp;heading=360.87&amp;pitch=-27.97&amp;field-of-view=75&amp;size=large&amp;display-mode=clean&amp;display-plan=true&amp;pan-speed=0.1" allowfullscreen title="360 degree view of Shangara Gold kiwifruit orchard, Aongatete, Bay of Plenty NZ"></iframe>
         </div>
         <h3>Shangara Gold Kiwifruit Orchard Aongatete Bay of Plenty NZ</h3>
       </div>
@@ -2150,16 +2151,16 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
 
 <section class="closing">
   <div class="wrap" style="position:relative;z-index:2">
-    <div class="closing-bee-wrap rv"><img src="honico-bee-logo.png" alt="HoniCo golden bee emblem, known as Napoleon&rsquo;s Golden Bee" class="closing-bee" width="468" height="546"></div>
+    <div class="closing-bee-wrap rv"><img src="honico-bee-logo.webp" alt="HoniCo golden bee emblem, known as Napoleon&rsquo;s Golden Bee" class="closing-bee" width="468" height="546" loading="lazy" decoding="async"></div>
     <p class="eyebrow rv">Born in New Zealand &middot; Made in the USA</p>
-    <h2 class="serif rv" style="margin-top:26px"><img src="honiora-logo-rx.png" alt="HoniOra" class="closing-logo" width="1446" height="489"><br><em>Activated Nectar</em></h2>
+    <h2 class="serif rv" style="margin-top:26px"><img src="honiora-logo-rx.webp" alt="HoniOra" class="closing-logo" width="1446" height="489" loading="lazy" decoding="async"><br><em>Activated Nectar</em></h2>
     <p class="serif rv" style="font-size:clamp(22px,2.4vw,34px);font-style:italic;letter-spacing:.03em;color:var(--ink-soft);margin:24px 0 28px">Golden health awakes.</p>
     <!-- v216: gold hex button and its spin replaced by the hex sachet (hover / tap flips to the back) with the founders link centred below -->
     <div class="rv ck-wrap">
       <button type="button" class="pk-hex ck-hex" aria-pressed="false" aria-label="HoniOra hex sachet, showing the front. Flip to see the back.">
         <span class="pk-card">
-          <img class="pk-face pk-front" src="hex-front.webp?v=231" alt="" width="1000" height="918">
-          <img class="pk-face pk-back" src="hex-back.webp?v=276" alt="" width="1000" height="918">
+          <img class="pk-face pk-front" src="hex-front.webp?v=231" alt="" width="1000" height="918" loading="lazy" decoding="async">
+          <img class="pk-face pk-back" src="hex-back.webp?v=276" alt="" width="1000" height="918" loading="lazy" decoding="async">
         </span>
       </button>
       <a href="#waitlist" class="ck-join">Join Honi<i>Ora</i> Founder&rsquo;s List <span class="ar" aria-hidden="true">&rarr;</span></a>
@@ -2184,7 +2185,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <h3 class="serif blogpost-title">Dr Andrew Huberman:<br>Creatine &mdash; 5g Is the Optimal Dose</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="M7q419Dw_i4" style="aspect-ratio:1254/2266">
-        <img width="1254" height="2266" src="blog-huberman-creatine.jpg" alt="YouTube Shorts still of Dr Andrew Huberman with the on-screen caption 'This is the optimal dose', from a video on the optimal creatine dose">
+        <img width="1254" height="2266" src="blog-huberman-creatine.webp" alt="YouTube Shorts still of Dr Andrew Huberman with the on-screen caption 'This is the optimal dose', from a video on the optimal creatine dose" loading="lazy" decoding="async">
         <a class="blogplay" href="https://youtube.com/shorts/M7q419Dw_i4?si=eflK69qXUQqZVYjt" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Andrew Huberman, Creatine, the optimal dose">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
@@ -2196,7 +2197,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <h3 class="serif blogpost-title">Dr Vicki Petersen:<br>The Powerful Benefits of M&#257;nuka Honey</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="d7Bky7AMQQw" style="aspect-ratio:1266/2256">
-        <img width="1266" height="2256" src="blog-manuka-benefits.jpg" alt="YouTube Shorts still of Dr Vicki Petersen mid-sentence with the on-screen caption 'so manuka honey is', from the video The Powerful Benefits of Manuka Honey">
+        <img width="1266" height="2256" src="blog-manuka-benefits.webp" alt="YouTube Shorts still of Dr Vicki Petersen mid-sentence with the on-screen caption 'so manuka honey is', from the video The Powerful Benefits of Manuka Honey" loading="lazy" decoding="async">
         <a class="blogplay" href="https://youtube.com/shorts/d7Bky7AMQQw?si=EMphOQL0GW6nR54B" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Vicki Petersen, The Powerful Benefits of Manuka Honey">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
@@ -2208,7 +2209,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <h3 class="serif blogpost-title">Rachael Jennings @ Jenerise UK:<br>Creatine &mdash; The Lifelong Supplement for Women's Health & Longevity</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="gMFTkdwvEbs" style="aspect-ratio:1238/2200">
-        <img width="1238" height="2200" src="blog-jenerise-womens-health.jpg" alt="YouTube Shorts still of Rachael Jennings mid-sentence with the on-screen caption 'Creatine', from the video Creatine, The Lifelong Supplement for Women's Health and Longevity">
+        <img width="1238" height="2200" src="blog-jenerise-womens-health.webp" alt="YouTube Shorts still of Rachael Jennings mid-sentence with the on-screen caption 'Creatine', from the video Creatine, The Lifelong Supplement for Women's Health and Longevity" loading="lazy" decoding="async">
         <a class="blogplay" href="https://youtube.com/shorts/gMFTkdwvEbs?si=sobXs7ZIj7GSLFQE" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Rachael Jennings at Jenerise UK, Creatine, The Lifelong Supplement for Women's Health and Longevity">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
@@ -2220,7 +2221,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <h3 class="serif blogpost-title">SLIMLAND:<br>Why Kiwis are a GOATED Fruit</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="tiKZwCxxdMA" style="aspect-ratio:1268/2262">
-        <img width="1268" height="2262" src="blog-kiwi-slimland.jpg" alt="YouTube Shorts still of a HoniOra presenter with a kiwifruit slice behind his head on a yellow background">
+        <img width="1268" height="2262" src="blog-kiwi-slimland.webp" alt="YouTube Shorts still of a HoniOra presenter with a kiwifruit slice behind his head on a yellow background" loading="lazy" decoding="async">
         <a class="blogplay" href="https://youtube.com/shorts/tiKZwCxxdMA?si=CibtvC8L4Lxff118" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: SLIMLAND, why kiwis are a GOATED fruit">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
@@ -2233,7 +2234,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <h3 class="serif blogpost-title">Dr Daniel Amen, Amen Clinic:<br>Can Saffron Increase Your Mood?</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="Ngx0F0TaBq0" style="aspect-ratio:1262/2154">
-        <img width="1262" height="2154" src="blog-amen-saffron-mood.jpg" alt="YouTube Shorts still of Dr Daniel Amen seated in a clinic office, hands raised, with the on-screen caption 'How does saffron work?', from the Amen Clinic video Can Saffron Increase Your Mood?">
+        <img width="1262" height="2154" src="blog-amen-saffron-mood.webp" alt="YouTube Shorts still of Dr Daniel Amen seated in a clinic office, hands raised, with the on-screen caption 'How does saffron work?', from the Amen Clinic video Can Saffron Increase Your Mood?" loading="lazy" decoding="async">
         <a class="blogplay" href="https://youtube.com/shorts/Ngx0F0TaBq0?si=8VhDRVKYI9DzuWDS" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Daniel Amen, Amen Clinic, Can Saffron Increase Your Mood?">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
@@ -2247,7 +2248,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <h3 class="serif blogpost-title">Dr Alyssa Lu @ ProFormance Sports Therapy:<br>Move Your Body or Lose It</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="7Zd-wfpNX1w" style="aspect-ratio:1184/1789">
-        <img width="1184" height="1789" src="blog-alyssa-seated-ir.jpg" alt="YouTube Shorts still of Dr Alyssa Lu seated on a chair demonstrating a seated internal rotation stretch, with the on-screen caption 'Unlock your body with these moves, Seated IR'">
+        <img width="1184" height="1789" src="blog-alyssa-seated-ir.webp" alt="YouTube Shorts still of Dr Alyssa Lu seated on a chair demonstrating a seated internal rotation stretch, with the on-screen caption 'Unlock your body with these moves, Seated IR'" loading="lazy" decoding="async">
         <a class="blogplay" href="https://youtube.com/shorts/7Zd-wfpNX1w?si=e3HEYed-fZr1vpG_" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Dr Alyssa Lu, Move Your Body or Lose It, seated internal rotation">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
@@ -2259,7 +2260,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <h3 class="serif blogpost-title">Bruce Scott BMI Body Movement Institute:<br>Boost Circulation & Energy in Minutes With This Fascia Flow Drill</h3>
 
       <figure class="blogpost-fig video-fig" data-yt="mQmTqUGpE0A" style="aspect-ratio:1228/2120">
-        <img width="1228" height="2120" src="blog-fascia-flow-circulation.jpg" alt="YouTube Shorts still of a bearded man outdoors pointing at the camera, with the on-screen caption 'Want A Life Changing Exercise? Try This', from the video Boost Circulation & Energy in Minutes With This Fascia Flow Drill">
+        <img width="1228" height="2120" src="blog-fascia-flow-circulation.webp" alt="YouTube Shorts still of a bearded man outdoors pointing at the camera, with the on-screen caption 'Want A Life Changing Exercise? Try This', from the video Boost Circulation & Energy in Minutes With This Fascia Flow Drill" loading="lazy" decoding="async">
         <a class="blogplay" href="https://youtube.com/shorts/mQmTqUGpE0A?si=PnAMYnET5fGmixpK" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: Bruce Scott BMI_BodyMovementInstitute, Boost Circulation and Energy in Minutes With This Fascia Flow Drill">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
         </a>
@@ -2271,7 +2272,7 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
       <h3 class="serif blogpost-title">Six habits for healthy ageing</h3>
 
       <figure class="blogpost-fig">
-        <img width="1600" height="1060" src="blog-founder-happy-place.jpg" alt="HoniOra Founder Greg Miller-Hard smiling on the shore beside his paddleboard, Ahab, at low tide">
+        <img width="1600" height="1060" src="blog-founder-happy-place.webp" alt="HoniOra Founder Greg Miller-Hard smiling on the shore beside his paddleboard, Ahab, at low tide" loading="lazy" decoding="async">
         <figcaption>Honi<i>Ora</i> Founder Greg Miller-Hard in his happy place at the end of his land</figcaption>
       </figure>
 
@@ -3221,6 +3222,14 @@ document.querySelectorAll('#merch .ftile-inner').forEach(function(b){
 </script>
 <script src="nav-hex.js"></script>
 <script src="globe.js" defer></script>
+<script>
+/* v152: section background images load only when the section is within ~1.5 screens */
+(function(){
+  if(!document.documentElement.classList.contains('bgl'))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bg-in');io.unobserve(e.target);}});},{rootMargin:'1500px 0px'});
+  document.querySelectorAll('section:not(.bg-in)').forEach(function(s){io.observe(s);});
+})();
+</script>
 <script>
 /* v148 (user request): header hidden on load, shows while scrolling, hides again after the scroll stops.
    Stays up while hovered, focused or while a hex menu is open; desktop also reveals it when the pointer nears the top edge. */
