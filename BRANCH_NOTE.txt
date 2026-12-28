@@ -165,3 +165,5 @@ v144 (2026-12-27): desktop swap copy holds one line per sentence (no wrap); honi
 v145 (2026-12-27): swap copy HONIORA unique natural wellness protocol / 17 full dose natural actives; 17 Full dose wellness actives subtitle removed (desktop and phone).
 
 v146 (2026-12-27): all titles (h1, h2, .serif and display items) switch from Michroma to Jost, with real Jost italics for the gold accent lines.
+
+v147 (2026-12-29): header band solid white at the top of the page, fades to the translucent gold sheen once scrolled past 40px.

@@ -24,3 +24,6 @@ html{font-synthesis:none}
 @media(min-width:1001px){html body #heroSwap.hero-swap{max-width:none !important;white-space:nowrap}}
 /* v145: 17 actives subtitle removed; keep breathing room above the buttons */
 @media(min-width:1001px){html body .hexstage .hx-cta{margin-top:clamp(28px,3.5vh,44px)}}
+/* v147: header band opens solid white, fades to the translucent gold sheen once scrolled (site-1.js adds .stuck past 40px) */
+header#hdr::before{content:"";position:absolute;inset:0;background:#fff;opacity:1;transition:opacity .6s ease;z-index:-1;pointer-events:none}
+header#hdr.stuck::before{opacity:0}
