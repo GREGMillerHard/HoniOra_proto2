@@ -177,3 +177,4 @@ v150 (2026-12-29): header hexes, big Reserve hexes show a white + only (blank he
 v151 (2026-12-29): phantom bar under the hidden header removed (hero rail top rule now transparent; hidden header also set visibility:hidden).
 
 v152 (2026-12-29): load speed. 49 heavy images converted to resized WebP (originals kept, unused); 93 below-fold img tags lazy + async decode; section background images deferred until within 1.5 screens (html.bgl / .bg-in); Momento360 iframe lazy. First load 18.1 MB to 3.6 MB desktop, 14.4 MB to 4.7 MB phone. Heavier gold tint on the screen 1 video scrim. Nav hex + signs embossed gold.
+v153: hex fan swapped. Front (on load) shows function highlights in gold; flip/hover/focus reveals ingredient names with the hex back.

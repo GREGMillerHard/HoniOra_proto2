@@ -87,14 +87,15 @@ setTimeout(off,5000);window.addEventListener('load',function(){var f=(document.f
   .hx-hex.flipped .hx-card,.hx-hex:focus-visible .hx-card{transform:rotateY(180deg)}
 
 
-  /* R1 v66: while the hex shows its back, each name cross-fades to its function overview */
+  /* v153: front shows function highlights, back reveals ingredient names */
   .hx-list li{display:grid}
   .hx-list li>.hx-nm,.hx-list li>.hx-fn{grid-area:1/1;transition:opacity .45s ease}
   .hx-left li>span{justify-self:end}.hx-right li>span{justify-self:start}
-  .hx-list li>.hx-fn{opacity:0;color:#8A6410}
-  @media (hover:hover){.hx-row:has(.hx-hex:hover) .hx-nm{opacity:0}.hx-row:has(.hx-hex:hover) .hx-fn{opacity:1}}
-  .hx-row:has(.hx-hex.flipped) .hx-nm,.hx-row:has(.hx-hex:focus-visible) .hx-nm{opacity:0}
-  .hx-row:has(.hx-hex.flipped) .hx-fn,.hx-row:has(.hx-hex:focus-visible) .hx-fn{opacity:1}
+  .hx-list li>.hx-nm{opacity:0}
+  .hx-list li>.hx-fn{opacity:1;color:#8A6410}
+  @media (hover:hover){.hx-row:has(.hx-hex:hover) .hx-nm{opacity:1}.hx-row:has(.hx-hex:hover) .hx-fn{opacity:0}}
+  .hx-row:has(.hx-hex.flipped) .hx-nm,.hx-row:has(.hx-hex:focus-visible) .hx-nm{opacity:1}
+  .hx-row:has(.hx-hex.flipped) .hx-fn,.hx-row:has(.hx-hex:focus-visible) .hx-fn{opacity:0}
   /* gold threads */
   .hx-threads{position:absolute;left:0;top:0;pointer-events:none;z-index:4;overflow:visible}
   .hx-threads path{fill:none;stroke:#6B4A10;stroke-width:1;opacity:.85;transition:stroke-dashoffset .55s ease}
