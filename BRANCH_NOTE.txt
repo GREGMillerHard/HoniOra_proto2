@@ -188,3 +188,4 @@ v159: vascular pillar icon is now a gold line drawing of the circulatory system 
 v161: vascular pillar icon now full colour, red arteries on the left, blue veins on the right, red heart (still the only part that beats).
 v162: circulatory icon redrawn with a head (faint outline, facial and temporal vessels over the scalp) and open hands (palm arch, paired finger vessels, thumb), plus toe vessels. Heart beat pivot moved to 50.6% 28.5%.
 v163: te reo lines on screen 1 larger (26-42 px desktop, 22-30 px phone), weight 400, pure white with a stronger shadow.
+v164: circulatory figure 1.5x larger (clamp 150-242px). NZ map outline recoloured bush green #2E6E3E; gold location marker unchanged.

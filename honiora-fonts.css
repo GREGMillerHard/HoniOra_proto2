@@ -67,3 +67,5 @@ html body .pillar-icon.pi-vascular.in>img.pi-heart{transform-origin:50.6% 28.5%;
 html body .hero .hsr-reo{font-size:clamp(26px,2.3vw,42px);font-weight:400;color:#fff;opacity:1;text-shadow:0 1px 3px rgba(0,0,0,.45),0 2px 16px rgba(0,0,0,.4)}
 html body .hero .hsr-reo .hsr-alive-in,html body .hero .hsr-reo i{color:#fff}
 @media(max-width:1000px){html body .hero .hsr-reo{font-size:clamp(22px,6vw,30px)}}
+/* v164: circulatory figure 1.5x larger */
+html body .pillar-icon.pi-vascular{height:clamp(150px,15.6vw,242px)}
