@@ -189,3 +189,4 @@ v161: vascular pillar icon now full colour, red arteries on the left, blue veins
 v162: circulatory icon redrawn with a head (faint outline, facial and temporal vessels over the scalp) and open hands (palm arch, paired finger vessels, thumb), plus toe vessels. Heart beat pivot moved to 50.6% 28.5%.
 v163: te reo lines on screen 1 larger (26-42 px desktop, 22-30 px phone), weight 400, pure white with a stronger shadow.
 v164: circulatory figure 1.5x larger (clamp 150-242px). NZ map outline recoloured bush green #2E6E3E; gold location marker unchanged.
+v165: password screen back on (index, morning-stack, hero-hex) via pw-gate.js. Password 2027, checked as a SHA-256 hash. Unlock is remembered in the browser (localStorage) and reloads the page so screen 1 plays from the start. Client-side only.
